@@ -482,192 +482,31 @@
     "warnings": 33
   },
   "changelog": {
-    "added": [
-      {
-        "bank": "بانک قرض‌الحسنه مهر ایران",
-        "category": "credit",
-        "id": "rade-704658",
-        "maxAmount": 150000000,
-        "product": "وام طرح نصر حقیقی بانک مهر ایران",
-        "rate": 4
-      },
-      {
-        "bank": "بانک گردشگری",
-        "category": "credit",
-        "id": "rade-704681",
-        "maxAmount": 5000000000,
-        "product": "وام کارگزاری‌های بانک گردشگری",
-        "rate": 23
-      },
-      {
-        "bank": "بانک تجارت",
-        "category": "credit",
-        "id": "rade-704683",
-        "maxAmount": 500000000,
-        "product": "وام پی‌نو بانک تجارت",
-        "rate": 0
-      },
-      {
-        "bank": "بانک خاورمیانه",
-        "category": "credit",
-        "id": "rade-704687",
-        "maxAmount": 50000000,
-        "product": "وامینو اعتباری بانکینو بانک خاورمیانه",
-        "rate": 2
-      },
-      {
-        "bank": "بانک ایران زمین",
-        "category": "credit",
-        "id": "rade-704698",
-        "maxAmount": 400000000,
-        "product": "وام فوری جنگ تحمیلی بانک ایران زمین",
-        "rate": 23
-      },
-      {
-        "bank": "بانک ایران و ونزوئلا",
-        "category": "credit",
-        "id": "rade-704704",
-        "maxAmount": 300000000,
-        "product": "طرح فرصت بانک ایران و ونزوئلا",
-        "rate": 23
-      },
-      {
-        "bank": "بانک رفاه کارگران",
-        "category": "credit",
-        "id": "rade-704711",
-        "maxAmount": 200000000,
-        "product": "وام سرمایه‌یار بانک رفاه کارگران",
-        "rate": 23
-      },
-      {
-        "bank": "بانک رفاه کارگران",
-        "category": "credit",
-        "id": "rade-704752",
-        "maxAmount": 500000000,
-        "product": "وام نفتا بانک رفاه کارگران",
-        "rate": 21
-      },
-      {
-        "bank": "بانک کارآفرین",
-        "category": "credit",
-        "id": "rade-704805",
-        "maxAmount": 300000000,
-        "product": "طرح صبا بانک کارآفرین",
-        "rate": 23
-      },
-      {
-        "bank": "بانک تجارت",
-        "category": "credit",
-        "id": "rade-704827",
-        "maxAmount": 180000000,
-        "product": "طرح فوری بانک تجارت",
-        "rate": 4
-      },
-      {
-        "bank": "بانک گردشگری",
-        "category": "credit",
-        "id": "rade-704885",
-        "maxAmount": 300000000,
-        "product": "طرح دو سر سود بانک گردشگری",
-        "rate": 18
-      },
-      {
-        "bank": "بانک سینا",
-        "category": "credit",
-        "id": "rade-704886",
-        "maxAmount": 200000000,
-        "product": "وام با جواز کسب بانک سینا",
-        "rate": 23
-      },
-      {
-        "bank": "بانک آینده",
-        "category": "credit",
-        "id": "rade-704888",
-        "maxAmount": 1000000000,
-        "product": "وام با سپرده ارزی بانک آینده",
-        "rate": 23
-      },
-      {
-        "bank": "بانک توسعه تعاون",
-        "category": "credit",
-        "id": "rade-704890",
-        "maxAmount": 300000000,
-        "product": "طرح همراه بانک توسعه تعاون",
-        "rate": 18
-      },
-      {
-        "bank": "بانک اقتصاد نوین",
-        "category": "credit",
-        "id": "rade-704898",
-        "maxAmount": 500000000,
-        "product": "اعتبارینو بانک اقتصاد نوین",
-        "rate": 23
-      },
-      {
-        "bank": "بانک تجارت",
-        "category": "credit",
-        "id": "rade-704934",
-        "maxAmount": 60000000,
-        "product": "طرح آنی طلائی بانک تجارت",
-        "rate": 2
-      },
-      {
-        "bank": "بانک تجارت",
-        "category": "credit",
-        "id": "rade-704936",
-        "maxAmount": 500000000,
-        "product": "طرح آنی پزشکان بانک تجارت",
-        "rate": 4
-      },
-      {
-        "bank": "بانک تجارت",
-        "category": "credit",
-        "id": "rade-704937",
-        "maxAmount": 300000000,
-        "product": "طرح آنی بانک تجارت",
-        "rate": 4
-      },
-      {
-        "bank": "بانک دی",
-        "category": "credit",
-        "id": "rade-704938",
-        "maxAmount": 50000000,
-        "product": "طرح ۲۴ بانک دی",
-        "rate": 2
-      },
-      {
-        "bank": "بانک ملت",
-        "category": "credit",
-        "id": "rade-704942",
-        "maxAmount": 200000000,
-        "product": "وام سامانه فرابانک ملت",
-        "rate": 23
-      }
-    ],
+    "added": [],
     "rateChanged": [],
     "staleNow": [],
     "summary": {
-      "added": 35,
-      "amountChanged": 1,
+      "added": 0,
+      "amountChanged": 0,
       "confidenceChanged": 0,
       "rateChanged": 0,
-      "removed": 1,
+      "removed": 0,
       "revived": 0,
       "staleNow": 0,
       "termChanged": 0,
-      "totalChanges": 37
+      "totalChanges": 0
     }
   },
   "counts": {
     "credit": 168,
     "deposits": 63,
     "funds": 109,
-    "loans": 431,
+    "loans": 436,
     "loyalty": 14,
-    "total": 785
+    "total": 790
   },
-  "durationMs": 170981,
-  "generatedAt": "2026-11-28T12:43:05.428Z",
+  "durationMs": 58773,
+  "generatedAt": "2026-11-28T17:44:55.746Z",
   "macro": {
     "depositCap1y": 20.5,
     "inflationAnnual": 76.8,
@@ -676,40 +515,40 @@
     "realDepositReturn": -31.8
   },
   "merge": {
-    "added": 34,
-    "baseline": 751,
-    "incoming": 327,
-    "thinSkipped": 2,
-    "unchanged": 124,
-    "updated": 169
+    "added": 0,
+    "baseline": 790,
+    "incoming": 333,
+    "thinSkipped": 1,
+    "unchanged": 123,
+    "updated": 210
   },
   "mode": "weekly-sync",
   "period": "هفته منتهی به ۷ آذر ۱۴۰۵",
-  "signature": "32d0a7f1187bcddb",
+  "signature": "d486dd594cf66689",
   "sources": [
     {
-      "attempted": 194,
+      "attempted": 200,
       "discovered": 626,
-      "ms": 27798,
+      "ms": 23227,
       "name": "rade.ir (weekly-audit)",
       "ok": true,
-      "parsed": 193
+      "parsed": 199
     },
     {
-      "ms": 6141,
+      "ms": 3719,
       "name": "macro-indicators",
       "ok": true,
       "touched": []
     },
     {
-      "ms": 128718,
+      "ms": 30146,
       "name": "bank-sites",
       "ok": true,
       "reachable": 1,
       "targets": 24
     },
     {
-      "ms": 2563,
+      "ms": 1016,
       "name": "dgshahr.com (weekly-audit)",
       "ok": true,
       "parsed": 31,
@@ -720,7 +559,7 @@
       "etf": 48,
       "issuance": 55,
       "live": true,
-      "ms": 5639,
+      "ms": 558,
       "name": "isignal.ir (weekly-audit)",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
@@ -736,13 +575,13 @@
   ],
   "stats": {
     "autoProducts": 709,
-    "curatedProducts": 76,
-    "freshnessPercent": 64,
-    "healthScore": 82,
+    "curatedProducts": 81,
+    "freshnessPercent": 67,
+    "healthScore": 84,
     "snapshotProducts": 6,
     "staleProducts": 6,
-    "totalProducts": 785,
-    "verifiedIn7Days": 502
+    "totalProducts": 790,
+    "verifiedIn7Days": 533
   },
   "transparency": {
     "avgScore": 66,
@@ -796,6 +635,30 @@
         "transparencyScore": 96
       },
       {
+        "avgDigital": 48,
+        "avgFreshness": 100,
+        "bank": "شبکه بانکی عامل (مسکن، تجارت، صادرات، ملت، پست‌بانک)",
+        "bankId": "cbi",
+        "highConfidence": 1,
+        "regulatory": 1,
+        "stale": 0,
+        "tone": "good",
+        "total": 1,
+        "transparencyScore": 90
+      },
+      {
+        "avgDigital": 35,
+        "avgFreshness": 100,
+        "bank": "کمیته امداد امام خمینی (از طریق شبکه بانکی)",
+        "bankId": "cbi",
+        "highConfidence": 1,
+        "regulatory": 1,
+        "stale": 0,
+        "tone": "good",
+        "total": 1,
+        "transparencyScore": 87
+      },
+      {
         "avgDigital": 99,
         "avgFreshness": 58,
         "bank": "ویپاد",
@@ -806,6 +669,18 @@
         "tone": "good",
         "total": 1,
         "transparencyScore": 87
+      },
+      {
+        "avgDigital": 32,
+        "avgFreshness": 100,
+        "bank": "شبکه بانکی عامل (ملی، سپه، کشاورزی، صادرات، تجارت، ملت، رفاه، پارسیان)",
+        "bankId": "cbi",
+        "highConfidence": 1,
+        "regulatory": 1,
+        "stale": 0,
+        "tone": "good",
+        "total": 1,
+        "transparencyScore": 86
       },
       {
         "avgDigital": 97,
@@ -844,18 +719,6 @@
         "transparencyScore": 84
       },
       {
-        "avgDigital": 69,
-        "avgFreshness": 50,
-        "bank": "شبکه بانکی (ثبت‌نام: بانک مرکزی)",
-        "bankId": "cbi",
-        "highConfidence": 4,
-        "regulatory": 4,
-        "stale": 0,
-        "tone": "warn",
-        "total": 4,
-        "transparencyScore": 79
-      },
-      {
         "avgDigital": 92,
         "avgFreshness": 100,
         "bank": "سبدگردان آگاه",
@@ -866,6 +729,18 @@
         "tone": "warn",
         "total": 3,
         "transparencyScore": 78
+      },
+      {
+        "avgDigital": 68,
+        "avgFreshness": 60,
+        "bank": "شبکه بانکی (ثبت‌نام: بانک مرکزی)",
+        "bankId": "cbi",
+        "highConfidence": 4,
+        "regulatory": 5,
+        "stale": 0,
+        "tone": "warn",
+        "total": 5,
+        "transparencyScore": 75
       },
       {
         "avgDigital": 88,
@@ -950,45 +825,9 @@
         "tone": "warn",
         "total": 1,
         "transparencyScore": 69
-      },
-      {
-        "avgDigital": 95,
-        "avgFreshness": 100,
-        "bank": "سبدگردان ایساتیس پویا کیش",
-        "bankId": "isatis",
-        "highConfidence": 0,
-        "regulatory": 1,
-        "stale": 0,
-        "tone": "warn",
-        "total": 1,
-        "transparencyScore": 69
-      },
-      {
-        "avgDigital": 95,
-        "avgFreshness": 100,
-        "bank": "مدیر کارگزاری کیان",
-        "bankId": "kian",
-        "highConfidence": 0,
-        "regulatory": 1,
-        "stale": 0,
-        "tone": "warn",
-        "total": 1,
-        "transparencyScore": 69
-      },
-      {
-        "avgDigital": 95,
-        "avgFreshness": 100,
-        "bank": "مشاور سرمایه‌گذاری معیار",
-        "bankId": "meyar",
-        "highConfidence": 0,
-        "regulatory": 1,
-        "stale": 0,
-        "tone": "warn",
-        "total": 1,
-        "transparencyScore": 69
       }
     ],
-    "totalBanks": 115
+    "totalBanks": 118
   },
   "version": 2
 }

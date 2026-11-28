@@ -4,47 +4,47 @@
     "credit": 168,
     "deposits": 63,
     "funds": 109,
-    "loans": 431,
+    "loans": 436,
     "loyalty": 14,
-    "total": 785
+    "total": 790
   },
   "freshness": {
-    "d30": 20,
-    "d7": 437,
+    "d30": 14,
+    "d7": 477,
     "d90": 181,
-    "medianDays": 5,
+    "medianDays": 4,
     "older": 107,
-    "total": 751,
+    "total": 785,
     "unknown": 6
   },
-  "lastRun": "2026-11-28T12:43:05.428Z",
-  "lastRunDurationMs": 189644,
+  "lastRun": "2026-11-28T17:44:55.746Z",
+  "lastRunDurationMs": 57556,
   "lastRunMode": "weekly-sync",
-  "productsGeneratedAt": "2026-11-28T12:01:45.007Z",
+  "productsGeneratedAt": "2026-11-28T17:25:04.685Z",
   "sources": [
     {
-      "attempted": 194,
+      "attempted": 200,
       "discovered": 626,
-      "ms": 27798,
+      "ms": 23227,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 193
+      "parsed": 199
     },
     {
-      "ms": 128718,
+      "ms": 30146,
       "name": "bank-sites",
       "ok": true,
       "reachable": 1,
       "targets": 24
     },
     {
-      "ms": 6141,
+      "ms": 3719,
       "name": "macro-indicators",
       "ok": true,
       "touched": []
     },
     {
-      "ms": 2563,
+      "ms": 1016,
       "name": "dgshahr.com",
       "ok": true,
       "parsed": 31,
@@ -55,7 +55,7 @@
       "agreed": 8,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1517,
+      "ms": 716,
       "name": "finai.ir",
       "observedAt": "2026-11-28",
       "ok": true,
@@ -67,7 +67,7 @@
       "etf": 48,
       "issuance": 55,
       "live": true,
-      "ms": 5639,
+      "ms": 558,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
@@ -83,7 +83,7 @@
     {
       "matched": 6,
       "mismatched": 0,
-      "ms": 8011,
+      "ms": 5316,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -91,7 +91,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-11-28T12:04:46.534Z",
+          "observedAt": "2026-11-28T17:25:56.818Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -100,7 +100,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-11-28T12:04:47.339Z",
+          "observedAt": "2026-11-28T17:25:57.279Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -109,7 +109,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-11-28T12:04:52.236Z",
+          "observedAt": "2026-11-28T17:25:59.268Z",
           "ok": true,
           "values": 6,
           "via": "direct"
