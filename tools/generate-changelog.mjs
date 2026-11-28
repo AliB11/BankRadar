@@ -34,17 +34,17 @@ async function readJSON(file) {
 }
 
 function readGitHeadProducts() {
-  try {
-    const raw = execSync('git show HEAD:data/products.json', {
-      cwd: ROOT,
-      encoding: 'utf8',
-      stdio: ['ignore', 'pipe', 'ignore'],
-    });
-    const parsed = JSON.parse(raw);
-    return parsed?.products ?? [];
-  } catch {
-    return [];
-  }
+  // products.json از مرز یک‌مگابایتی سقف پیش‌فرض execSync (۱MB) گذشته و خطای
+  // maxBuffer بی‌صدا بلعیده می‌شد؛ نتیجه، مبنای تهی و فید «همه چیز افزوده شد»
+  // بود. مبنا حیاتی است: اگر HEAD خوانده نشد، شکست بلند بهتر از فید خراب است.
+  const raw = execSync('git show HEAD:data/products.json', {
+    cwd: ROOT,
+    encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
+    stdio: ['ignore', 'pipe', 'inherit'],
+  });
+  const parsed = JSON.parse(raw);
+  return parsed?.products ?? [];
 }
 
 async function main() {
