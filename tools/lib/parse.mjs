@@ -277,6 +277,7 @@ export function slugify(input) {
     'بانک شهر': 'shahr',
     'بانک سینا': 'sina',
     'بانک دی': 'day',
+    'کارگزاری بانک آینده': 'ayandeh-brokerage',
     'بانک آینده': 'ayandeh',
     'بانک گردشگری': 'gardeshgari',
     'بانک ایران زمین': 'iran-zamin',
@@ -328,6 +329,39 @@ export function slugify(input) {
 }
 
 /* ------------------------------------------------------------------ */
+/* بانک‌های ادغام‌شده / منحل‌شده                                        */
+/* ------------------------------------------------------------------ */
+
+/**
+ * شناسه‌های بانک‌ها و مؤسساتی که ادغام یا منحل شده‌اند و دیگر وجود خارجی ندارند.
+ * محصولات بانکی آن‌ها نباید در کاتالوگ باقی بمانند یا توسط خط لوله خودکار بازآفرینی شوند.
+ * نهادهای مستقل بازار سرمایه (مانند «کارگزاری بانک آینده») بانک نیستند و جداگانه رصد می‌شوند.
+ */
+export const DEFUNCT_BANK_IDS = Object.freeze(new Set(['ayandeh']));
+
+/**
+ * آیا نام، شناسه یا رکورد داده‌شده متعلق به یک بانک ادغام‌شده/منحل‌شده است؟
+ * @param {string|object|null|undefined} input
+ * @returns {boolean}
+ */
+export function isDefunctBank(input) {
+  if (!input) return false;
+  if (typeof input === 'object') {
+    const id = input.bankId ?? (input.category ? null : input.id);
+    if (id && DEFUNCT_BANK_IDS.has(String(id).toLowerCase())) return true;
+    return isDefunctBank(input.bank ?? (input.category ? null : input.name));
+  }
+  const folded = foldForMatch(input);
+  if (!folded) return false;
+  if (DEFUNCT_BANK_IDS.has(folded)) return true;
+  // نهادهای مستقل بازار سرمایه (کارگزاری، سبدگردان، تأمین سرمایه) بانک نیستند
+  if (/^(کارگزاری|سبدگردان|تامین سرمایه|تأمین سرمایه)(?:\s|$)/.test(folded)) return false;
+  if (/\bbrokerage\b/.test(folded)) return false;
+  if (DEFUNCT_BANK_IDS.has(slugify(input))) return true;
+  return folded === 'آینده' || /\bayandeh\b/.test(folded);
+}
+
+/* ------------------------------------------------------------------ */
 /* تطبیق نام بانک و ساخت شناسه لاتین (پیش‌تر در sync-weekly)             */
 /* ------------------------------------------------------------------ */
 
@@ -343,6 +377,10 @@ export function matchBank(rawBankName, bankList = []) {
       }
     }
   }
+
+  // بانک ادغام‌شده نباید از مسیر تطبیق زیررشته‌ای به نهاد مستقل دیگری (مثل
+  // کارگزاری همنام) بچسبد؛ همان شناسه اصلی برگردانده می‌شود تا خط لوله آن را کنار بگذارد.
+  if (isDefunctBank(rawBankName)) return { id: slugify(rawBankName), name: rawBankName.trim() };
 
   // جست‌وجوی تطبیق زیررشته‌ای با دو محافظ:
   //   ۱. واژه‌های عام (مثل «بانک») نباید به‌صورت تصادفی به نخستین بانک فهرست

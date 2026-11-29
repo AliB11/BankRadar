@@ -25,6 +25,7 @@ import { fetchResilient, summarizeAttempts } from '../lib/resilience.mjs';
 import {
   normalizeText,
   foldForMatch,
+  isDefunctBank,
   today,
   matchBank,
   makeLatinId,
@@ -443,7 +444,9 @@ export function mapToProducts(parsed, opts = {}) {
   }
 
   for (const { bank: bankRaw, tiers } of byBank.values()) {
+    if (isDefunctBank(bankRaw)) continue;
     const bank = matchBank(bankRaw, banks);
+    if (isDefunctBank(bank)) continue;
     // شناسه ترکیبی محصول باید حتماً لاتین بماند؛ matchBank برای نام‌های ناشناخته
     // slugify فارسی برمی‌گرداند که در شناسه محصول مجاز نیست.
     const idBank = /^[a-z0-9][a-z0-9-]*$/.test(bank.id) ? bank.id : makeLatinId('bank', bank.name);
@@ -522,7 +525,9 @@ export function mapToProducts(parsed, opts = {}) {
 
   /* --- ۲) طرح‌های ویژه: هر طرح یک محصول مستقل --- */
   for (const row of parsed.schemeRows ?? []) {
+    if (isDefunctBank(row.bank)) continue;
     const bank = matchBank(row.bank, banks);
+    if (isDefunctBank(bank)) continue;
     const idBank = /^[a-z0-9][a-z0-9-]*$/.test(bank.id) ? bank.id : makeLatinId('bank', bank.name);
     // کلید نگاشت شناسه: بخش نام بدون پرانتز توضیحی
     const nameHead = row.name.replace(/\s*[(].*$/, '').trim();

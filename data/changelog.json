@@ -1,492 +1,155 @@
 {
-  "added": [
+  "added": [],
+  "removed": [
     {
-      "id": "emdad-eshghal-350",
-      "bank": "کمیته امداد امام خمینی (از طریق شبکه بانکی)",
-      "product": "تسهیلات اشتغال مددجویان کمیته امداد (دو سقف ۲۰۰ و ۳۵۰ میلیون)",
-      "category": "loans",
-      "rate": 4,
-      "maxAmount": 350000000
+      "id": "ayandeh-shetab-23",
+      "bank": "بانک آینده",
+      "product": "سپرده شتاب (۲۳٪ عمومی / تا ۲۵٪ برای مبالغ بالا)",
+      "category": "deposits",
+      "reason": "no-longer-seen"
     },
     {
-      "id": "ezdevaj-isargaran-600",
-      "bank": "شبکه بانکی (ثبت‌نام: بانک مرکزی)",
-      "product": "وام ازدواج ایثارگران (مشمولان قانون ایثارگران)",
-      "category": "loans",
-      "rate": 4,
-      "maxAmount": 600000000
+      "id": "rade-704715",
+      "bank": "بانک آینده",
+      "product": "وام بدون ضامن زرین پلاس",
+      "category": "credit",
+      "reason": "no-longer-seen"
     },
     {
-      "id": "maskan-mahrooman-400",
-      "bank": "شبکه بانکی عامل (ملی، سپه، کشاورزی، صادرات، تجارت، ملت، رفاه، پارسیان)",
-      "product": "وام قرض‌الحسنه مسکن اقشار محروم (دهک‌های اول تا سوم)",
-      "category": "loans",
-      "rate": 4,
-      "maxAmount": 400000000
+      "id": "rade-704847",
+      "bank": "بانک آینده",
+      "product": "طرح آینده داران ۱ بانک آینده",
+      "category": "credit",
+      "reason": "no-longer-seen"
     },
     {
-      "id": "mehr-iran-2x-seporde-800",
-      "bank": "بانک قرض‌الحسنه مهر ایران",
-      "product": "وام دو برابر سپرده (فجر مهر) — تا ۸۰۰ میلیون تومان",
-      "category": "loans",
-      "rate": 4,
-      "maxAmount": 800000000
+      "id": "rade-704861",
+      "bank": "بانک آینده",
+      "product": "طرح بهارانه بانک آینده",
+      "category": "credit",
+      "reason": "no-longer-seen"
     },
     {
-      "id": "vadiye-farzand-svom-450",
-      "bank": "شبکه بانکی عامل (مسکن، تجارت، صادرات، ملت، پست‌بانک)",
-      "product": "وام ودیعه مسکن خانواده‌های دارای فرزند سوم",
+      "id": "rade-704888",
+      "bank": "بانک آینده",
+      "product": "وام با سپرده ارزی بانک آینده",
+      "category": "credit",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-704894",
+      "bank": "بانک آینده",
+      "product": "طرح آینده‌داران بانک آینده",
+      "category": "credit",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-704959",
+      "bank": "بانک آینده",
+      "product": "طرح طراوت بانک آینده",
+      "category": "credit",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-704684",
+      "bank": "بانک آینده",
+      "product": "طرح تسهیلاتی الماس بانک آینده",
       "category": "loans",
-      "rate": 4,
-      "maxAmount": 450000000
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-704824",
+      "bank": "بانک آینده",
+      "product": "وام قرض‌الحسنه بانک آینده ویژه کارکنان دانشگاه آزاد",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-704844",
+      "bank": "بانک آینده",
+      "product": "تسهیلات با حساب وکالتی بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-704915",
+      "bank": "بانک آینده",
+      "product": "طرح فرشتگان سلامت بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705042",
+      "bank": "بانک آینده",
+      "product": "وام با میانگین حساب بانک‌ آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705071",
+      "bank": "بانک آینده",
+      "product": "وام به پشتوانه میانگین حساب بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705087",
+      "bank": "بانک آینده",
+      "product": "تسهیلات با پشتوانه حساب قرض الحسنه بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705090",
+      "bank": "بانک آینده",
+      "product": "طرح جدید کاریز بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705144",
+      "bank": "بانک آینده",
+      "product": "وام تعمیرات مسکن بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705146",
+      "bank": "بانک آینده",
+      "product": "وام خودرو بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705147",
+      "bank": "بانک آینده",
+      "product": "وام با سپرده بلندمدت بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
+    },
+    {
+      "id": "rade-705237",
+      "bank": "بانک آینده",
+      "product": "وام ازدواج بانک آینده",
+      "category": "loans",
+      "reason": "no-longer-seen"
     }
   ],
-  "removed": [],
-  "rateChanged": [
-    {
-      "id": "fund-accord-arman-ati",
-      "bank": "سبدگردان آرمان آتی",
-      "product": "صندوق درآمد ثابت آرمان آتی کوثر (ETF - آکورد)",
-      "from": 38.83,
-      "to": 38.85,
-      "delta": 0.02,
-      "oldRate": 38.83,
-      "newRate": 38.85,
-      "diff": 0.02
-    },
-    {
-      "id": "fund-afran-toranj",
-      "bank": "مشاور سرمایه‌گذاری ترنج",
-      "product": "صندوق درآمد ثابت افرا نماد پایدار (ETF - افران)",
-      "from": 39.85,
-      "to": 39.86,
-      "delta": 0.01,
-      "oldRate": 39.85,
-      "newRate": 39.86,
-      "diff": 0.01
-    },
-    {
-      "id": "fund-amin-ansar",
-      "bank": "تأمین سرمایه امین",
-      "product": "صندوق سرمایه‌گذاری امین انصار (صدور و ابطالی)",
-      "from": 31.97,
-      "to": 31.91,
-      "delta": -0.06,
-      "oldRate": 31.97,
-      "newRate": 31.91,
-      "diff": -0.06
-    },
-    {
-      "id": "fund-amin-ashna",
-      "bank": "کارگزاری سهم آشنا / تأمین سرمایه آشنا",
-      "product": "صندوق درآمد ثابت امین آشنا ایرانیان (صدور و ابطالی)",
-      "from": 30.67,
-      "to": 30.59,
-      "delta": -0.08,
-      "oldRate": 30.67,
-      "newRate": 30.59,
-      "diff": -0.08
-    },
-    {
-      "id": "fund-andookhteh-sepehr",
-      "bank": "بانک صادرات ایران / تأمین سرمایه سپهر",
-      "product": "صندوق سرمایه‌گذاری اندوخته پایدار سپهر (صدور و ابطالی)",
-      "from": 29.63,
-      "to": 29.6,
-      "delta": -0.03,
-      "oldRate": 29.63,
-      "newRate": 29.6,
-      "diff": -0.03
-    },
-    {
-      "id": "fund-arzesh-afrinan-day",
-      "bank": "بانک دی / کارگزاری بانک دی",
-      "product": "صندوق سرمایه‌گذاری ارزش آفرینان دی (صدور و ابطالی)",
-      "from": 30.85,
-      "to": 30.81,
-      "delta": -0.04,
-      "oldRate": 30.85,
-      "newRate": 30.81,
-      "diff": -0.04
-    },
-    {
-      "id": "fund-asa-karafarin",
-      "bank": "بانک کارآفرین / کارگزاری بانک کارآفرین",
-      "product": "صندوق درآمد ثابت آسا (ETF)",
-      "from": 34.32,
-      "to": 34.3,
-      "delta": -0.02,
-      "oldRate": 34.32,
-      "newRate": 34.3,
-      "diff": -0.02
-    },
-    {
-      "id": "fund-asan-ganjineh-mehr",
-      "bank": "بانک سپه / تأمین سرمایه امید",
-      "product": "صندوق درآمد ثابت مشترک گنجینه مهر (ETF - آسان)",
-      "from": 29.01,
-      "to": 29.03,
-      "delta": 0.02,
-      "oldRate": 29.01,
-      "newRate": 29.03,
-      "diff": 0.02
-    },
-    {
-      "id": "fund-aseman-sahand",
-      "bank": "سبدگردان آسمان",
-      "product": "صندوق سرمایه‌گذاری مشترک آسمان سهند (صدور و ابطالی)",
-      "from": 32.04,
-      "to": 31.96,
-      "delta": -0.08,
-      "oldRate": 32.04,
-      "newRate": 31.96,
-      "diff": -0.08
-    },
-    {
-      "id": "fund-atiyeh-mellat",
-      "bank": "بانک ملت / تأمین سرمایه بانک ملت",
-      "product": "صندوق درآمد ثابت آتیه ملت (ETF)",
-      "from": 38.17,
-      "to": 38.04,
-      "delta": -0.13,
-      "oldRate": 38.17,
-      "newRate": 38.04,
-      "diff": -0.13
-    },
-    {
-      "id": "fund-etemad-melli",
-      "bank": "بانک ملی ایران / کارگزاری بانک ملی ایران",
-      "product": "صندوق سرمایه‌گذاری اعتماد کارگزاری بانک ملی ایران (صدور و ابطالی)",
-      "from": 30.97,
-      "to": 30.9,
-      "delta": -0.07,
-      "oldRate": 30.97,
-      "newRate": 30.9,
-      "diff": -0.07
-    },
-    {
-      "id": "fund-gardeshgari",
-      "bank": "بانک گردشگری / سبدگردان لقمان",
-      "product": "صندوق سرمایه‌گذاری بانک گردشگری (صدور و ابطالی)",
-      "from": 27.72,
-      "to": 27.7,
-      "delta": -0.02,
-      "oldRate": 27.72,
-      "newRate": 27.7,
-      "diff": -0.02
-    },
-    {
-      "id": "fund-hami-2-mofid",
-      "bank": "سبدگردان مفید",
-      "product": "صندوق درآمد ثابت حامی دوم مفید (صدور و ابطالی)",
-      "from": 35.55,
-      "to": 35.6,
-      "delta": 0.05,
-      "oldRate": 35.55,
-      "newRate": 35.6,
-      "diff": 0.05
-    },
-    {
-      "id": "fund-hedayeh-farabi",
-      "bank": "سبدگردان فارابی",
-      "product": "صندوق سرمایه‌گذاری هدیه فارابی (صدور و ابطالی)",
-      "from": 30.14,
-      "to": 30.09,
-      "delta": -0.05,
-      "oldRate": 30.14,
-      "newRate": 30.09,
-      "diff": -0.05
-    },
-    {
-      "id": "fund-hekmat-ashna",
-      "bank": "سبدگردان آشنا",
-      "product": "صندوق سرمایه‌گذاری حکمت آشنا ایرانیان (صدور و ابطالی)",
-      "from": 30.48,
-      "to": 30.46,
-      "delta": -0.02,
-      "oldRate": 30.48,
-      "newRate": 30.46,
-      "diff": -0.02
-    },
-    {
-      "id": "fund-homay-agah",
-      "bank": "سبدگردان آگاه",
-      "product": "صندوق درآمد ثابت همای آگاه (ETF - همای)",
-      "from": 32.52,
-      "to": 32.45,
-      "delta": -0.07,
-      "oldRate": 32.52,
-      "newRate": 32.45,
-      "diff": -0.07
-    },
-    {
-      "id": "fund-iran-zamin",
-      "bank": "بانک ایران زمین / مشاور سرمایه‌گذاری هدف حافظ",
-      "product": "صندوق سرمایه‌گذاری بانک ایران زمین (صدور و ابطالی)",
-      "from": 31.68,
-      "to": 31.65,
-      "delta": -0.03,
-      "oldRate": 31.68,
-      "newRate": 31.65,
-      "diff": -0.03
-    },
-    {
-      "id": "fund-kara-charisma",
-      "bank": "گروه مالی کاریزما",
-      "product": "صندوق درآمد ثابت نوع دوم کارا (ETF - کارا)",
-      "from": 38.97,
-      "to": 38.9,
-      "delta": -0.07,
-      "oldRate": 38.97,
-      "newRate": 38.9,
-      "diff": -0.07
-    },
-    {
-      "id": "fund-kian",
-      "bank": "مدیر کارگزاری کیان",
-      "product": "صندوق درآمد ثابت کیان (ETF - کیان)",
-      "from": 38.77,
-      "to": 38.44,
-      "delta": -0.33,
-      "oldRate": 38.77,
-      "newRate": 38.44,
-      "diff": -0.33
-    },
-    {
-      "id": "fund-kosar-1-aban",
-      "bank": "سبدگردان آبان",
-      "product": "صندوق درآمد ثابت کوثر یکم (صدور و ابطالی)",
-      "from": 33.99,
-      "to": 33.84,
-      "delta": -0.15,
-      "oldRate": 33.99,
-      "newRate": 33.84,
-      "diff": -0.15
-    },
-    {
-      "id": "fund-lotus-parsian",
-      "bank": "بانک پارسیان / تأمین سرمایه لوتوس پارسیان",
-      "product": "صندوق سرمایه‌گذاری لوتوس پارسیان (صدور و ابطالی)",
-      "from": 28.55,
-      "to": 28.56,
-      "delta": 0.01,
-      "oldRate": 28.55,
-      "newRate": 28.56,
-      "diff": 0.01
-    },
-    {
-      "id": "fund-mava-maskan",
-      "bank": "بانک مسکن / تأمین سرمایه بانک مسکن",
-      "product": "صندوق سرمایه‌گذاری مشترک ماوا (صدور و ابطالی)",
-      "from": 28.26,
-      "to": 28.31,
-      "delta": 0.05,
-      "oldRate": 28.26,
-      "newRate": 28.31,
-      "diff": 0.05
-    },
-    {
-      "id": "fund-moravarid-agah",
-      "bank": "سبدگردان آگاه",
-      "product": "صندوق سرمایه‌گذاری مروارید آگاه (صدور و ابطالی)",
-      "from": 37.71,
-      "to": 37.73,
-      "delta": 0.02,
-      "oldRate": 37.71,
-      "newRate": 37.73,
-      "diff": 0.02
-    },
-    {
-      "id": "fund-moshtarek-karafarin",
-      "bank": "بانک کارآفرین / کارگزاری بانک کارآفرین",
-      "product": "صندوق سرمایه‌گذاری مشترک کارگزاری کارآفرین (صدور و ابطالی)",
-      "from": 33.39,
-      "to": 33.33,
-      "delta": -0.06,
-      "oldRate": 33.39,
-      "newRate": 33.33,
-      "diff": -0.06
-    },
-    {
-      "id": "fund-negin-refah",
-      "bank": "بانک رفاه کارگران / کارگزاری بانک رفاه کارگران",
-      "product": "صندوق سرمایه‌گذاری نگین رفاه (صدور و ابطالی)",
-      "from": 28.25,
-      "to": 28.08,
-      "delta": -0.17,
-      "oldRate": 28.25,
-      "newRate": 28.08,
-      "diff": -0.17
-    },
-    {
-      "id": "fund-nikukari-farday-roshan",
-      "bank": "سبدگردان کاریزما",
-      "product": "صندوق سرمایه‌گذاری نیکوکاری فردای روشن (صدور و ابطالی)",
-      "from": 27.21,
-      "to": 27.19,
-      "delta": -0.02,
-      "oldRate": 27.21,
-      "newRate": 27.19,
-      "diff": -0.02
-    },
-    {
-      "id": "fund-noafarin-fintech",
-      "bank": "مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک",
-      "product": "صندوق سرمایه‌گذاری پیشگامان سرمایه نوآفرین (صدور و ابطالی)",
-      "from": 30.42,
-      "to": 30.36,
-      "delta": -0.06,
-      "oldRate": 30.42,
-      "newRate": 30.36,
-      "diff": -0.06
-    },
-    {
-      "id": "fund-ofogh-middle-east",
-      "bank": "بانک خاورمیانه / کارگزاری بانک خاورمیانه",
-      "product": "صندوق سرمایه‌گذاری مشترک افق کارگزاری بانک خاورمیانه (صدور و ابطالی)",
-      "from": 31.44,
-      "to": 31.4,
-      "delta": -0.04,
-      "oldRate": 31.44,
-      "newRate": 31.4,
-      "diff": -0.04
-    },
-    {
-      "id": "fund-omid-ansar",
-      "bank": "بانک سپه / تأمین سرمایه امید",
-      "product": "صندوق درآمد ثابت امید انصار (صدور و ابطالی)",
-      "from": 29.71,
-      "to": 29.68,
-      "delta": -0.03,
-      "oldRate": 29.71,
-      "newRate": 29.68,
-      "diff": -0.03
-    },
-    {
-      "id": "fund-omid-sepah",
-      "bank": "بانک سپه / مدیریت دارایی امید",
-      "product": "صندوق سرمایه‌گذاری گنجینه امید ایرانیان (صدور و ابطالی بانک سپه)",
-      "from": 28.42,
-      "to": 28.36,
-      "delta": -0.06,
-      "oldRate": 28.42,
-      "newRate": 28.36,
-      "diff": -0.06
-    },
-    {
-      "id": "fund-ooj-mellat",
-      "bank": "بانک ملت / تأمین سرمایه بانک ملت",
-      "product": "صندوق سرمایه‌گذاری اوج ملت (صدور و ابطالی)",
-      "from": 30.09,
-      "to": 30.06,
-      "delta": -0.03,
-      "oldRate": 30.09,
-      "newRate": 30.06,
-      "diff": -0.03
-    },
-    {
-      "id": "fund-piroozan-parsian",
-      "bank": "بانک پارسیان / تأمین سرمایه لوتوس پارسیان",
-      "product": "صندوق سرمایه‌گذاری مشترک پیروزان پارسیان (صدور و ابطالی)",
-      "from": 29.84,
-      "to": 29.78,
-      "delta": -0.06,
-      "oldRate": 29.84,
-      "newRate": 29.78,
-      "diff": -0.06
-    },
-    {
-      "id": "fund-rasa-algorithm",
-      "bank": "سبدگردان الگوریتم",
-      "product": "صندوق سرمایه‌گذاری راسا الگوریتم (صدور و ابطالی)",
-      "from": 31.04,
-      "to": 30.99,
-      "delta": -0.05,
-      "oldRate": 31.04,
-      "newRate": 30.99,
-      "diff": -0.05
-    },
-    {
-      "id": "fund-sayand-ayandeh",
-      "bank": "بانک آینده / کارگزاری بانک آینده",
-      "product": "صندوق درآمد ثابت گنجینه آینده روشن (ETF - صایند)",
-      "from": 37.29,
-      "to": 37.36,
-      "delta": 0.07,
-      "oldRate": 37.29,
-      "newRate": 37.36,
-      "diff": 0.07
-    },
-    {
-      "id": "fund-separ-eghtesad-bidar",
-      "bank": "سبدگردان اقتصاد بیدار",
-      "product": "صندوق درآمد ثابت سپر سرمایه بیدار (ETF - سپر)",
-      "from": 39.05,
-      "to": 38.98,
-      "delta": -0.07,
-      "oldRate": 39.05,
-      "newRate": 38.98,
-      "diff": -0.07
-    },
-    {
-      "id": "fund-sepidma-damavand",
-      "bank": "تأمین سرمایه دماوند",
-      "product": "صندوق درآمد ثابت سپید دماوند (ETF - سپیدما)",
-      "from": 36.48,
-      "to": 36.47,
-      "delta": -0.01,
-      "oldRate": 36.48,
-      "newRate": 36.47,
-      "diff": -0.01
-    },
-    {
-      "id": "fund-sobat-navid",
-      "bank": "سبدگردان نوید",
-      "product": "صندوق سرمایه‌گذاری ثبات نوید (صدور و ابطالی)",
-      "from": 34.54,
-      "to": 34.53,
-      "delta": -0.01,
-      "oldRate": 34.54,
-      "newRate": 34.53,
-      "diff": -0.01
-    },
-    {
-      "id": "fund-tosee-taavon-saba",
-      "bank": "بانک توسعه تعاون / سبدگردان اندیشه صبا",
-      "product": "صندوق سرمایه‌گذاری توسعه تعاون صبا (صدور و ابطالی)",
-      "from": 29.98,
-      "to": 29.86,
-      "delta": -0.12,
-      "oldRate": 29.98,
-      "newRate": 29.86,
-      "diff": -0.12
-    },
-    {
-      "id": "fund-yaghoot-agah",
-      "bank": "سبدگردان آگاه",
-      "product": "صندوق درآمد ثابت یاقوت آگاه (ETF - یاقوت)",
-      "from": 37.92,
-      "to": 37.76,
-      "delta": -0.16,
-      "oldRate": 37.92,
-      "newRate": 37.76,
-      "diff": -0.16
-    }
-  ],
+  "rateChanged": [],
   "amountChanged": [],
   "termChanged": [],
   "confidenceChanged": [],
   "revived": [],
   "staleNow": [],
   "summary": {
-    "added": 5,
-    "removed": 0,
-    "rateChanged": 39,
+    "added": 0,
+    "removed": 19,
+    "rateChanged": 0,
     "amountChanged": 0,
     "termChanged": 0,
     "confidenceChanged": 0,
     "revived": 0,
     "staleNow": 0,
-    "totalChanges": 44
+    "totalChanges": 19
   }
 }

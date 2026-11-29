@@ -23,7 +23,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { runSource } from './lib/http.mjs';
-import { foldForMatch, daysSince, today, slugify, faDisplayText, sanitizeDisplayText } from './lib/parse.mjs';
+import { foldForMatch, isDefunctBank, daysSince, today, slugify, faDisplayText, sanitizeDisplayText } from './lib/parse.mjs';
 import * as rade from './sources/rade.mjs';
 import * as banks from './sources/banks.mjs';
 import * as cbi from './sources/cbi.mjs';
@@ -205,6 +205,8 @@ export function mergeProducts(existing, incoming) {
 
   for (const raw of incoming) {
     if (!raw || !raw.product) continue;
+    // محصولات بانک‌های ادغام‌شده/منحل‌شده (مانند بانک آینده) هرگز دوباره وارد کاتالوگ نمی‌شوند
+    if (isDefunctBank(raw)) continue;
     const candidate = { ...raw };
     // رکورد بی‌شناسه نباید روی کلید undefined روی هم بیفتد؛ شناسه پایدار و
     // سازگار با الگوی مجاز (^[a-z0-9][a-z0-9-]*$) از کلید تطبیق ساخته می‌شود.

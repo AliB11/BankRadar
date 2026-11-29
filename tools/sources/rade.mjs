@@ -8,7 +8,7 @@
  */
 
 import { get, pool, runSource, unwrapPool } from '../lib/http.mjs';
-import { foldForMatch, normalizeText, parseRates, parseTomanAmount, slugify, stripTags, toNumber } from '../lib/parse.mjs';
+import { foldForMatch, isDefunctBank, normalizeText, parseRates, parseTomanAmount, slugify, stripTags, toNumber } from '../lib/parse.mjs';
 import { parseJalaliDate } from '../lib/jalali.mjs';
 
 export const BASE = 'https://www.rade.ir';
@@ -240,6 +240,7 @@ export function mapToProduct(url, html) {
   const bank = bankField || (meta.category === 'credit' && productTitle ? productTitle : 'نامشخص');
   const rawBankId = slugify(bank);
   const bankId = /^[a-z0-9][a-z0-9-]*$/.test(rawBankId) ? rawBankId : undefined;
+  if (isDefunctBank({ bank, bankId })) return null;
 
   const rateRaw =
     specSel(spec, 'نرخ سود وام', 'raw') ||

@@ -23,7 +23,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { runSource } from './lib/http.mjs';
-import { foldForMatch, daysSince, today, slugify, normalizeText, toNumber, matchBank, makeLatinId } from './lib/parse.mjs';
+import { foldForMatch, isDefunctBank, daysSince, today, slugify, normalizeText, toNumber, matchBank, makeLatinId } from './lib/parse.mjs';
 import { todayJalali, formatJalali } from './lib/jalali.mjs';
 import * as rade from './sources/rade.mjs';
 import * as banks from './sources/banks.mjs';
@@ -180,7 +180,9 @@ export function parseInputData(rawContent, filename = 'input.json', banksList = 
     const productTitle = normalizeText(raw.product || raw.name || raw.title || '');
     if (!productTitle) continue;
 
+    if (isDefunctBank(raw.bank || raw.bankName)) continue;
     const matchedBank = matchBank(raw.bank || raw.bankName, banksList);
+    if (isDefunctBank(matchedBank)) continue;
     const category = validCategories.has(raw.category) ? raw.category : 'loans';
 
     const rateNum = typeof raw.rate === 'number' ? raw.rate : toNumber(raw.rate) ?? 0;
