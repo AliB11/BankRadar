@@ -35,7 +35,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { get } from '../lib/http.mjs';
-import { normalizeText, foldForMatch, toNumber, today, matchBank, makeLatinId } from '../lib/parse.mjs';
+import { normalizeText, foldForMatch, isDefunctBank, toNumber, today, matchBank, makeLatinId } from '../lib/parse.mjs';
 import { jalaliToGregorian } from '../lib/jalali.mjs';
 
 const DEFAULT_SNAPSHOT_PATH = path.resolve(
@@ -146,7 +146,7 @@ export const KNOWN_FUNDS = Object.freeze({
   5115: { slug: 'sinad-sina', bankId: 'sina-amc', payout: 'none' },
   559: { slug: 'ganjin-avid', bankId: 'amin-ib', fullName: 'گنجینه یکم آوید', payout: 'none' },
   353: { slug: 'accord-arman-ati', bankId: 'arman-ati', fullName: 'آرمان آتی کوثر', payout: 'none' },
-  330: { slug: 'sayand-ayandeh', bankId: 'ayandeh', fullName: 'گنجینه آینده روشن', payout: 'none' },
+  330: { slug: 'sayand-ayandeh', bankId: 'ayandeh-brokerage', fullName: 'گنجینه آینده روشن', payout: 'none' },
   332: { slug: 'sokhand-khobregan', bankId: 'nikan-afagh', fullName: 'سپهر خبرگان نفت', payout: 'monthly' },
   333: { slug: 'sepas-tamadon', bankId: 'tamadon-ib', payout: 'none' },
   5104: { slug: 'sepidma-damavand', bankId: 'damavand-ib', fullName: 'سپید دماوند', payout: 'none' },
@@ -205,7 +205,7 @@ export const KNOWN_FUNDS = Object.freeze({
   187: { slug: 'mava-maskan', bankId: 'maskan', payout: 'monthly' },
   202: { slug: 'moshtarek-sanat-madan', bankId: 'sanat-madan', payout: 'monthly' },
   220: { slug: 'arzesh-afrinan-day', bankId: 'day', payout: 'monthly' },
-  268: { slug: 'gostaresh-farday-iranian', bankId: 'ayandeh', payout: 'monthly' },
+  268: { slug: 'gostaresh-farday-iranian', bankId: 'ayandeh-brokerage', payout: 'monthly' },
   262: { slug: 'moshtarek-karafarin', bankId: 'karafarin', payout: 'monthly' },
   223: { slug: 'asa-karafarin', bankId: 'karafarin', payout: 'none' },
   231: { slug: 'hazare-sevom-pad', bankId: 'pasargad', payout: 'monthly' },
@@ -653,6 +653,13 @@ export function mapFundToProduct(row, ctx = {}) {
     ? ['کد بورسی (سجام)', 'حساب معاملاتی نزد کارگزاری']
     : ['ثبت‌نام سجام', row.site ? `صدور و ابطال از طریق تارنمای صندوق (${row.site.replace(/^https?:\/\//, '')})` : 'صدور و ابطال از طریق مدیر صندوق'];
 
+  const managerTag = row.manager
+    ? (() => {
+        const stripped = row.manager.replace(/^(سبدگردان|تأمین سرمایه|کارگزاری|مشاور سرمایه‌گذاری)\s+/, '');
+        return isDefunctBank(stripped) ? row.manager : stripped;
+      })()
+    : null;
+
   const tags = [
     'صندوق درآمد ثابت',
     row.etf ? 'ETF' : 'صدور و ابطالی',
@@ -660,7 +667,7 @@ export function mapFundToProduct(row, ctx = {}) {
     payout === 'monthly' ? 'تقسیم سود ماهانه' : 'بدون تقسیم سود',
     ...(row.guarantor ? ['ضامن نقدشوندگی'] : []),
     ...(rate >= 35 ? ['بازدهی بالا'] : []),
-    ...(row.manager ? [row.manager.replace(/^(سبدگردان|تأمین سرمایه|کارگزاری|مشاور سرمایه‌گذاری)\s+/, '')] : []),
+    ...(managerTag ? [managerTag] : []),
   ].filter((t, i, arr) => t && arr.indexOf(t) === i);
 
   const guarantorNote = row.guarantor ? `ضامن نقدشوندگی: ${row.guarantor}` : null;

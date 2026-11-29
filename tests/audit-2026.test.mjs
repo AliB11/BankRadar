@@ -199,18 +199,80 @@ test('رابط صفر واقعی را نمایش می‌دهد، نرخ نامع
   assert.match(detailHTML(known), /هزینه کسر از اصل \(٪، اختیاری\)/);
 });
 
-test('محصول تاریخی هشدار دارد، در رتبه‌بندی شرکت نمی‌کند و صندوق مستقل باقی می‌ماند', async () => {
+test('محصول تاریخی هشدار دارد، در رتبه‌بندی شرکت نمی‌کند و صندوق مستقل کارگزاری باقی می‌ماند', async () => {
   const dataset = JSON.parse(await fs.readFile(path.join(root, 'data/products.json'), 'utf8'));
-  const bank = normalizeProduct(dataset.products.find((p) => p.id === 'ayandeh-shetab-23'), 0);
+  const historical = normalizeProduct(dataset.products.find((p) => p.id === 'refah-special-certificate-farmad'), 0);
   const fund = normalizeProduct(dataset.products.find((p) => p.id === 'fund-sayand-ayandeh'), 1);
-  assert.equal(bank.availability, 'historical');
+  assert.equal(historical.availability, 'historical');
   assert.notEqual(fund.availability, 'historical');
-  assert.match(cardHTML(bank), /تاریخی؛ عرضه جدید تأیید نشده/);
-  assert.match(detailHTML(bank), /گزیر/);
+  assert.equal(fund.bankId, 'ayandeh-brokerage');
+  assert.equal(fund.bank, 'کارگزاری بانک آینده');
+  assert.match(cardHTML(historical), /تاریخی؛ عرضه جدید تأیید نشده/);
+  assert.match(detailHTML(historical), /مهلت خرید/);
   const oldCategory = store.filters.category;
-  store.filters.category = bank.category;
-  assert.doesNotMatch(rankHTML([bank]), /data-action="detail"/);
+  store.filters.category = historical.category;
+  assert.doesNotMatch(rankHTML([historical]), /data-action="detail"/);
   store.filters.category = oldCategory;
+});
+
+test('محصولات بانک ادغام‌شده آینده حذف شده‌اند و خط لوله آن‌ها را بازنمی‌گرداند', async () => {
+  const { isDefunctBank, matchBank } = await import('../tools/lib/parse.mjs');
+  const { mapToProducts: mapDgshahr } = await import('../tools/sources/dgshahr.mjs');
+  const { mapToProducts: mapFinai } = await import('../tools/sources/finai.mjs');
+  const { parseInputData } = await import('../tools/sync-weekly.mjs');
+
+  const dataset = JSON.parse(await fs.readFile(path.join(root, 'data/products.json'), 'utf8'));
+  const banksData = JSON.parse(await fs.readFile(path.join(root, 'data/banks.json'), 'utf8'));
+
+  // هیچ محصول یا بانکی با شناسه منحل‌شده ayandeh در داده‌های منتشرشده نیست
+  assert.equal(dataset.products.some((p) => isDefunctBank(p)), false);
+  assert.equal(banksData.banks.some((b) => b.id === 'ayandeh'), false);
+  assert.ok(banksData.banks.some((b) => b.id === 'ayandeh-brokerage'));
+
+  // دو صندوق فعال بورسی زیر نظر نهاد مستقل کارگزاری حفظ شده‌اند
+  for (const id of ['fund-sayand-ayandeh', 'fund-gostaresh-farday-iranian']) {
+    const fund = dataset.products.find((p) => p.id === id);
+    assert.ok(fund, `صندوق ${id} باید حفظ شود`);
+    assert.equal(fund.bankId, 'ayandeh-brokerage');
+    assert.equal(fund.bank, 'کارگزاری بانک آینده');
+    assert.equal(fund.tags.includes('بانک آینده'), false);
+  }
+
+  // matchBank نام «بانک آینده» را به اشتباه به «کارگزاری بانک آینده» نمی‌چسباند
+  assert.equal(isDefunctBank(matchBank('بانک آینده', banksData.banks)), true);
+  assert.equal(isDefunctBank(matchBank('آینده', banksData.banks)), true);
+  assert.equal(matchBank('کارگزاری بانک آینده', banksData.banks).id, 'ayandeh-brokerage');
+
+  // همه منابع و دروازه‌های ادغام محصولات بانک آینده را کنار می‌گذارند
+  const radeHtml = `<table><tr><td>نام وام</td><td>طرح شتاب آینده</td></tr><tr><td>بانک</td><td>بانک آینده</td></tr><tr><td>نرخ سود وام</td><td>23 ٪</td></tr></table>`;
+  assert.equal(mapToProduct('https://www.rade.ir/loan-cash-loan/999999-test/', radeHtml), null);
+
+  const dgOut = mapDgshahr({
+    tierRows: [{ bank: 'بانک آینده', rate: 25, floor: 23, rateText: '۲۵٪', amountText: '۱ میلیارد تومان', minAmount: 1e9, termText: 'یک‌ساله', breakText: '' }],
+    schemeRows: [{ bank: 'بانک آینده', name: 'طرح شتاب', rate: 25, rateText: '۲۵٪', termText: '۱۲ ماه', termMonths: 12, minText: '۱ میلیون', minAmount: 1e6, maxAmount: null, withdrawal: '', perks: '' }],
+  }, { banks: banksData.banks });
+  assert.equal(dgOut.length, 0);
+
+  const finOut = mapFinai([
+    { bank: 'بانک آینده', approved: 20.5, ceiling: 25, ceilingText: 'تا ۲۵٪', minAmount: 1e9, minText: '۱ میلیارد تومان', note: '' },
+  ], { banks: banksData.banks });
+  assert.equal(finOut.products.length, 0);
+  assert.equal(finOut.corroboration.length, 0);
+
+  const imported = parseInputData([
+    { bank: 'بانک آینده', product: 'وام آزمایشی آینده', category: 'loans', rate: 23 },
+    { bank: 'بانک ملی ایران', product: 'وام آزمایشی ملی', category: 'loans', rate: 23 },
+  ], 'test.json', banksData.banks);
+  assert.equal(imported.length, 1);
+  assert.equal(imported[0].bankId, 'melli');
+
+  const { merged, stats } = mergeProducts([], [
+    { id: 'ayandeh-test', bank: 'بانک آینده', bankId: 'ayandeh', product: 'سپرده آینده', category: 'deposits', rate: 25 },
+    { id: 'melli-test', bank: 'بانک ملی ایران', bankId: 'melli', product: 'سپرده ملی', category: 'deposits', rate: 20.5 },
+  ]);
+  assert.equal(stats.added, 1);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].id, 'melli-test');
 });
 
 test('فیلتر بدون ضامن، محصول مختلط و نامعلوم را وارد نتیجه نمی‌کند', () => {
@@ -418,6 +480,7 @@ test('دروازه اعتبارسنجی مقادیر نامعتبر نوع عق�
     dataset.products[0].contractType = 'morabehe';
     dataset.products[0].source.kind = 'official';
     dataset.products[0].rateKnown = 'true';
+    dataset.products[1].bankId = 'ayandeh';
     await fs.writeFile(path.join(tmp, 'data/products.json'), JSON.stringify(dataset));
     await assert.rejects(
       promisify(execFile)(process.execPath, [path.join(tmp, 'scripts/validate-data.mjs')], { cwd: tmp }),
@@ -426,6 +489,7 @@ test('دروازه اعتبارسنجی مقادیر نامعتبر نوع عق�
         assert.match(error.stderr, /contractType/);
         assert.match(error.stderr, /نوع منبع/);
         assert.match(error.stderr, /rateKnown/);
+        assert.match(error.stderr, /ادغام‌شده/);
         return true;
       },
     );

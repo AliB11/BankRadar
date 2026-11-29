@@ -921,5 +921,37 @@
     "anomalies": {
       "total": 55
     }
+  },
+  {
+    "date": "2026-11-29",
+    "generatedAt": "2026-11-29T07:51:16.326Z",
+    "stats": {
+      "autoProducts": 691,
+      "curatedProducts": 80,
+      "freshnessPercent": 67,
+      "healthScore": 83,
+      "snapshotProducts": 6,
+      "staleProducts": 6,
+      "totalProducts": 771,
+      "verifiedIn7Days": 517
+    },
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.94,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
+    "counts": {
+      "credit": 162,
+      "deposits": 62,
+      "funds": 109,
+      "loans": 424,
+      "loyalty": 14,
+      "total": 771
+    },
+    "anomalies": {
+      "total": 53
+    }
   }
 ]

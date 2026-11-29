@@ -30,6 +30,7 @@ import { fetchResilient, summarizeAttempts } from '../lib/resilience.mjs';
 import {
   normalizeText,
   foldForMatch,
+  isDefunctBank,
   today,
   matchBank,
   makeLatinId,
@@ -113,8 +114,9 @@ export function mapToProducts(rows, opts = {}) {
   const corroboration = [];
 
   for (const row of rows) {
+    if (isDefunctBank(row.bank)) continue;
     const bank = matchBank(row.bank, banks);
-    if (!bank || bank.id === 'unknown') continue;
+    if (!bank || bank.id === 'unknown' || isDefunctBank(bank)) continue;
     const idBank = /^[a-z0-9][a-z0-9-]*$/.test(bank.id) ? bank.id : makeLatinId('bank', bank.name);
     if (row.ceiling == null) continue;
 

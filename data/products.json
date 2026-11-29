@@ -1,65 +1,17 @@
 {
-  "autoDiscovered": 709,
+  "autoDiscovered": 691,
   "counts": {
-    "credit": 168,
-    "deposits": 63,
+    "credit": 162,
+    "deposits": 62,
     "funds": 109,
-    "loans": 436,
+    "loans": 424,
     "loyalty": 14,
-    "total": 790
+    "total": 771
   },
   "disclaimer": "هر رکورد دارای منبع و تاریخ کنترل است. نرخ‌های سود تابع مصوبات شورای پول و اعتبار و بخشنامه‌های بانک مرکزی است و بانک‌ها می‌توانند شرایط را تغییر دهند. پیش از اقدام، شرایط را از منبع رسمی بانک تأیید کنید.",
-  "generatedAt": "2026-11-28T17:43:56.973Z",
+  "generatedAt": "2026-11-29T07:51:16.249Z",
   "generator": "tools/sync-weekly.mjs",
   "products": [
-    {
-      "amountLabel": "از ۱ میلیون تا مبالغ میلیاردی",
-      "audience": "سپرده‌گذاران آستانه‌پذیر بالای یک میلیارد تومان",
-      "availability": "historical",
-      "availabilityNote": "بانک آینده از ۱ آبان ۱۴۰۴ وارد فرایند گزیر شد و امور سپرده‌گذاران به بانک ملی واگذار شد؛ عرضه جدید این محصول تأیید نشده است.",
-      "availabilitySource": {
-        "kind": "regulator",
-        "title": "اطلاعیه بانک مرکزی درباره گزیر بانک آینده",
-        "url": "https://cbi.ir/showitem/33657.aspx"
-      },
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 56,
-      "category": "deposits",
-      "collateral": "ندارد",
-      "collateralKind": "none",
-      "confidence": "medium",
-      "desc": "بالاترین نرخ اسمی رصدشده در شبکه بانکی (تا ۲۵ درصد برای مانده‌های میلیاردی). نرخ‌های بالاتر از سقف مصوب ریسک گزارش‌نشدن و بازنگری یک‌طرفه دارد و باید با احتیاط و پس از تأیید شعبه ارزیابی شود.",
-      "digital": 76,
-      "friction": 84,
-      "id": "ayandeh-shetab-23",
-      "lastUpdated": "2026-09-06",
-      "maxAmount": null,
-      "minAmount": 1000000,
-      "product": "سپرده شتاب (۲۳٪ عمومی / تا ۲۵٪ برای مبالغ بالا)",
-      "rate": 25,
-      "rateKind": "profit",
-      "rateLabel": "تا ۲۵٪ برای مانده‌های بالای ۱ میلیارد تومان",
-      "requirements": [
-        "حداقل ۱ میلیون تومان برای پایه",
-        "مانده میلیاردی برای نرخ ۲۵٪"
-      ],
-      "source": {
-        "kind": "bank",
-        "title": "بانک آینده — طرح شتاب",
-        "url": "https://ba24.ir"
-      },
-      "speed": 68,
-      "stale": false,
-      "subcategory": "premium",
-      "tags": [
-        "بالاترین نرخ",
-        "لایه‌بندی مبلغی",
-        "ریسک بازنگری"
-      ],
-      "termLabel": "یک‌ساله با مانده‌گیری",
-      "termMonths": 12
-    },
     {
       "amountLabel": "مبلغ دلخواه؛ بدون آستانه اعلامی",
       "audience": "کاربران موبایل‌محور بلوبانک",
@@ -4564,61 +4516,6 @@
       "termMonths": 3
     },
     {
-      "amountLabel": "۵۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 55,
-      "category": "credit",
-      "ceilingContingent": false,
-      "collateral": "اعتبارسنجی",
-      "collateralKind": "credit-score",
-      "confidence": "medium",
-      "desc": "وام بدون ضامن زرین پلاس",
-      "digital": 60,
-      "extra": {
-        "installment": 4703800,
-        "loanType": "وام بدون ضامن",
-        "totalInterest": 6445600,
-        "totalWithInterest": 56445600
-      },
-      "friction": 72,
-      "id": "rade-704715",
-      "lastSeen": "2026-11-24",
-      "lastUpdated": null,
-      "maxAmount": 50000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام بدون ضامن زرین پلاس",
-      "rate": 23,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۲۳٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: اعتبارسنجی",
-        "هزینه جانبی: ۷.۵۰۰.۰۰۰ تومان شامل هزیته عملیات",
-        "قسط تقریبی: ۴,۷۰۳,۸۰۰ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-24",
-        "kind": "aggregator",
-        "title": "رده — وام بدون ضامن زرین پلاس",
-        "url": "https://www.rade.ir/loan-no-guarantor-loans/704715-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%b2%d8%b1%db%8c%d9%86-%d9%be%d9%84%d8%a7%d8%b3/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "no-guarantor",
-      "tags": [
-        "بدون ضامن",
-        "آینده"
-      ],
-      "termLabel": "۱۲ ماه",
-      "termMonths": 12
-    },
-    {
       "amountLabel": "۱۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -5995,61 +5892,6 @@
       "termMonths": 24
     },
     {
-      "amountLabel": "۵۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 86,
-      "category": "credit",
-      "ceilingContingent": false,
-      "collateral": "اعتبار شغلی, مسدودی سپرده",
-      "collateralKind": "mixed",
-      "confidence": "medium",
-      "desc": "طرح آینده داران ۱ بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 6803437,
-        "loanType": "وام خرید کالا",
-        "totalInterest": 820625,
-        "totalWithInterest": 40920625
-      },
-      "friction": 72,
-      "id": "rade-704847",
-      "lastSeen": "2026-11-24",
-      "lastUpdated": null,
-      "maxAmount": 50000000,
-      "minAmount": 1000000,
-      "multiPlan": false,
-      "product": "طرح آینده داران ۱ بانک آینده",
-      "rate": 7,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۷٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: اعتبار شغلی, مسدودی سپرده",
-        "هزینه جانبی: ۱۰۰ هزار تومان شامل: تشکیل پرونده و اعتبارسنجی",
-        "قسط تقریبی: ۶,۸۰۳,۴۳۷ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-24",
-        "kind": "aggregator",
-        "title": "رده — طرح آینده داران 1 بانک آینده",
-        "url": "https://www.rade.ir/loan-goods-loan/704847-%d8%b7%d8%b1%d8%ad-%d8%a2%db%8c%d9%86%d8%af%d9%87-%d8%af%d8%a7%d8%b1%d8%a7%d9%86-1-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "bnpl",
-      "tags": [
-        "وام کالا",
-        "آینده"
-      ],
-      "termLabel": "۲۴ ماه",
-      "termMonths": 24
-    },
-    {
       "amountLabel": "۱۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -6765,61 +6607,6 @@
       "termMonths": 48
     },
     {
-      "amountLabel": "۳۰۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 55,
-      "category": "credit",
-      "ceilingContingent": true,
-      "collateral": "ضامن رسمی, اعتبارسنجی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "طرح بهارانه بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 15711992,
-        "loanType": "وام بدون ضامن",
-        "totalInterest": 77087803,
-        "totalWithInterest": 377187803
-      },
-      "friction": 50,
-      "id": "rade-704861",
-      "lastSeen": "2026-11-26",
-      "lastUpdated": null,
-      "maxAmount": 300000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "طرح بهارانه بانک آینده",
-      "rate": 23,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۲۳٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی, اعتبارسنجی",
-        "هزینه جانبی: ۲۰۰ هزار تومان شامل: تشکیل پرونده",
-        "قسط تقریبی: ۱۵,۷۱۱,۹۹۲ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-26",
-        "kind": "aggregator",
-        "title": "رده — طرح بهارانه بانک آینده",
-        "url": "https://www.rade.ir/loan-no-guarantor-loans/704861-%d8%b7%d8%b1%d8%ad-%d8%a8%d9%87%d8%a7%d8%b1%d8%a7%d9%86%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "no-guarantor",
-      "tags": [
-        "بدون ضامن",
-        "آینده"
-      ],
-      "termLabel": "۲۴ ماه",
-      "termMonths": 24
-    },
-    {
       "amountLabel": "۵۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -7040,61 +6827,6 @@
       "termMonths": 36
     },
     {
-      "amountLabel": "۱ میلیارد تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 55,
-      "category": "credit",
-      "ceilingContingent": true,
-      "collateral": "مسدودی سپرده",
-      "collateralKind": "mixed",
-      "confidence": "medium",
-      "desc": "وام با سپرده ارزی بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 38709722,
-        "loanType": "وام فوری",
-        "totalInterest": 393549976,
-        "totalWithInterest": 1393607976
-      },
-      "friction": 72,
-      "id": "rade-704888",
-      "lastSeen": "2026-11-28",
-      "lastUpdated": null,
-      "maxAmount": 1000000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام با سپرده ارزی بانک آینده",
-      "rate": 23,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۲۳٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: مسدودی سپرده",
-        "هزینه جانبی: ۶۰ هزارتومان شامل تشکیل پرونده و اعتبار سنجی",
-        "قسط تقریبی: ۳۸,۷۰۹,۷۲۲ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-28",
-        "kind": "aggregator",
-        "title": "رده — وام با سپرده ارزی بانک آینده",
-        "url": "https://www.rade.ir/loan-instant-loan/704888-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a7%d8%b1%d8%b2%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "digital-loan",
-      "tags": [
-        "وام فوری",
-        "آینده"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
-    },
-    {
       "amountLabel": "۳۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -7203,61 +6935,6 @@
       ],
       "termLabel": "۶۰ ماه",
       "termMonths": 60
-    },
-    {
-      "amountLabel": "۵۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 86,
-      "category": "credit",
-      "ceilingContingent": false,
-      "collateral": "اعتبار شغلی",
-      "collateralKind": "mixed",
-      "confidence": "medium",
-      "desc": "طرح آینده‌داران بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 8504297,
-        "loanType": "وام خرید کالا",
-        "totalInterest": 1025781,
-        "totalWithInterest": 51025781
-      },
-      "friction": 72,
-      "id": "rade-704894",
-      "lastSeen": "2026-11-26",
-      "lastUpdated": null,
-      "maxAmount": 50000000,
-      "minAmount": 1000000,
-      "multiPlan": false,
-      "product": "طرح آینده‌داران بانک آینده",
-      "rate": 7,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۷٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: اعتبار شغلی",
-        "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام",
-        "قسط تقریبی: ۸,۵۰۴,۲۹۷ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-26",
-        "kind": "aggregator",
-        "title": "رده — طرح آینده‌داران بانک آینده",
-        "url": "https://www.rade.ir/loan-goods-loan/704894-%d8%b7%d8%b1%d8%ad-%d8%a2%db%8c%d9%86%d8%af%d9%87%d8%af%d8%a7%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "bnpl",
-      "tags": [
-        "وام کالا",
-        "آینده"
-      ],
-      "termLabel": "۶ ماه",
-      "termMonths": 6
     },
     {
       "amountLabel": "۵۰ میلیون تومان",
@@ -8080,61 +7757,6 @@
       "tags": [
         "وام کالا",
         "رفاه کارگران"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
-    },
-    {
-      "amountLabel": "۱۰۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 55,
-      "category": "credit",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی, مسدودی سپرده",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "طرح طراوت بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 3870972,
-        "loanType": "وام خرید کالا",
-        "totalInterest": 39354998,
-        "totalWithInterest": 139412998
-      },
-      "friction": 50,
-      "id": "rade-704959",
-      "lastSeen": "2026-11-26",
-      "lastUpdated": null,
-      "maxAmount": 100000000,
-      "minAmount": 20000000,
-      "multiPlan": false,
-      "product": "طرح طراوت بانک آینده",
-      "rate": 23,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۲۳٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی, مسدودی سپرده",
-        "هزینه جانبی: ۱۰۰ هزار تومان شامل تشکیل پرونده و اعتبارسنجی",
-        "قسط تقریبی: ۳,۸۷۰,۹۷۲ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-26",
-        "kind": "aggregator",
-        "title": "رده — طرح طراوت بانک آینده",
-        "url": "https://www.rade.ir/loan-goods-loan/704959-%d8%b7%d8%b1%d8%ad-%d8%b7%d8%b1%d8%a7%d9%88%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "bnpl",
-      "tags": [
-        "وام کالا",
-        "آینده"
       ],
       "termLabel": "۳۶ ماه",
       "termMonths": 36
@@ -14029,69 +13651,6 @@
       "termMonths": 2
     },
     {
-      "amountLabel": "۳ میلیارد تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "availability": "historical",
-      "availabilityNote": "بانک آینده از ۱ آبان ۱۴۰۴ وارد فرایند گزیر شد و امور سپرده‌گذاران به بانک ملی واگذار شد؛ عرضه جدید این محصول تأیید نشده است.",
-      "availabilitySource": {
-        "kind": "regulator",
-        "title": "اطلاعیه بانک مرکزی درباره گزیر بانک آینده",
-        "url": "https://cbi.ir/showitem/33657.aspx"
-      },
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 55,
-      "category": "loans",
-      "ceilingContingent": true,
-      "collateral": "ضامن رسمی, اعتبار شغلی, اعتبارسنجی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "طرح تسهیلاتی الماس بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 132419795,
-        "loanType": "وام نقدی",
-        "totalInterest": 972593863,
-        "totalWithInterest": 3972593863
-      },
-      "friction": 50,
-      "id": "rade-704684",
-      "lastSeen": "2026-11-28",
-      "lastUpdated": "2026-01-05",
-      "lastVerified": "2026-10-16",
-      "maxAmount": 3000000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "طرح تسهیلاتی الماس بانک آینده",
-      "rate": 23,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۲۳٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی, اعتبار شغلی, اعتبارسنجی",
-        "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام",
-        "قسط تقریبی: ۱۳۲,۴۱۹,۷۹۵ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-28",
-        "kind": "aggregator",
-        "title": "رده — طرح تسهیلاتی الماس بانک آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/704684-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa%db%8c-%d8%a7%d9%84%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "۳۰ ماه",
-      "termMonths": 30
-    },
-    {
       "amountLabel": "۱.۱ میلیارد تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -18187,61 +17746,6 @@
       "termMonths": 60
     },
     {
-      "amountLabel": "۱۰۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 92,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "اعتبار شغلی",
-      "collateralKind": "mixed",
-      "confidence": "medium",
-      "desc": "وام قرض‌الحسنه بانک آینده ویژه کارکنان دانشگاه آزاد",
-      "digital": 60,
-      "extra": {
-        "installment": 3030303,
-        "loanType": "وام قرض الحسنه",
-        "totalInterest": 8000000,
-        "totalWithInterest": 108000000
-      },
-      "friction": 72,
-      "id": "rade-704824",
-      "lastSeen": "2026-11-28",
-      "lastUpdated": null,
-      "maxAmount": 100000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام قرض‌الحسنه بانک آینده ویژه کارکنان دانشگاه آزاد",
-      "rate": 4,
-      "rateKind": "fee",
-      "rateKnown": true,
-      "rateLabel": "کارمزد ۴٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: اعتبار شغلی",
-        "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام",
-        "قسط تقریبی: ۳,۰۳۰,۳۰۳ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-28",
-        "kind": "aggregator",
-        "title": "رده — وام قرض‌الحسنه بانک آینده ویژه کارکنان دانشگاه آزاد",
-        "url": "https://www.rade.ir/loan-interest-free-loan/704824-%d9%88%d8%a7%d9%85-%d9%82%d8%b1%d8%b6%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%da%a9%d8%a7%d8%b1%da%a9%d9%86%d8%a7/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "qarz",
-      "tags": [
-        "قرض‌الحسنه",
-        "آینده"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
-    },
-    {
       "amountLabel": "۳۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -19175,61 +18679,6 @@
       ],
       "termLabel": "۴۸ ماه",
       "termMonths": 48
-    },
-    {
-      "amountLabel": "۲۰۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 55,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی, اعتبار شغلی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "تسهیلات با حساب وکالتی بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 5638094,
-        "loanType": "وام نقدی",
-        "totalInterest": 138285653,
-        "totalWithInterest": 338385563
-      },
-      "friction": 50,
-      "id": "rade-704844",
-      "lastSeen": "2026-11-24",
-      "lastUpdated": null,
-      "maxAmount": 200000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "تسهیلات با حساب وکالتی بانک آینده",
-      "rate": 23,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۲۳٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی, اعتبار شغلی",
-        "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام",
-        "قسط تقریبی: ۵,۶۳۸,۰۹۴ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-24",
-        "kind": "aggregator",
-        "title": "رده — تسهیلات با حساب وکالتی بانک آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/704844-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%88%da%a9%d8%a7%d9%84%d8%aa%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "۶۰ ماه",
-      "termMonths": 60
     },
     {
       "amountLabel": "۳۰۰ میلیون تومان",
@@ -21263,61 +20712,6 @@
       ],
       "termLabel": "۴۸ ماه",
       "termMonths": 48
-    },
-    {
-      "amountLabel": "۲۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 71,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "اعتبار شغلی",
-      "collateralKind": "mixed",
-      "confidence": "medium",
-      "desc": "طرح فرشتگان سلامت بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 693307,
-        "loanType": "وام نقدی",
-        "totalInterest": 4959037,
-        "totalWithInterest": 24741000
-      },
-      "friction": 72,
-      "id": "rade-704915",
-      "lastSeen": "2026-11-25",
-      "lastUpdated": null,
-      "maxAmount": 20000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "طرح فرشتگان سلامت بانک آینده",
-      "rate": 15,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۱۵٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: اعتبار شغلی",
-        "هزینه جانبی: ۵۸ هزار تومان شامل: تشکیل پرونده و اعتبارسنجی",
-        "قسط تقریبی: ۶۹۳,۳۰۷ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-25",
-        "kind": "aggregator",
-        "title": "رده — طرح فرشتگان سلامت بانک آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/704915-%d8%b7%d8%b1%d8%ad-%d9%81%d8%b1%d8%b4%d8%aa%da%af%d8%a7%d9%86-%d8%b3%d9%84%d8%a7%d9%85%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
     },
     {
       "amountLabel": "۲۰۰ میلیون تومان",
@@ -25721,61 +25115,6 @@
       "amountLabel": "۲۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 65,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "وام با میانگین حساب بانک‌ آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 7230479,
-        "loanType": "وام نقدی",
-        "totalInterest": 60297248,
-        "totalWithInterest": 257416000
-      },
-      "friction": 50,
-      "id": "rade-705042",
-      "lastSeen": "2026-11-27",
-      "lastUpdated": null,
-      "maxAmount": 200000000,
-      "minAmount": 10000000,
-      "multiPlan": false,
-      "product": "وام با میانگین حساب بانک‌ آینده",
-      "rate": 18,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۱۸٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی",
-        "هزینه جانبی: —",
-        "قسط تقریبی: ۷,۲۳۰,۴۷۹ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-27",
-        "kind": "aggregator",
-        "title": "رده — وام با میانگین حساب بانک‌ آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/705042-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
-    },
-    {
-      "amountLabel": "۲۰۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
       "bank": "بانک شهر",
       "bankId": "shahr",
       "benefit": 55,
@@ -26652,61 +25991,6 @@
       "termMonths": 24
     },
     {
-      "amountLabel": "۱ میلیارد تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 88,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی, سند ملکی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "وام به پشتوانه میانگین حساب بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 30421937,
-        "loanType": "وام نقدی",
-        "totalInterest": 95189748,
-        "totalWithInterest": 1096147748
-      },
-      "friction": 50,
-      "id": "rade-705071",
-      "lastSeen": "2026-11-27",
-      "lastUpdated": null,
-      "maxAmount": 1000000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام به پشتوانه میانگین حساب بانک آینده",
-      "rate": 6,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۶٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی, سند ملکی",
-        "هزینه جانبی: —",
-        "قسط تقریبی: ۳۰,۴۲۱,۹۳۷ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-27",
-        "kind": "aggregator",
-        "title": "رده — وام به پشتوانه میانگین حساب بانک آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/705071-%d9%88%d8%a7%d9%85-%d8%a8%d9%87-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
-    },
-    {
       "amountLabel": "۵۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -27201,60 +26485,6 @@
       "termMonths": 60
     },
     {
-      "amountLabel": "۲۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 92,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "تسهیلات با پشتوانه حساب قرض الحسنه بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": null,
-        "loanType": "وام نقدی",
-        "totalInterest": null,
-        "totalWithInterest": null
-      },
-      "friction": 50,
-      "id": "rade-705087",
-      "lastSeen": "2026-11-28",
-      "lastUpdated": null,
-      "maxAmount": 20000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "تسهیلات با پشتوانه حساب قرض الحسنه بانک آینده",
-      "rate": 4,
-      "rateKind": "fee",
-      "rateKnown": true,
-      "rateLabel": "کارمزد ۴٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی",
-        "هزینه جانبی: —"
-      ],
-      "source": {
-        "checked": "2026-11-28",
-        "kind": "aggregator",
-        "title": "رده — تسهیلات با پشتوانه حساب قرض الحسنه بانک آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/705087-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%82%d8%b1%d8%b6-%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d8%a8%d8%a7%d9%86/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "متغیر",
-      "termMonths": null
-    },
-    {
       "amountLabel": "۲۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -27308,60 +26538,6 @@
       ],
       "termLabel": "۳۶ ماه",
       "termMonths": 36
-    },
-    {
-      "amountLabel": "متغیر",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 90,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "مسدودی سپرده",
-      "collateralKind": "mixed",
-      "confidence": "medium",
-      "desc": "طرح جدید کاریز بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": null,
-        "loanType": "وام نقدی",
-        "totalInterest": null,
-        "totalWithInterest": null
-      },
-      "friction": 72,
-      "id": "rade-705090",
-      "lastSeen": "2026-11-28",
-      "lastUpdated": null,
-      "maxAmount": null,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "طرح جدید کاریز بانک آینده",
-      "rate": 5,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۵٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: مسدودی سپرده",
-        "هزینه جانبی: —"
-      ],
-      "source": {
-        "checked": "2026-11-28",
-        "kind": "aggregator",
-        "title": "رده — طرح جدید کاریز بانک آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/705090-%d8%b7%d8%b1%d8%ad-%d8%ac%d8%af%db%8c%d8%af-%da%a9%d8%a7%d8%b1%db%8c%d8%b2-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "۲۴ ماه",
-      "termMonths": 24
     },
     {
       "amountLabel": "۴۰۰ میلیون تومان",
@@ -29050,176 +28226,6 @@
       ],
       "termLabel": "۳۶ ماه",
       "termMonths": 36
-    },
-    {
-      "amountLabel": "۱۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 65,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "وام تعمیرات مسکن بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": null,
-        "loanType": "وام تعمیرات مسکن",
-        "totalInterest": null,
-        "totalWithInterest": null
-      },
-      "friction": 50,
-      "id": "rade-705144",
-      "lastSeen": "2026-11-28",
-      "lastUpdated": null,
-      "maxAmount": 10000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام تعمیرات مسکن بانک آینده",
-      "rate": 18,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۱۸٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی",
-        "هزینه جانبی: —"
-      ],
-      "source": {
-        "checked": "2026-11-28",
-        "kind": "aggregator",
-        "title": "رده — وام تعمیرات مسکن بانک آینده",
-        "url": "https://www.rade.ir/loan-home-repair-loans/705144-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "housing",
-      "tags": [
-        "تعمیر مسکن",
-        "آینده"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
-    },
-    {
-      "amountLabel": "۱۵ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "availability": "historical",
-      "availabilityNote": "بانک آینده از ۱ آبان ۱۴۰۴ وارد فرایند گزیر شد و امور سپرده‌گذاران به بانک ملی واگذار شد؛ عرضه جدید این محصول تأیید نشده است.",
-      "availabilitySource": {
-        "kind": "regulator",
-        "title": "اطلاعیه بانک مرکزی درباره گزیر بانک آینده",
-        "url": "https://cbi.ir/showitem/33657.aspx"
-      },
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 65,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "وام خودرو بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": null,
-        "loanType": "وام خودرو",
-        "totalInterest": null,
-        "totalWithInterest": null
-      },
-      "friction": 50,
-      "id": "rade-705146",
-      "lastSeen": "2026-11-28",
-      "lastUpdated": "2026-08-03",
-      "lastVerified": "2026-10-16",
-      "maxAmount": 15000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام خودرو بانک آینده",
-      "rate": 18,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۱۸٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی",
-        "هزینه جانبی: —"
-      ],
-      "source": {
-        "checked": "2026-11-28",
-        "kind": "aggregator",
-        "title": "رده — وام خودرو بانک آینده",
-        "url": "https://www.rade.ir/loan-car-loan/705146-%d9%88%d8%a7%d9%85-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "car",
-      "tags": [
-        "وام خودرو",
-        "آینده"
-      ],
-      "termLabel": "۳۶ ماه",
-      "termMonths": 36
-    },
-    {
-      "amountLabel": "متغیر",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 65,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "مسدودی سپرده",
-      "collateralKind": "mixed",
-      "confidence": "medium",
-      "desc": "وام با سپرده بلندمدت بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": null,
-        "loanType": "وام نقدی",
-        "totalInterest": null,
-        "totalWithInterest": null
-      },
-      "friction": 72,
-      "id": "rade-705147",
-      "lastSeen": "2026-11-27",
-      "lastUpdated": null,
-      "maxAmount": null,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام با سپرده بلندمدت بانک آینده",
-      "rate": 18,
-      "rateKind": "profit",
-      "rateKnown": true,
-      "rateLabel": "سود ۱۸٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: مسدودی سپرده",
-        "هزینه جانبی: —"
-      ],
-      "source": {
-        "checked": "2026-11-27",
-        "kind": "aggregator",
-        "title": "رده — وام با سپرده بلندمدت بانک آینده",
-        "url": "https://www.rade.ir/loan-cash-loan/705147-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "cash",
-      "tags": [
-        "وام نقدی",
-        "آینده"
-      ],
-      "termLabel": "۳۵ ماه",
-      "termMonths": 35
     },
     {
       "amountLabel": "۵۰۰ میلیون تومان",
@@ -31410,61 +30416,6 @@
       "tags": [
         "وام ازدواج",
         "اقتصاد نوین"
-      ],
-      "termLabel": "۱۲۰ ماه",
-      "termMonths": 120
-    },
-    {
-      "amountLabel": "۳۵۰ میلیون تومان",
-      "audience": "متقاضیان تسهیلات بانکی",
-      "autoDiscovered": true,
-      "bank": "بانک آینده",
-      "bankId": "ayandeh",
-      "benefit": 92,
-      "category": "loans",
-      "ceilingContingent": false,
-      "collateral": "ضامن رسمی",
-      "collateralKind": "guarantor",
-      "confidence": "medium",
-      "desc": "وام ازدواج بانک آینده",
-      "digital": 60,
-      "extra": {
-        "installment": 3181818,
-        "loanType": "وام ازدواج",
-        "totalInterest": 77000000,
-        "totalWithInterest": 427000000
-      },
-      "friction": 50,
-      "id": "rade-705237",
-      "lastSeen": "2026-11-25",
-      "lastUpdated": null,
-      "maxAmount": 350000000,
-      "minAmount": null,
-      "multiPlan": false,
-      "product": "وام ازدواج بانک آینده",
-      "rate": 4,
-      "rateKind": "fee",
-      "rateKnown": true,
-      "rateLabel": "کارمزد ۴٪",
-      "regulatory": false,
-      "requirements": [
-        "ضمانت: ضامن رسمی",
-        "هزینه جانبی: —",
-        "قسط تقریبی: ۳,۱۸۱,۸۱۸ تومان"
-      ],
-      "source": {
-        "checked": "2026-11-25",
-        "kind": "aggregator",
-        "title": "رده — وام ازدواج بانک آینده",
-        "url": "https://www.rade.ir/loan-marriage-loan/705237-%d9%88%d8%a7%d9%85-%d8%a7%d8%b2%d8%af%d9%88%d8%a7%d8%ac-%d8%a8%d8%a7%d9%86%da%a9-%d8%a2%db%8c%d9%86%d8%af%d9%87/"
-      },
-      "sourceKind": "aggregator",
-      "speed": 60,
-      "stale": false,
-      "subcategory": "marriage",
-      "tags": [
-        "وام ازدواج",
-        "آینده"
       ],
       "termLabel": "۱۲۰ ماه",
       "termMonths": 120
@@ -39220,8 +38171,8 @@
       "amountLabel": "هر واحد حدود ۱ هزار تومان — حداقل صدور طبق امیدنامه",
       "audience": "سرمایه‌گذاران کم‌ریسک متقاضی واریز سود ماهانه بدون نیاز به معاملات برخط",
       "autoDiscovered": true,
-      "bank": "بانک آینده / کارگزاری بانک آینده",
-      "bankId": "ayandeh",
+      "bank": "کارگزاری بانک آینده",
+      "bankId": "ayandeh-brokerage",
       "benefit": 78,
       "category": "funds",
       "collateral": "ندارد — ابطال واحدها از طریق مدیر صندوق",
@@ -39280,7 +38231,7 @@
         "صدور و ابطالی",
         "گسترش فردای ایرانیان",
         "تقسیم سود ماهانه",
-        "بانک آینده"
+        "کارگزاری بانک آینده"
       ],
       "termLabel": "روزشمار — واریز سود ماهانه؛ ابطال از طریق مدیر صندوق (چند روز کاری)",
       "termMonths": null
@@ -43164,8 +42115,8 @@
       "amountLabel": "هر واحد حدود ۳.۳ هزار تومان — خرید در سامانهٔ معاملات برخط کارگزاری",
       "audience": "دارندگان کد بورسی که نقدشوندگی روزانه و سود بالاتر از سپرده می‌خواهند",
       "autoDiscovered": true,
-      "bank": "بانک آینده / کارگزاری بانک آینده",
-      "bankId": "ayandeh",
+      "bank": "کارگزاری بانک آینده",
+      "bankId": "ayandeh-brokerage",
       "benefit": 86,
       "category": "funds",
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
@@ -43225,7 +42176,7 @@
         "صایند",
         "بدون تقسیم سود",
         "بازدهی بالا",
-        "بانک آینده"
+        "کارگزاری بانک آینده"
       ],
       "termLabel": "روزشمار — سود در NAV انباشته می‌شود؛ نقدشوندگی در ساعات معاملات بورس",
       "termMonths": null

@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-11-28T12:43:51.214Z",
-  "lastRun": "2026-11-28T12:43:05.428Z",
+  "generatedAt": "2026-11-29T07:51:20.396Z",
+  "lastRun": "2026-11-28T17:44:55.746Z",
   "lastRunMode": "weekly-sync",
   "counts": {
-    "credit": 168,
-    "deposits": 63,
+    "credit": 162,
+    "deposits": 62,
     "funds": 109,
-    "loans": 431,
+    "loans": 424,
     "loyalty": 14,
-    "total": 785
+    "total": 771
   },
   "freshness": {
-    "d7": 477,
+    "d7": 466,
     "d30": 14,
-    "d90": 181,
+    "d90": 178,
     "older": 107,
     "unknown": 6,
-    "total": 785,
+    "total": 771,
     "medianDays": 4
   },
   "categoryFreshness": {
     "deposits": {
-      "total": 63,
+      "total": 62,
       "fresh": 5,
       "recent": 5,
-      "aging": 17,
+      "aging": 16,
       "stale": 31,
       "unknown": 5
     },
     "credit": {
-      "total": 168,
-      "fresh": 103,
+      "total": 162,
+      "fresh": 97,
       "recent": 1,
       "aging": 47,
       "stale": 16,
       "unknown": 1
     },
     "loans": {
-      "total": 431,
-      "fresh": 275,
+      "total": 424,
+      "fresh": 270,
       "recent": 5,
-      "aging": 94,
-      "stale": 57,
+      "aging": 93,
+      "stale": 56,
       "unknown": 0
     },
     "loyalty": {
@@ -56,8 +56,8 @@
       "total": 109,
       "fresh": 94,
       "recent": 3,
-      "aging": 9,
-      "stale": 3,
+      "aging": 8,
+      "stale": 4,
       "unknown": 0
     }
   },
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 193
+      "parsed": 199
     },
     {
       "name": "bank-sites",
@@ -264,7 +264,7 @@
   ],
   "degradedSources": [],
   "crosscheck": {
-    "generatedAt": "2026-11-28T12:04:54.545Z",
+    "generatedAt": "2026-11-28T17:26:02.133Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,

@@ -10,7 +10,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { daysSince, today } from '../tools/lib/parse.mjs';
+import { DEFUNCT_BANK_IDS, daysSince, isDefunctBank, today } from '../tools/lib/parse.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -49,6 +49,7 @@ function checkProduct(p, index, productSchema = {}) {
     if (p[field] == null || p[field] === '') err(`${at}: فیلد الزامی «${field}» خالی است`);
   }
   if (p.id && !ID_RE.test(p.id)) err(`${at}: شناسه با الگوی مجاز مطابق نیست`);
+  if (isDefunctBank(p)) err(`${at}: محصول متعلق به بانک ادغام‌شده/منحل‌شده است`);
   if (p.category && !CATEGORIES.has(p.category)) err(`${at}: دسته‌بندی نامعتبر «${p.category}»`);
   if (p.confidence && !CONFIDENCE.has(p.confidence)) err(`${at}: سطح اطمینان نامعتبر «${p.confidence}»`);
   if (p.lastUpdated && !ISO_RE.test(p.lastUpdated)) err(`${at}: تاریخ به‌روزرسانی ISO نیست`);
@@ -191,6 +192,11 @@ async function main() {
     if (!Array.isArray(banks.banks) || banks.banks.length === 0) err('banks.json: فهرست بانک‌ها خالی است');
     const bankIds = new Set(banks.banks.map((b) => b.id));
     if (bankIds.size !== banks.banks.length) err('banks.json: شناسه بانک تکراری وجود دارد');
+    for (const b of banks.banks) {
+      if (DEFUNCT_BANK_IDS.has(String(b.id || '').toLowerCase())) {
+        err(`banks.json: بانک ادغام‌شده/منحل‌شده «${b.id}» نباید در فهرست بانک‌ها باشد`);
+      }
+    }
   } catch (e) {
     err(`خواندن banks.json ناموفق بود: ${e.message}`);
   }
