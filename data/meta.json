@@ -1,42 +1,42 @@
 {
-  "autoDiscovered": 692,
+  "autoDiscovered": 693,
   "counts": {
     "credit": 163,
     "deposits": 62,
     "funds": 109,
-    "loans": 424,
+    "loans": 425,
     "loyalty": 14,
-    "total": 772
+    "total": 773
   },
   "freshness": {
     "d30": 19,
-    "d7": 462,
-    "d90": 177,
-    "medianDays": 4,
-    "older": 108,
-    "total": 772,
+    "d7": 463,
+    "d90": 175,
+    "medianDays": 3,
+    "older": 110,
+    "total": 773,
     "unknown": 6
   },
-  "lastRun": "2026-11-30T14:06:40.949Z",
-  "lastRunDurationMs": 195145,
+  "lastRun": "2026-12-01T21:41:53.362Z",
+  "lastRunDurationMs": 178583,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-11-30T14:03:25.804Z",
+  "productsGeneratedAt": "2026-12-01T21:38:54.779Z",
   "sources": [
     {
-      "attempted": 150,
-      "discovered": 627,
+      "attempted": 133,
+      "discovered": 628,
       "failures": 1,
       "fresh": 120,
-      "ms": 23241,
+      "ms": 22815,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 147,
-      "rotated": 30
+      "parsed": 131,
+      "rotated": 13
     },
     {
       "detail": [
         {
-          "ageDays": 78,
+          "ageDays": 80,
           "id": "blubank",
           "ok": true,
           "rates": [
@@ -83,7 +83,7 @@
           "url": "https://banksepah.ir/سپرده"
         },
         {
-          "ageDays": 1126,
+          "ageDays": 1128,
           "empty": true,
           "id": "eghtesad-novin",
           "ok": false,
@@ -111,7 +111,7 @@
           "via": "direct"
         },
         {
-          "ageDays": 1531,
+          "ageDays": 1532,
           "empty": true,
           "id": "refah",
           "ok": false,
@@ -119,7 +119,7 @@
           "via": "wayback"
         },
         {
-          "ageDays": 1622,
+          "ageDays": 1623,
           "empty": true,
           "id": "maskan",
           "ok": false,
@@ -127,7 +127,7 @@
           "via": "wayback"
         },
         {
-          "ageDays": 527,
+          "ageDays": 528,
           "empty": true,
           "id": "karafarin",
           "ok": false,
@@ -135,7 +135,7 @@
           "via": "wayback"
         },
         {
-          "ageDays": 1642,
+          "ageDays": 1643,
           "empty": true,
           "id": "shahr",
           "ok": false,
@@ -149,14 +149,14 @@
           "url": "https://www.sinabank.ir/"
         },
         {
-          "ageDays": 1699,
+          "ageDays": 1700,
           "id": "mehr-iran",
           "ok": false,
           "url": "https://www.qmb.ir/",
           "via": "wayback"
         },
         {
-          "ageDays": 1312,
+          "ageDays": 1313,
           "empty": true,
           "id": "resalat",
           "ok": false,
@@ -171,7 +171,7 @@
           "via": "direct"
         },
         {
-          "ageDays": 1864,
+          "ageDays": 1865,
           "empty": true,
           "id": "middle-east",
           "ok": false,
@@ -179,7 +179,7 @@
           "via": "wayback"
         },
         {
-          "ageDays": 543,
+          "ageDays": 545,
           "empty": true,
           "id": "keshavarzi",
           "ok": false,
@@ -200,7 +200,7 @@
           "via": "direct"
         },
         {
-          "ageDays": 196,
+          "ageDays": 197,
           "empty": true,
           "id": "tobank",
           "ok": false,
@@ -209,7 +209,7 @@
         }
       ],
       "empty": 14,
-      "ms": 129697,
+      "ms": 124825,
       "name": "bank-sites",
       "ok": true,
       "reachable": 1,
@@ -226,7 +226,7 @@
           "url": "https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index"
         }
       ],
-      "ms": 25164,
+      "ms": 11939,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -242,7 +242,7 @@
     },
     {
       "degraded": true,
-      "ms": 3346,
+      "ms": 3093,
       "name": "dgshahr.com",
       "observedAt": "2026-10-12",
       "ok": true,
@@ -256,9 +256,9 @@
       "agreed": 8,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1436,
+      "ms": 2033,
       "name": "finai.ir",
-      "observedAt": "2026-11-30",
+      "observedAt": "2026-12-01",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -267,12 +267,12 @@
     {
       "etf": 48,
       "issuance": 55,
-      "ms": 3839,
+      "ms": 4384,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 372232,
+        "bytes": 372087,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -285,7 +285,7 @@
     {
       "matched": 6,
       "mismatched": 0,
-      "ms": 8265,
+      "ms": 9152,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -293,7 +293,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-11-30T14:06:32.575Z",
+          "observedAt": "2026-12-01T21:41:43.974Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -302,7 +302,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-11-30T14:06:33.404Z",
+          "observedAt": "2026-12-01T21:41:45.542Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -311,7 +311,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-11-30T14:06:37.910Z",
+          "observedAt": "2026-12-01T21:41:49.512Z",
           "ok": true,
           "values": 6,
           "via": "direct"
