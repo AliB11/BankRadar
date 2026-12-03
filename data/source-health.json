@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T21:41:53.596Z",
-  "lastRun": "2026-12-01T21:41:53.362Z",
+  "generatedAt": "2026-12-03T02:47:25.040Z",
+  "lastRun": "2026-12-03T02:47:24.960Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 163,
@@ -12,44 +12,44 @@
   },
   "freshness": {
     "d7": 463,
-    "d30": 19,
-    "d90": 175,
-    "older": 110,
+    "d30": 8,
+    "d90": 179,
+    "older": 117,
     "unknown": 6,
     "total": 773,
-    "medianDays": 3
+    "medianDays": 5
   },
   "categoryFreshness": {
     "deposits": {
       "total": 62,
       "fresh": 0,
-      "recent": 10,
-      "aging": 16,
+      "recent": 5,
+      "aging": 21,
       "stale": 31,
       "unknown": 5
     },
     "credit": {
       "total": 163,
       "fresh": 98,
-      "recent": 1,
+      "recent": 0,
       "aging": 46,
-      "stale": 17,
+      "stale": 18,
       "unknown": 1
     },
     "loans": {
       "total": 425,
       "fresh": 271,
-      "recent": 5,
-      "aging": 93,
-      "stale": 56,
+      "recent": 0,
+      "aging": 97,
+      "stale": 57,
       "unknown": 0
     },
     "loyalty": {
       "total": 14,
       "fresh": 0,
       "recent": 0,
-      "aging": 13,
-      "stale": 1,
+      "aging": 8,
+      "stale": 6,
       "unknown": 0
     },
     "funds": {
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 131
+      "parsed": 147
     },
     {
       "name": "bank-sites",
@@ -229,7 +229,7 @@
       "reached": 1,
       "targets": 24,
       "viaFallback": 1,
-      "empty": 14
+      "empty": 13
     },
     {
       "name": "macro-indicators",
@@ -251,7 +251,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-01",
+      "observedAt": "2026-12-03",
       "parsed": 0
     },
     {
@@ -272,7 +272,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-01T21:41:53.126Z",
+    "generatedAt": "2026-12-03T02:47:24.895Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
