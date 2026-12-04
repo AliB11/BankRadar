@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T02:47:25.040Z",
-  "lastRun": "2026-12-03T02:47:24.960Z",
+  "generatedAt": "2026-12-04T04:39:46.876Z",
+  "lastRun": "2026-12-04T04:39:46.761Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 163,
@@ -11,13 +11,13 @@
     "total": 773
   },
   "freshness": {
-    "d7": 463,
-    "d30": 8,
+    "d7": 462,
+    "d30": 9,
     "d90": 179,
     "older": 117,
     "unknown": 6,
     "total": 773,
-    "medianDays": 5
+    "medianDays": 6
   },
   "categoryFreshness": {
     "deposits": {
@@ -30,8 +30,8 @@
     },
     "credit": {
       "total": 163,
-      "fresh": 98,
-      "recent": 0,
+      "fresh": 97,
+      "recent": 1,
       "aging": 46,
       "stale": 18,
       "unknown": 1
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositShort3m",
@@ -180,7 +180,7 @@
       "value": 33.94,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "loanRateCeiling",
@@ -212,7 +212,7 @@
       "value": 31.9,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     }
   ],
   "sources": [
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 147
+      "parsed": 146
     },
     {
       "name": "bank-sites",
@@ -229,7 +229,7 @@
       "reached": 1,
       "targets": 24,
       "viaFallback": 1,
-      "empty": 13
+      "empty": 14
     },
     {
       "name": "macro-indicators",
@@ -251,7 +251,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-03",
+      "observedAt": "2026-12-04",
       "parsed": 0
     },
     {
@@ -265,20 +265,30 @@
       "status": "ok",
       "ok": true,
       "matched": 6,
-      "mismatched": 0
+      "mismatched": 1
     }
   ],
   "degradedSources": [
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-03T02:47:24.895Z",
+    "generatedAt": "2026-12-04T04:39:46.654Z",
     "summary": {
       "matched": 6,
-      "mismatched": 0,
+      "mismatched": 1,
       "unverified": 0
     },
-    "mismatches": []
+    "mismatches": [
+      {
+        "key": "interbankRate",
+        "label": "نرخ سود بازار بین‌بانکی",
+        "ours": 33.94,
+        "status": "mismatch",
+        "seen": [
+          "nabzgheymat: 34"
+        ]
+      }
+    ]
   },
   "linkHealth": {
     "total": 23,
