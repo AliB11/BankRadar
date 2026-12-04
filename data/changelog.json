@@ -1,155 +1,21 @@
 {
   "added": [],
-  "removed": [
-    {
-      "id": "ayandeh-shetab-23",
-      "bank": "بانک آینده",
-      "product": "سپرده شتاب (۲۳٪ عمومی / تا ۲۵٪ برای مبالغ بالا)",
-      "category": "deposits",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704715",
-      "bank": "بانک آینده",
-      "product": "وام بدون ضامن زرین پلاس",
-      "category": "credit",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704847",
-      "bank": "بانک آینده",
-      "product": "طرح آینده داران ۱ بانک آینده",
-      "category": "credit",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704861",
-      "bank": "بانک آینده",
-      "product": "طرح بهارانه بانک آینده",
-      "category": "credit",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704888",
-      "bank": "بانک آینده",
-      "product": "وام با سپرده ارزی بانک آینده",
-      "category": "credit",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704894",
-      "bank": "بانک آینده",
-      "product": "طرح آینده‌داران بانک آینده",
-      "category": "credit",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704959",
-      "bank": "بانک آینده",
-      "product": "طرح طراوت بانک آینده",
-      "category": "credit",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704684",
-      "bank": "بانک آینده",
-      "product": "طرح تسهیلاتی الماس بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704824",
-      "bank": "بانک آینده",
-      "product": "وام قرض‌الحسنه بانک آینده ویژه کارکنان دانشگاه آزاد",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704844",
-      "bank": "بانک آینده",
-      "product": "تسهیلات با حساب وکالتی بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-704915",
-      "bank": "بانک آینده",
-      "product": "طرح فرشتگان سلامت بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705042",
-      "bank": "بانک آینده",
-      "product": "وام با میانگین حساب بانک‌ آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705071",
-      "bank": "بانک آینده",
-      "product": "وام به پشتوانه میانگین حساب بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705087",
-      "bank": "بانک آینده",
-      "product": "تسهیلات با پشتوانه حساب قرض الحسنه بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705090",
-      "bank": "بانک آینده",
-      "product": "طرح جدید کاریز بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705144",
-      "bank": "بانک آینده",
-      "product": "وام تعمیرات مسکن بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705146",
-      "bank": "بانک آینده",
-      "product": "وام خودرو بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705147",
-      "bank": "بانک آینده",
-      "product": "وام با سپرده بلندمدت بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    },
-    {
-      "id": "rade-705237",
-      "bank": "بانک آینده",
-      "product": "وام ازدواج بانک آینده",
-      "category": "loans",
-      "reason": "no-longer-seen"
-    }
-  ],
-  "rateChanged": [],
   "amountChanged": [],
-  "termChanged": [],
   "confidenceChanged": [],
+  "rateChanged": [],
+  "removed": [],
   "revived": [],
   "staleNow": [],
   "summary": {
     "added": 0,
-    "removed": 19,
-    "rateChanged": 0,
     "amountChanged": 0,
-    "termChanged": 0,
     "confidenceChanged": 0,
+    "rateChanged": 0,
+    "removed": 0,
     "revived": 0,
     "staleNow": 0,
-    "totalChanges": 19
-  }
+    "termChanged": 0,
+    "totalChanges": 0
+  },
+  "termChanged": []
 }

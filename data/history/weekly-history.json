@@ -891,24 +891,8 @@
     "transparencyAvg": 66
   },
   {
-    "date": "2026-11-28",
-    "generatedAt": "2026-11-28T17:44:55.746Z",
-    "stats": {
-      "autoProducts": 709,
-      "curatedProducts": 81,
-      "freshnessPercent": 67,
-      "healthScore": 84,
-      "snapshotProducts": 6,
-      "staleProducts": 6,
-      "totalProducts": 790,
-      "verifiedIn7Days": 533
-    },
-    "macro": {
-      "depositCap1y": 20.5,
-      "inflationAnnual": 76.8,
-      "interbankRate": 33.94,
-      "loanRateCeiling": 23,
-      "realDepositReturn": -31.8
+    "anomalies": {
+      "total": 55
     },
     "counts": {
       "credit": 168,
@@ -918,29 +902,29 @@
       "loyalty": 14,
       "total": 790
     },
-    "anomalies": {
-      "total": 55
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "generatedAt": "2026-11-29T07:51:16.326Z",
-    "stats": {
-      "autoProducts": 691,
-      "curatedProducts": 80,
-      "freshnessPercent": 67,
-      "healthScore": 83,
-      "snapshotProducts": 6,
-      "staleProducts": 6,
-      "totalProducts": 771,
-      "verifiedIn7Days": 517
-    },
+    "date": "2026-11-28",
+    "generatedAt": "2026-11-28T17:44:55.746Z",
     "macro": {
       "depositCap1y": 20.5,
       "inflationAnnual": 76.8,
       "interbankRate": 33.94,
       "loanRateCeiling": 23,
       "realDepositReturn": -31.8
+    },
+    "stats": {
+      "autoProducts": 709,
+      "curatedProducts": 81,
+      "freshnessPercent": 67,
+      "healthScore": 84,
+      "snapshotProducts": 6,
+      "staleProducts": 6,
+      "totalProducts": 790,
+      "verifiedIn7Days": 533
+    }
+  },
+  {
+    "anomalies": {
+      "total": 53
     },
     "counts": {
       "credit": 162,
@@ -950,8 +934,68 @@
       "loyalty": 14,
       "total": 771
     },
-    "anomalies": {
-      "total": 53
+    "date": "2026-11-29",
+    "generatedAt": "2026-11-29T07:51:16.326Z",
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.94,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
+    "stats": {
+      "autoProducts": 691,
+      "curatedProducts": 80,
+      "freshnessPercent": 67,
+      "healthScore": 83,
+      "snapshotProducts": 6,
+      "staleProducts": 6,
+      "totalProducts": 771,
+      "verifiedIn7Days": 517
     }
+  },
+  {
+    "anomalies": {
+      "total": 54
+    },
+    "changelogSummary": {
+      "added": 0,
+      "amountChanged": 0,
+      "confidenceChanged": 0,
+      "rateChanged": 0,
+      "removed": 0,
+      "revived": 0,
+      "staleNow": 0,
+      "termChanged": 0,
+      "totalChanges": 0
+    },
+    "counts": {
+      "credit": 163,
+      "deposits": 62,
+      "funds": 109,
+      "loans": 425,
+      "loyalty": 14,
+      "total": 773
+    },
+    "date": "2026-12-04",
+    "generatedAt": "2026-12-04T05:40:35.727Z",
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.94,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
+    "stats": {
+      "autoProducts": 693,
+      "curatedProducts": 80,
+      "freshnessPercent": 62,
+      "healthScore": 81,
+      "snapshotProducts": 6,
+      "staleProducts": 6,
+      "totalProducts": 773,
+      "verifiedIn7Days": 483
+    },
+    "transparencyAvg": 66
   }
 ]

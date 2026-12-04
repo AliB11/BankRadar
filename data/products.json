@@ -9,8 +9,8 @@
     "total": 773
   },
   "disclaimer": "هر رکورد دارای منبع و تاریخ کنترل است. نرخ‌های سود تابع مصوبات شورای پول و اعتبار و بخشنامه‌های بانک مرکزی است و بانک‌ها می‌توانند شرایط را تغییر دهند. پیش از اقدام، شرایط را از منبع رسمی بانک تأیید کنید.",
-  "generatedAt": "2026-12-04T04:36:52.627Z",
-  "generator": "tools/collect.mjs",
+  "generatedAt": "2026-12-04T05:37:50.580Z",
+  "generator": "tools/sync-weekly.mjs",
   "products": [
     {
       "amountLabel": "مبلغ دلخواه؛ بدون آستانه اعلامی",
@@ -3489,7 +3489,7 @@
       },
       "friction": 50,
       "id": "rade-704658",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 150000000,
       "minAmount": 50000000,
@@ -3506,7 +3506,7 @@
         "قسط تقریبی: ۵,۵۵۵,۵۵۶ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام طرح نصر حقیقی بانک مهر ایران",
         "url": "https://www.rade.ir/loan-instant-loan/704658-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d9%86%d8%b5%d8%b1-%d8%ad%d9%82%db%8c%d9%82%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -3544,7 +3544,7 @@
       },
       "friction": 72,
       "id": "rade-704666",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 10000000,
       "minAmount": 1000000,
@@ -3561,7 +3561,7 @@
         "قسط تقریبی: ۲,۶۲۰,۹۲۹ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام زیپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704666-%d9%88%d8%a7%d9%85-%d8%b2%db%8c%d9%be%d8%a7%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7%d8%b1%da%af%d8%a7%d8%af/"
@@ -3766,7 +3766,7 @@
       },
       "friction": 50,
       "id": "rade-704680",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2025-12-17",
       "lastVerified": "2026-10-16",
       "maxAmount": 100000000000,
@@ -3783,7 +3783,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — طرح تسهیلات ایران‌یار بانک ایران زمین",
         "url": "https://www.rade.ir/loan-goods-loan/704680-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b2%d9%85%db%8c%d9%86/"
@@ -3821,7 +3821,7 @@
       },
       "friction": 72,
       "id": "rade-704681",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -3838,7 +3838,7 @@
         "قسط تقریبی: ۵,۰۹۵,۸۳۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام کارگزاری‌های بانک گردشگری",
         "url": "https://www.rade.ir/loan-instant-loan/704681-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%da%af%d8%b2%d8%a7%d8%b1%db%8c%d9%87%d8%a7%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -3876,7 +3876,7 @@
       },
       "friction": 72,
       "id": "rade-704683",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -3892,7 +3892,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام پی‌نو بانک تجارت",
         "url": "https://www.rade.ir/loan-instant-loan/704683-%d9%88%d8%a7%d9%85-%d9%be%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -3930,7 +3930,7 @@
       },
       "friction": 72,
       "id": "rade-704687",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": 1000000,
@@ -3947,7 +3947,7 @@
         "قسط تقریبی: ۵۰,۰۸۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وامینو اعتباری بانکینو بانک خاورمیانه",
         "url": "https://www.rade.ir/loan-instant-loan/704687-%d9%88%d8%a7%d9%85%db%8c%d9%86%d9%88-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d9%86%da%a9%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%ae%d8%a7%d9%88%d8%b1%d9%85%db%8c%d8%a7%d9%86/"
@@ -3985,7 +3985,7 @@
       },
       "friction": 72,
       "id": "rade-704689",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-05-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -4003,7 +4003,7 @@
         "قسط تقریبی: ۱۲,۵۷۱,۲۸۶ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام نسیم خرید بانک سرمایه",
         "url": "https://www.rade.ir/loan-goods-loan/704689-%d9%88%d8%a7%d9%85-%d9%86%d8%b3%db%8c%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87/"
@@ -4041,7 +4041,7 @@
       },
       "friction": 50,
       "id": "rade-704690",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": null,
@@ -4058,7 +4058,7 @@
         "قسط تقریبی: ۱۱,۲۷۶,۱۸۸ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام کارت اعتباری اعضای هیئت علمی دانشگاه‌ها بانک سامان",
         "url": "https://www.rade.ir/loan-goods-loan/704690-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%a7%d8%b9%d8%b6%d8%a7%db%8c-%d9%87%db%8c%d8%a6%d8%aa-%d8%b9%d9%84%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af/"
@@ -4096,7 +4096,7 @@
       },
       "friction": 50,
       "id": "rade-704694",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": 1000000,
@@ -4113,7 +4113,7 @@
         "قسط تقریبی: ۱۵,۷۱۱,۹۹۲ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام کالاپی بانک ملی",
         "url": "https://www.rade.ir/loan-goods-loan/704694-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d9%84%d8%a7%d9%be%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -4151,7 +4151,7 @@
       },
       "friction": 50,
       "id": "rade-704698",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": null,
@@ -4168,7 +4168,7 @@
         "قسط تقریبی: ۱۲,۸۲۰,۵۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام فوری جنگ تحمیلی بانک ایران زمین",
         "url": "https://www.rade.ir/loan-instant-loan/704698-%d9%88%d8%a7%d9%85-%d9%81%d9%88%d8%b1%db%8c-%d8%ac%d9%86%da%af-%d8%aa%d8%ad%d9%85%db%8c%d9%84%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b2%d9%85%db%8c%d9%86/"
@@ -4206,7 +4206,7 @@
       },
       "friction": 50,
       "id": "rade-704699",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -4223,7 +4223,7 @@
         "قسط تقریبی: ۷,۷۴۱,۹۴۴ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — کارت اعتبار طلائی بانک ملی",
         "url": "https://www.rade.ir/loan-goods-loan/704699-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1-%d8%b7%d9%84%d8%a7%d8%a6%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -4261,7 +4261,7 @@
       },
       "friction": 50,
       "id": "rade-704700",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -4278,7 +4278,7 @@
         "قسط تقریبی: ۲۶۴,۳۵۵,۴۸۶ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام دنتال پلاس بانک تجارت",
         "url": "https://www.rade.ir/loan-goods-loan/704700-%d9%88%d8%a7%d9%85-%d8%af%d9%86%d8%aa%d8%a7%d9%84-%d9%be%d9%84%d8%a7%d8%b3-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -4372,7 +4372,7 @@
       },
       "friction": 50,
       "id": "rade-704704",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": 10000000,
@@ -4389,7 +4389,7 @@
         "قسط تقریبی: ۸,۴۵۷,۱۴۱ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — طرح فرصت بانک ایران و ونزوئلا",
         "url": "https://www.rade.ir/loan-instant-loan/704704-%d8%b7%d8%b1%d8%ad-%d9%81%d8%b1%d8%b5%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%88%d9%86%d8%b2%d9%88%d8%a6%d9%84%d8%a7/"
@@ -4427,7 +4427,7 @@
       },
       "friction": 72,
       "id": "rade-704711",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -4444,7 +4444,7 @@
         "قسط تقریبی: ۶۹,۲۳۸,۳۹۴ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام سرمایه‌یار بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-instant-loan/704711-%d9%88%d8%a7%d9%85-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%db%8c%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -4537,7 +4537,7 @@
       },
       "friction": 72,
       "id": "rade-704716",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -4554,7 +4554,7 @@
         "قسط تقریبی: ۵,۲۳۸,۰۳۶ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام خرید کالا زرین پلاس",
         "url": "https://www.rade.ir/loan-goods-loan/704716-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%da%a9%d8%a7%d9%84%d8%a7-%d8%b2%d8%b1%db%8c%d9%86-%d9%be%d9%84%d8%a7%d8%b3/"
@@ -4592,7 +4592,7 @@
       },
       "friction": 72,
       "id": "rade-704722",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-09-27",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -4610,7 +4610,7 @@
         "قسط تقریبی: ۲۲,۷۲۷,۲۷۳ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام کارت رفاهی بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-goods-loan/704722-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b1%d9%81%d8%a7%d9%87%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -4813,7 +4813,7 @@
       },
       "friction": 72,
       "id": "rade-704740",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 9000000,
       "minAmount": null,
@@ -4830,7 +4830,7 @@
         "قسط تقریبی: ۱,۵۰۰,۰۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام مهر آموز بانک مهر ایران",
         "url": "https://www.rade.ir/loan-goods-loan/704740-%d9%88%d8%a7%d9%85-%d9%85%d9%87%d8%b1-%d8%a2%d9%85%d9%88%d8%b2-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -4868,7 +4868,7 @@
       },
       "friction": 72,
       "id": "rade-704741",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -4885,7 +4885,7 @@
         "قسط تقریبی: ۸,۴۵۷,۱۴۱ تومان"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام کارت اعتباری انفرادی اعضای هیئت علمی دانشگاه‌ها بانک دی",
         "url": "https://www.rade.ir/loan-goods-loan/704741-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%a7%d9%86%d9%81%d8%b1%d8%a7%d8%af%db%8c-%d8%a7%d8%b9%d8%b6%d8%a7%db%8c-%d9%87%db%8c%d8%a6%d8%aa-%d8%b9%d9%84/"
@@ -4978,7 +4978,7 @@
       },
       "friction": 72,
       "id": "rade-704751",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -4994,7 +4994,7 @@
         "هزینه جانبی: ۳۰۰ هزار تومان شامل تشکیل پرونده و اعتبارسنجی"
       ],
       "source": {
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام رویان سبز بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-goods-loan/704751-%d9%88%d8%a7%d9%85-%d8%b1%d9%88%db%8c%d8%a7%d9%86-%d8%b3%d8%a8%d8%b2-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%b9%d8%a7%d9%88%d9%86/"
@@ -8991,7 +8991,7 @@
       },
       "friction": 50,
       "id": "rade-705065",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 8000000,
       "minAmount": null,
@@ -9008,7 +9008,7 @@
         "قسط تقریبی: ۳۰۱,۴۰۱ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام خرید کالا مصرفی بانک سامان",
         "url": "https://www.rade.ir/loan-goods-loan/705065-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%da%a9%d8%a7%d9%84%d8%a7-%d9%85%d8%b5%d8%b1%d9%81%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%a7%d9%85%d8%a7%d9%86/"
@@ -9046,7 +9046,7 @@
       },
       "friction": 72,
       "id": "rade-705067",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-07-27",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -9064,7 +9064,7 @@
         "قسط تقریبی: ۱۱,۲۷۶,۱۸۸ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام خرید لوازم‌ خانگی بانک سامان (کارت اعتباری)",
         "url": "https://www.rade.ir/loan-goods-loan/705067-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ae%d8%a7%d9%86%da%af%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%a7%d9%85%d8%a7%d9%86-%da%a9%d8%a7%d8%b1%d8%aa/"
@@ -9213,7 +9213,7 @@
       },
       "friction": 72,
       "id": "rade-705318",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 50000000,
@@ -9231,7 +9231,7 @@
         "قسط تقریبی: ۵,۵۲۹,۹۸۴ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — تسهیلات برآیند چک‌یار ویپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/705318-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%b1%d8%a2%db%8c%d9%86%d8%af-%da%86%da%a9%db%8c%d8%a7%d8%b1-%d9%88%db%8c%d9%be%d8%a7%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7/"
@@ -9325,7 +9325,7 @@
       },
       "friction": 72,
       "id": "rade-705630",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 50000000,
@@ -9343,7 +9343,7 @@
         "قسط تقریبی: ۲,۶۱۸,۶۶۵ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام غیرحضوری فرازبانک ایران زمین",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/705630-%d9%88%d8%a7%d9%85-%d8%ba%db%8c%d8%b1%d8%ad%d8%b6%d9%88%d8%b1%db%8c-%d9%81%d8%b1%d8%a7%d8%b2%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b2%d9%85%db%8c%d9%86/"
@@ -9381,7 +9381,7 @@
       },
       "friction": 72,
       "id": "rade-705737",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-08-16",
       "lastVerified": "2026-10-16",
       "maxAmount": 2250000000,
@@ -9399,7 +9399,7 @@
         "قسط تقریبی: ۱۸۳,۳۴۰,۶۱۶ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام ثروت سرمایه بانک سرمایه",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/705737-%d9%88%d8%a7%d9%85-%d8%ab%d8%b1%d9%88%d8%aa-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87/"
@@ -9493,7 +9493,7 @@
       },
       "friction": 50,
       "id": "rade-705857",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-09-15",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -9511,7 +9511,7 @@
         "قسط تقریبی: ۷,۷۴۱,۹۴۴ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — تسهیلات کارت اعتباری توبانک بانک گردشگری",
         "url": "https://www.rade.ir/loan-goods-loan/705857-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%aa%d9%88%d8%a8%d8%a7%d9%86%da%a9-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4/"
@@ -9549,7 +9549,7 @@
       },
       "friction": 72,
       "id": "rade-706036",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-09-27",
       "lastVerified": "2026-10-16",
       "maxAmount": 600000000,
@@ -9567,7 +9567,7 @@
         "قسط تقریبی: ۲۳,۲۲۵,۸۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام نیترو بانک صادرات ایران",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/706036-%d9%88%d8%a7%d9%85-%d9%86%db%8c%d8%aa%d8%b1%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -28468,7 +28468,7 @@
       },
       "friction": 72,
       "id": "rade-705152",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -28484,7 +28484,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با سند ملکی بانک دی",
         "url": "https://www.rade.ir/loan-cash-loan/705152-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%86%d8%af-%d9%85%d9%84%da%a9%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c/"
@@ -28522,7 +28522,7 @@
       },
       "friction": 50,
       "id": "rade-705153",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -28538,7 +28538,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب بانک کارآفرین",
         "url": "https://www.rade.ir/loan-cash-loan/705153-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86/"
@@ -28576,7 +28576,7 @@
       },
       "friction": 72,
       "id": "rade-705154",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -28592,7 +28592,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلندمدت بانک کارآفرین",
         "url": "https://www.rade.ir/loan-cash-loan/705154-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86/"
@@ -29005,7 +29005,7 @@
       "collateral": "اعتبارسنجی",
       "collateralKind": "credit-score",
       "confidence": "medium",
-      "desc": "وام بانک رسالت",
+      "desc": "وام ۵۰۰‌ میلیونی بانک رسالت",
       "digital": 60,
       "extra": {
         "installment": 9090909,
@@ -29015,13 +29015,13 @@
       },
       "friction": 72,
       "id": "rade-705167",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-09-08",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
       "minAmount": null,
       "multiPlan": false,
-      "product": "وام بانک رسالت",
+      "product": "وام ۵۰۰‌ میلیونی بانک رسالت",
       "rate": 4,
       "rateKind": "fee",
       "rateKnown": true,
@@ -29033,9 +29033,9 @@
         "قسط تقریبی: ۹,۰۹۰,۹۰۹ تومان"
       ],
       "source": {
-        "checked": "2026-11-26",
+        "checked": "2026-12-04",
         "kind": "aggregator",
-        "title": "رده — وام بانک رسالت",
+        "title": "رده — وام 500‌ میلیونی بانک رسالت",
         "url": "https://www.rade.ir/loan-interest-free-loan/705167-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d8%b3%d8%a7%d9%84%d8%aa/"
       },
       "sourceKind": "aggregator",
@@ -29071,7 +29071,7 @@
       },
       "friction": 72,
       "id": "rade-705168",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -29088,7 +29088,7 @@
         "قسط تقریبی: ۳۸,۷۰۹,۷۲۲ تومان"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلندمدت بانک سرمایه",
         "url": "https://www.rade.ir/loan-cash-loan/705168-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87/"
@@ -29180,7 +29180,7 @@
       },
       "friction": 72,
       "id": "rade-705171",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -29197,7 +29197,7 @@
         "قسط تقریبی: ۷,۲۳۰,۴۷۹ تومان"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلندمدت بانک صادرات (اعتبار سپهر)",
         "url": "https://www.rade.ir/loan-cash-loan/705171-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7/"
@@ -29235,7 +29235,7 @@
       },
       "friction": 72,
       "id": "rade-705172",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 20000000,
       "minAmount": null,
@@ -29251,7 +29251,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلندمدت بانک پاسارگاد",
         "url": "https://www.rade.ir/loan-cash-loan/705172-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7%d8%b1%da%af%d8%a7%d8%af-2/"
@@ -29289,7 +29289,7 @@
       },
       "friction": 50,
       "id": "rade-705173",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -29305,7 +29305,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب بانک پاسارگاد",
         "url": "https://www.rade.ir/loan-cash-loan/705173-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7%d8%b1%da%af%d8%a7%d8%af/"
@@ -29343,7 +29343,7 @@
       },
       "friction": 72,
       "id": "rade-705174",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -29359,7 +29359,7 @@
         "هزینه جانبی: دریافت وام بالای ۵۰ میلیون تومان به ارائه مفاصا حساب مالیاتی نیاز دارد."
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلندمدت بانک گردشگری",
         "url": "https://www.rade.ir/loan-cash-loan/705174-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -29397,7 +29397,7 @@
       },
       "friction": 50,
       "id": "rade-705175",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 20000000,
       "minAmount": null,
@@ -29413,7 +29413,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب پست بانک",
         "url": "https://www.rade.ir/loan-cash-loan/705175-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%be%d8%b3%d8%aa-%d8%a8%d8%a7%d9%86%da%a9/"
@@ -29451,7 +29451,7 @@
       },
       "friction": 50,
       "id": "rade-705179",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -29467,7 +29467,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب بانک ایران زمین",
         "url": "https://www.rade.ir/loan-cash-loan/705179-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b2%d9%85%db%8c%d9%86/"
@@ -29505,7 +29505,7 @@
       },
       "friction": 72,
       "id": "rade-705180",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -29522,7 +29522,7 @@
         "قسط تقریبی: ۳۴,۱۷۷,۶۳۰ تومان"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلندمدت بانک ایران زمین",
         "url": "https://www.rade.ir/loan-cash-loan/705180-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b2%d9%85%db%8c%d9%86/"
@@ -30830,7 +30830,7 @@
       },
       "friction": 50,
       "id": "rade-705299",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 20000000000,
@@ -30848,7 +30848,7 @@
         "قسط تقریبی: ۱,۰۴۷,۴۶۶,۱۲۱ تومان"
       ],
       "source": {
-        "checked": "2026-11-27",
+        "checked": "2026-12-04",
         "kind": "aggregator",
         "title": "رده — طرح پویان بانک سینا",
         "url": "https://www.rade.ir/loan-cash-loan/705299-%d8%b7%d8%b1%d8%ad-%d9%be%d9%88%db%8c%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
@@ -38212,14 +38212,14 @@
       "amountLabel": "هر واحد حدود ۱ هزار تومان — حداقل صدور طبق امیدنامه",
       "audience": "سرمایه‌گذاران کم‌ریسک متقاضی واریز سود ماهانه بدون نیاز به معاملات برخط",
       "autoDiscovered": true,
-      "bank": "سبدگردان آرمان آتی",
+      "bank": "سبدگردان آرمان آتی سهامی خاص",
       "bankId": "arman-ati",
       "benefit": 80,
       "category": "funds",
       "collateral": "ندارد — ابطال واحدها از طریق مدیر صندوق",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت صدور و ابطالی «ارزش آفرین گلبرگ» با مدیریت سبدگردان آرمان آتی. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۱) ۳۳.۵۹٪ بوده است (شش‌ماهه ۱۶.۱۵٪، سه‌ماهه ۸.۴٪، یک‌ماهه ۲.۷۱٪). صدور و ابطال واحدها از طریق مدیر صندوق انجام می‌شود و سود به‌صورت دوره‌ای (ماهانه) به حساب سرمایه‌گذار واریز می‌گردد. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت صدور و ابطالی «ارزش آفرین گلبرگ» با مدیریت سبدگردان آرمان آتی سهامی خاص. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۱) ۳۳.۵۹٪ بوده است (شش‌ماهه ۱۶.۱۵٪، سه‌ماهه ۸.۴٪، یک‌ماهه ۲.۷۱٪). صدور و ابطال واحدها از طریق مدیر صندوق انجام می‌شود و سود به‌صورت دوره‌ای (ماهانه) به حساب سرمایه‌گذار واریز می‌گردد. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 85,
       "extra": {
         "dataDate": "1405/09/11",
@@ -38228,7 +38228,7 @@
         "inception": null,
         "isignalId": 539,
         "issuePrice": 10163,
-        "manager": "سبدگردان آرمان آتی",
+        "manager": "سبدگردان آرمان آتی سهامی خاص",
         "navBillionRial": null,
         "payout": "monthly",
         "redeemPrice": null,
@@ -38272,7 +38272,7 @@
         "صدور و ابطالی",
         "ارزش آفرین گلبرگ",
         "تقسیم سود ماهانه",
-        "آرمان آتی"
+        "آرمان آتی سهامی خاص"
       ],
       "termLabel": "روزشمار — واریز سود ماهانه؛ ابطال از طریق مدیر صندوق (چند روز کاری)",
       "termMonths": null
@@ -40982,14 +40982,14 @@
       "amountLabel": "هر واحد حدود ۱۰۱.۵ هزار تومان — حداقل صدور طبق امیدنامه",
       "audience": "سرمایه‌گذاران کم‌ریسک متقاضی واریز سود ماهانه بدون نیاز به معاملات برخط",
       "autoDiscovered": true,
-      "bank": "مشاور سرمایه‌گذاری فراز ایده نوآفرین تک",
+      "bank": "مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک",
       "bankId": "fintech-noafarin",
       "benefit": 75,
       "category": "funds",
       "collateral": "ندارد — ابطال واحدها از طریق مدیر صندوق",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت صدور و ابطالی «پیشگامان سرمایه نوآفرین» با مدیریت مشاور سرمایه‌گذاری فراز ایده نوآفرین تک. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۱) ۳۰.۱۹٪ بوده است (شش‌ماهه ۱۳.۹۳٪، سه‌ماهه ۶.۹۵٪، یک‌ماهه ۲.۳۳٪). صدور و ابطال واحدها از طریق مدیر صندوق انجام می‌شود و سود به‌صورت دوره‌ای (ماهانه) به حساب سرمایه‌گذار واریز می‌گردد. قیمت هر واحد حدود ۱۰۱.۵ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت صدور و ابطالی «پیشگامان سرمایه نوآفرین» با مدیریت مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۱) ۳۰.۱۹٪ بوده است (شش‌ماهه ۱۳.۹۳٪، سه‌ماهه ۶.۹۵٪، یک‌ماهه ۲.۳۳٪). صدور و ابطال واحدها از طریق مدیر صندوق انجام می‌شود و سود به‌صورت دوره‌ای (ماهانه) به حساب سرمایه‌گذار واریز می‌گردد. قیمت هر واحد حدود ۱۰۱.۵ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 85,
       "extra": {
         "dataDate": "1405/09/11",
@@ -40998,7 +40998,7 @@
         "inception": null,
         "isignalId": 5043,
         "issuePrice": 1014899,
-        "manager": "مشاور سرمایه‌گذاری فراز ایده نوآفرین تک",
+        "manager": "مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک",
         "navBillionRial": null,
         "payout": "monthly",
         "redeemPrice": null,
@@ -41042,7 +41042,7 @@
         "صدور و ابطالی",
         "پیشگامان سرمایه نوآفرین",
         "تقسیم سود ماهانه",
-        "فراز ایده نوآفرین تک"
+        "مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک"
       ],
       "termLabel": "روزشمار — واریز سود ماهانه؛ ابطال از طریق مدیر صندوق (چند روز کاری)",
       "termMonths": null
@@ -41671,14 +41671,14 @@
       "amountLabel": "هر واحد حدود ۳ هزار تومان — خرید در سامانهٔ معاملات برخط کارگزاری",
       "audience": "دارندگان کد بورسی که نقدشوندگی روزانه و سود بالاتر از سپرده می‌خواهند",
       "autoDiscovered": true,
-      "bank": "سبدگران هوشمند رابین",
+      "bank": "سبدگردان هوشمند رابین",
       "bankId": "rabin",
       "benefit": 85,
       "category": "funds",
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «رابین» با مدیریت سبدگران هوشمند رابین. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۰) ۳۷.۰۳٪ بوده است (شش‌ماهه ۱۷.۱۴٪، سه‌ماهه ۸.۳۲٪، یک‌ماهه ۲.۷۲٪). واحدها با نماد «رابین» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «رابین» با مدیریت سبدگردان هوشمند رابین. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۰) ۳۷.۰۳٪ بوده است (شش‌ماهه ۱۷.۱۴٪، سه‌ماهه ۸.۳۲٪، یک‌ماهه ۲.۷۲٪). واحدها با نماد «رابین» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
         "dataDate": "1405/09/10",
@@ -41687,7 +41687,7 @@
         "inception": null,
         "isignalId": 5214,
         "issuePrice": 29793,
-        "manager": "سبدگران هوشمند رابین",
+        "manager": "سبدگردان هوشمند رابین",
         "navBillionRial": null,
         "payout": "none",
         "redeemPrice": null,
@@ -41732,7 +41732,7 @@
         "رابین",
         "بدون تقسیم سود",
         "بازدهی بالا",
-        "سبدگران هوشمند رابین"
+        "هوشمند رابین"
       ],
       "termLabel": "روزشمار — سود در NAV انباشته می‌شود؛ نقدشوندگی در ساعات معاملات بورس",
       "termMonths": null
