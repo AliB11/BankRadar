@@ -1,63 +1,269 @@
 {
-  "autoDiscovered": 693,
+  "autoDiscovered": 696,
   "counts": {
     "credit": 163,
     "deposits": 62,
     "funds": 109,
-    "loans": 425,
+    "loans": 428,
     "loyalty": 14,
-    "total": 773
+    "total": 776
   },
   "freshness": {
-    "d30": 9,
-    "d7": 462,
-    "d90": 179,
-    "medianDays": 6,
-    "older": 117,
-    "total": 773,
+    "d30": 8,
+    "d7": 466,
+    "d90": 173,
+    "medianDays": 7,
+    "older": 123,
+    "total": 776,
     "unknown": 6
   },
-  "lastRun": "2026-12-04T05:40:35.727Z",
-  "lastRunDurationMs": 174134,
-  "lastRunMode": "weekly-sync",
-  "productsGeneratedAt": "2026-12-04T04:36:52.627Z",
+  "lastRun": "2026-12-05T12:20:51.617Z",
+  "lastRunDurationMs": 192767,
+  "lastRunMode": "full",
+  "productsGeneratedAt": "2026-12-05T12:17:38.850Z",
   "sources": [
     {
-      "attempted": 160,
+      "attempted": 150,
       "discovered": 628,
-      "ms": 24392,
+      "failures": 1,
+      "fresh": 120,
+      "ms": 29981,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 156
+      "parsed": 149,
+      "rotated": 30
     },
     {
-      "ms": 126037,
+      "detail": [
+        {
+          "ageDays": 83,
+          "id": "blubank",
+          "ok": true,
+          "rates": [
+            23
+          ],
+          "url": "https://blubank.com/",
+          "via": "wayback"
+        },
+        {
+          "empty": true,
+          "id": "cbi-policy-rates",
+          "ok": false,
+          "url": "https://www.cbi.ir/PolicyRates/policyrates_fa.aspx",
+          "via": "direct"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://bmi.ir/fa/deposit» بسته بود — direct: شبکه در دسترس نبود — https://bmi.ir/fa/deposit | mirror: HTTP 403 Forbidden (HTTP 403) — https://ban",
+          "id": "melli-deposit",
+          "ok": false,
+          "url": "https://bmi.ir/fa/deposit"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://bankmellat.ir/deposits» بسته بود — direct: شبکه در دسترس نبود — https://bankmellat.ir/deposits | mirror: شبکه در دسترس نبود — https://www.",
+          "id": "mellat-deposit",
+          "ok": false,
+          "url": "https://bankmellat.ir/deposits"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://tejaratbank.ir/دپارتمان-حساب-سپرده» بسته بود — direct: شبکه در دسترس نبود — https://tejaratbank.ir/دپارتمان-حساب-سپرده | mirror: شبکه در د",
+          "id": "tejarat-deposit",
+          "ok": false,
+          "url": "https://tejaratbank.ir/دپارتمان-حساب-سپرده"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://www.bsi.ir/Services/Deposits» بسته بود — direct: شبکه در دسترس نبود — https://www.bsi.ir/Services/Deposits | wayback: snapshot یافت نشد",
+          "id": "saderat-deposit",
+          "ok": false,
+          "url": "https://www.bsi.ir/Services/Deposits"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://banksepah.ir/سپرده» بسته بود — direct: شبکه در دسترس نبود — https://banksepah.ir/سپرده | mirror: شبکه در دسترس نبود — https://www.banksepa",
+          "id": "sepah-deposit",
+          "ok": false,
+          "url": "https://banksepah.ir/سپرده"
+        },
+        {
+          "ageDays": 1131,
+          "empty": true,
+          "id": "eghtesad-novin",
+          "ok": false,
+          "url": "https://www.enbank.ir/",
+          "via": "wayback"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://parsian-bank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://parsian-bank.ir/ | mirror: شبکه در دسترس نبود — https://www.parsian-bank",
+          "id": "parsian",
+          "ok": false,
+          "url": "https://parsian-bank.ir/"
+        },
+        {
+          "empty": true,
+          "id": "pasargad",
+          "ok": false,
+          "url": "https://www.bpi.ir/",
+          "via": "direct"
+        },
+        {
+          "empty": true,
+          "id": "saman",
+          "ok": false,
+          "url": "https://www.sb24.ir/",
+          "via": "direct"
+        },
+        {
+          "ageDays": 1536,
+          "empty": true,
+          "id": "refah",
+          "ok": false,
+          "url": "https://www.refah-bank.ir/",
+          "via": "wayback"
+        },
+        {
+          "ageDays": 1627,
+          "empty": true,
+          "id": "maskan",
+          "ok": false,
+          "url": "https://www.bank-maskan.ir/",
+          "via": "wayback"
+        },
+        {
+          "ageDays": 532,
+          "empty": true,
+          "id": "karafarin",
+          "ok": false,
+          "url": "https://www.karafarinbank.ir/",
+          "via": "wayback"
+        },
+        {
+          "ageDays": 1647,
+          "empty": true,
+          "id": "shahr",
+          "ok": false,
+          "url": "https://www.shahr-bank.ir/",
+          "via": "wayback"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://www.sinabank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.sinabank.ir/ | wayback: صفحهٔ «پیدا نشد» با کد ۲۰۰",
+          "id": "sina",
+          "ok": false,
+          "url": "https://www.sinabank.ir/"
+        },
+        {
+          "ageDays": 1704,
+          "id": "mehr-iran",
+          "ok": false,
+          "url": "https://www.qmb.ir/",
+          "via": "wayback"
+        },
+        {
+          "ageDays": 1317,
+          "empty": true,
+          "id": "resalat",
+          "ok": false,
+          "url": "https://www.rqbank.ir/",
+          "via": "wayback"
+        },
+        {
+          "empty": true,
+          "id": "vipad",
+          "ok": false,
+          "url": "https://wepod.ir/",
+          "via": "direct"
+        },
+        {
+          "ageDays": 1869,
+          "empty": true,
+          "id": "middle-east",
+          "ok": false,
+          "url": "https://www.mebank.ir/",
+          "via": "wayback"
+        },
+        {
+          "ageDays": 548,
+          "empty": true,
+          "id": "keshavarzi",
+          "ok": false,
+          "url": "https://www.bki.ir/",
+          "via": "wayback"
+        },
+        {
+          "error": "همهٔ مسیرهای «https://www.gardeshgari-bank.com/» بسته بود — direct: شبکه در دسترس نبود — https://www.gardeshgari-bank.com/ | wayback: snapshot یافت نشد",
+          "id": "gardeshgari",
+          "ok": false,
+          "url": "https://www.gardeshgari-bank.com/"
+        },
+        {
+          "empty": true,
+          "id": "bankino",
+          "ok": false,
+          "url": "https://bankino.digital/",
+          "via": "direct"
+        },
+        {
+          "ageDays": 201,
+          "empty": true,
+          "id": "tobank",
+          "ok": false,
+          "url": "https://tobank.ir/",
+          "via": "wayback"
+        }
+      ],
+      "empty": 14,
+      "ms": 134010,
       "name": "bank-sites",
       "ok": true,
       "reachable": 1,
-      "targets": 24
+      "reached": 16,
+      "targets": 24,
+      "viaFallback": 1
     },
     {
-      "ms": 7745,
+      "failures": [
+        {
+          "error": "همهٔ مسیرهای «https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index» بسته بود — direct: شبکه در دسترس نبود — https://www.amar.org.ir/english/",
+          "label": "مرکز آمار ایران — شاخص قیمت مصرف‌کننده",
+          "source": "amar-cpi",
+          "url": "https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index"
+        }
+      ],
+      "ms": 8705,
       "name": "macro-indicators",
       "ok": true,
-      "touched": []
+      "policy": {
+        "latest": {
+          "date": "1405/09/12",
+          "interbank": 33.79,
+          "iso": "2026-12-03"
+        },
+        "rows": 37
+      },
+      "sourcesOk": 3,
+      "touched": [
+        "interbankRate: 33.94 → 33.79 (1405/09/12)",
+        "repoFloorRate: 31.9 → 32 (1405/09/12)",
+        "corridorCeilingRate: 34 → 34 (1405/09/12)",
+        "depositFacilityRate: 26 → 26 (1405/09/12)"
+      ]
     },
     {
-      "ms": 2638,
+      "degraded": true,
+      "ms": 5912,
       "name": "dgshahr.com",
+      "observedAt": "2026-10-12",
       "ok": true,
       "parsed": 31,
       "schemes": 13,
-      "tiers": 51
+      "standard": 6,
+      "tiers": 51,
+      "via": "wayback"
     },
     {
       "agreed": 8,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1652,
+      "ms": 5016,
       "name": "finai.ir",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-05",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -66,24 +272,25 @@
     {
       "etf": 48,
       "issuance": 55,
-      "live": true,
-      "ms": 4200,
+      "ms": 3245,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 372007,
+        "bytes": 372120,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
       "parsed": 103,
       "refreshed": 8,
+      "rows": 602,
+      "skipped": 15,
       "unmapped": 57
     },
     {
       "matched": 6,
-      "mismatched": 1,
-      "ms": 7032,
+      "mismatched": 0,
+      "ms": 5654,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -91,7 +298,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-04T04:39:39.623Z",
+          "observedAt": "2026-12-05T12:20:45.874Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -100,7 +307,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-04T04:39:40.374Z",
+          "observedAt": "2026-12-05T12:20:46.682Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -109,9 +316,9 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-04T04:39:44.726Z",
+          "observedAt": "2026-12-05T12:20:49.716Z",
           "ok": true,
-          "values": 7,
+          "values": 6,
           "via": "direct"
         }
       ],

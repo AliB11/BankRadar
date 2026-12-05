@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-04T05:40:35.898Z",
-  "lastRun": "2026-12-04T05:40:35.727Z",
-  "lastRunMode": "weekly-sync",
+  "generatedAt": "2026-12-05T12:20:51.727Z",
+  "lastRun": "2026-12-05T12:20:51.617Z",
+  "lastRunMode": "full",
   "counts": {
     "credit": 163,
     "deposits": 62,
     "funds": 109,
-    "loans": 425,
+    "loans": 428,
     "loyalty": 14,
-    "total": 773
+    "total": 776
   },
   "freshness": {
-    "d7": 463,
+    "d7": 466,
     "d30": 8,
-    "d90": 179,
-    "older": 117,
+    "d90": 173,
+    "older": 123,
     "unknown": 6,
-    "total": 773,
-    "medianDays": 6
+    "total": 776,
+    "medianDays": 7
   },
   "categoryFreshness": {
     "deposits": {
       "total": 62,
       "fresh": 0,
       "recent": 5,
-      "aging": 21,
-      "stale": 31,
+      "aging": 19,
+      "stale": 33,
       "unknown": 5
     },
     "credit": {
       "total": 163,
       "fresh": 98,
       "recent": 0,
-      "aging": 46,
-      "stale": 18,
+      "aging": 44,
+      "stale": 20,
       "unknown": 1
     },
     "loans": {
-      "total": 425,
-      "fresh": 271,
+      "total": 428,
+      "fresh": 274,
       "recent": 0,
       "aging": 97,
       "stale": 57,
@@ -48,8 +48,8 @@
       "total": 14,
       "fresh": 0,
       "recent": 0,
-      "aging": 8,
-      "stale": 6,
+      "aging": 6,
+      "stale": 8,
       "unknown": 0
     },
     "funds": {
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositShort3m",
@@ -177,10 +177,10 @@
     {
       "key": "interbankRate",
       "label": "نرخ سود بازار بین‌بانکی",
-      "value": 33.94,
+      "value": 33.79,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "loanRateCeiling",
@@ -209,10 +209,10 @@
     {
       "key": "repoFloorRate",
       "label": "حداقل نرخ توافق بازخرید",
-      "value": 31.9,
+      "value": 32,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     }
   ],
   "sources": [
@@ -220,24 +220,30 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 156
+      "parsed": 149
     },
     {
       "name": "bank-sites",
       "status": "ok",
       "ok": true,
       "reached": 1,
-      "targets": 24
+      "targets": 24,
+      "viaFallback": 1,
+      "empty": 14
     },
     {
       "name": "macro-indicators",
       "status": "ok",
-      "ok": true
+      "ok": true,
+      "sourcesOk": 3
     },
     {
       "name": "dgshahr.com",
-      "status": "ok",
+      "status": "degraded",
       "ok": true,
+      "degraded": true,
+      "via": "wayback",
+      "observedAt": "2026-10-12",
       "parsed": 31
     },
     {
@@ -245,7 +251,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-05",
       "parsed": 0
     },
     {
@@ -259,28 +265,20 @@
       "status": "ok",
       "ok": true,
       "matched": 6,
-      "mismatched": 1
+      "mismatched": 0
     }
   ],
-  "degradedSources": [],
+  "degradedSources": [
+    "dgshahr.com"
+  ],
   "crosscheck": {
-    "generatedAt": "2026-12-04T04:39:46.654Z",
+    "generatedAt": "2026-12-05T12:20:51.528Z",
     "summary": {
       "matched": 6,
-      "mismatched": 1,
+      "mismatched": 0,
       "unverified": 0
     },
-    "mismatches": [
-      {
-        "key": "interbankRate",
-        "label": "نرخ سود بازار بین‌بانکی",
-        "ours": 33.94,
-        "status": "mismatch",
-        "seen": [
-          "nabzgheymat: 34"
-        ]
-      }
-    ]
+    "mismatches": []
   },
   "linkHealth": {
     "total": 23,
@@ -290,7 +288,7 @@
   },
   "verdict": {
     "dataFresh": true,
-    "sourcesHealthy": true,
+    "sourcesHealthy": false,
     "note": "اعداد این گزارش از دادهٔ ثبت‌شده ساخته می‌شوند، نه از واکشی زنده."
   }
 }
