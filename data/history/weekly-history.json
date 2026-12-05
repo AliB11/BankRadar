@@ -997,5 +997,49 @@
       "verifiedIn7Days": 483
     },
     "transparencyAvg": 66
+  },
+  {
+    "anomalies": {
+      "total": 54
+    },
+    "changelogSummary": {
+      "added": 0,
+      "amountChanged": 0,
+      "confidenceChanged": 0,
+      "rateChanged": 0,
+      "removed": 0,
+      "revived": 0,
+      "staleNow": 0,
+      "termChanged": 0,
+      "totalChanges": 0
+    },
+    "counts": {
+      "credit": 163,
+      "deposits": 62,
+      "funds": 109,
+      "loans": 428,
+      "loyalty": 14,
+      "total": 776
+    },
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-05T12:57:11.367Z",
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.79,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
+    "stats": {
+      "autoProducts": 696,
+      "curatedProducts": 80,
+      "freshnessPercent": 63,
+      "healthScore": 81,
+      "snapshotProducts": 6,
+      "staleProducts": 6,
+      "totalProducts": 776,
+      "verifiedIn7Days": 486
+    },
+    "transparencyAvg": 66
   }
 ]

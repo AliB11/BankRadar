@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T12:43:48.921Z",
-  "total": 23,
-  "ok": 11,
-  "dead": 12,
-  "healthPercent": 48,
+  "generatedAt": "2026-12-05T12:57:53.730Z",
+  "total": 24,
+  "ok": 13,
+  "dead": 11,
+  "healthPercent": 54,
   "deadLinks": [
     {
       "productId": "sepah-negin-club",
@@ -13,7 +13,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:38.517Z"
+      "checkedAt": "2026-12-05T12:57:44.687Z"
     },
     {
       "productId": "blu-loan-beja",
@@ -23,16 +23,16 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-11-28T12:43:45.377Z"
+      "checkedAt": "2026-12-05T12:57:48.847Z"
     },
     {
-      "productId": "mellal-deposit-pref-26",
-      "bank": "مؤسسه اعتباری ملل",
-      "product": "سپرده با سود ترجیحی مؤسسه اعتباری ملل (سقف ۳۰.۵٪ برای مبالغ بالا)",
+      "productId": "keshavarzi-atiyeh-talayi",
+      "bank": "بانک کشاورزی",
+      "product": "سپرده آتیه طلایی (سپرده سرمایه‌گذاری کوتاه‌مدت)",
       "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/",
       "ok": false,
       "status": 403,
-      "checkedAt": "2026-11-28T12:43:39.041Z"
+      "checkedAt": "2026-12-05T12:57:43.601Z"
     },
     {
       "productId": "fund-amin-ashna",
@@ -42,7 +42,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-11-28T12:43:08.019Z"
+      "checkedAt": "2026-12-05T12:57:13.624Z"
     },
     {
       "productId": "fund-yaghoot-agah",
@@ -52,7 +52,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:21.617Z"
+      "checkedAt": "2026-12-05T12:57:27.515Z"
     },
     {
       "productId": "fund-ganjineh-zarrin-shahr",
@@ -62,7 +62,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:21.651Z"
+      "checkedAt": "2026-12-05T12:57:27.538Z"
     },
     {
       "productId": "fund-lotus-parsian",
@@ -72,7 +72,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:21.654Z"
+      "checkedAt": "2026-12-05T12:57:27.540Z"
     },
     {
       "productId": "fund-omid-sepah",
@@ -82,7 +82,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-11-28T12:43:08.121Z"
+      "checkedAt": "2026-12-05T12:57:13.744Z"
     },
     {
       "productId": "refah-special-certificate-farmad",
@@ -92,7 +92,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:24.122Z"
+      "checkedAt": "2026-12-05T12:57:42.288Z"
     },
     {
       "productId": "tobank-club",
@@ -101,17 +101,7 @@
       "url": "https://tobank.ir",
       "ok": false,
       "status": 403,
-      "checkedAt": "2026-11-28T12:43:22.517Z"
-    },
-    {
-      "productId": "vipad-weclub",
-      "bank": "ویپاد",
-      "product": "وی‌کلاب — باشگاه مشتریان و سکه وفاداری ویپاد (ترابانک پاسارگاد)",
-      "url": "https://wepod.ir/blog/club/",
-      "ok": false,
-      "status": 0,
-      "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:37.656Z"
+      "checkedAt": "2026-12-05T12:57:28.687Z"
     },
     {
       "productId": "tejarat-special-certificate-choopan",
@@ -121,7 +111,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:48.920Z"
+      "checkedAt": "2026-12-05T12:57:53.730Z"
     }
   ],
   "all": [
@@ -132,7 +122,7 @@
       "url": "https://aloghesti.com/mag/best-loans-for-purchasing-goods/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:27.570Z"
+      "checkedAt": "2026-12-05T12:57:33.027Z"
     },
     {
       "productId": "farzandavari-44",
@@ -141,7 +131,7 @@
       "url": "https://andishemoaser.ir/%D8%AB%D8%A8%D8%AA%D9%86%D8%A7%D9%85-%D9%88%D8%A7%D9%85-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A2%D9%88%D8%B1%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF-%D9%85%D8%A8/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:31.374Z"
+      "checkedAt": "2026-12-05T12:57:35.960Z"
     },
     {
       "productId": "murabaha-khord-23",
@@ -150,7 +140,7 @@
       "url": "https://andishemoaser.ir/%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87-%D9%88%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C%D8%9B-%D9%81%D8%B1%D9%85%D9%88%D9%84-%D8%AF%D9%82%DB%8C%D9%82-%D8%A7%D9%82%D8%B3%D8%A7%D8%B7-%D9%85%D8%A7%D9%87/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:26.761Z"
+      "checkedAt": "2026-12-05T12:57:32.230Z"
     },
     {
       "productId": "saderat-ghasta",
@@ -159,7 +149,7 @@
       "url": "https://andishemoaser.ir/%D9%88%D8%A7%D9%85-%D9%82%D8%B3%D8%B7%D8%A7-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%85%D8%A8%D9%84%D8%BA%D8%8C-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA%D8%8C-%D9%82%D8%B3%D8%B7%D8%A7/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:32.798Z"
+      "checkedAt": "2026-12-05T12:57:37.071Z"
     },
     {
       "productId": "bankino-vamino-club",
@@ -168,7 +158,7 @@
       "url": "https://bankino.digital",
       "ok": true,
       "status": 206,
-      "checkedAt": "2026-11-28T12:43:25.441Z"
+      "checkedAt": "2026-12-05T12:57:31.160Z"
     },
     {
       "productId": "sepah-negin-club",
@@ -178,7 +168,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:38.517Z"
+      "checkedAt": "2026-12-05T12:57:44.687Z"
     },
     {
       "productId": "blu-loan-beja",
@@ -188,16 +178,16 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-11-28T12:43:45.377Z"
+      "checkedAt": "2026-12-05T12:57:48.847Z"
     },
     {
-      "productId": "mellal-deposit-pref-26",
-      "bank": "مؤسسه اعتباری ملل",
-      "product": "سپرده با سود ترجیحی مؤسسه اعتباری ملل (سقف ۳۰.۵٪ برای مبالغ بالا)",
+      "productId": "keshavarzi-atiyeh-talayi",
+      "bank": "بانک کشاورزی",
+      "product": "سپرده آتیه طلایی (سپرده سرمایه‌گذاری کوتاه‌مدت)",
       "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/",
       "ok": false,
       "status": 403,
-      "checkedAt": "2026-11-28T12:43:39.041Z"
+      "checkedAt": "2026-12-05T12:57:43.601Z"
     },
     {
       "productId": "mehr-iran-mehryar",
@@ -206,7 +196,7 @@
       "url": "https://digivam.app/mehriran-bank/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:33.590Z"
+      "checkedAt": "2026-12-05T12:57:37.729Z"
     },
     {
       "productId": "fund-amin-ashna",
@@ -216,7 +206,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-11-28T12:43:08.019Z"
+      "checkedAt": "2026-12-05T12:57:13.624Z"
     },
     {
       "productId": "fund-yaghoot-agah",
@@ -226,7 +216,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:21.617Z"
+      "checkedAt": "2026-12-05T12:57:27.515Z"
     },
     {
       "productId": "fund-ganjineh-zarrin-shahr",
@@ -236,7 +226,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:21.651Z"
+      "checkedAt": "2026-12-05T12:57:27.538Z"
     },
     {
       "productId": "fund-lotus-parsian",
@@ -246,7 +236,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:21.654Z"
+      "checkedAt": "2026-12-05T12:57:27.540Z"
     },
     {
       "productId": "ezdevaj-350",
@@ -255,7 +245,7 @@
       "url": "https://nabzgheymat.ir/%D9%88%D8%A7%D9%85-%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC-%D9%88-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A2%D9%88%D8%B1%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%DB%B6%DB%B0%DB%B0-%D8%AA%D8%A7-%DB%B7%DB%B0%DB%B0/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:30.052Z"
+      "checkedAt": "2026-12-05T12:57:34.825Z"
     },
     {
       "productId": "ezdevaj-300",
@@ -264,7 +254,7 @@
       "url": "https://nabzgheymat.ir/%D9%88%D8%A7%D9%85-%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%D9%85%D8%A8%D9%84%D8%BA-%DB%B3%DB%B0%DB%B0-%D8%AA%D8%A7-%DB%B3%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:29.100Z"
+      "checkedAt": "2026-12-05T12:57:34.276Z"
     },
     {
       "productId": "farzandavari-220",
@@ -273,7 +263,7 @@
       "url": "https://nabzgheymat.ir/%D9%88%D8%A7%D9%85-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A2%D9%88%D8%B1%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%D8%A7%D8%B2-%DB%B4%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D8%A7-%DB%B2%DB%B2%DB%B0/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:30.471Z"
+      "checkedAt": "2026-12-05T12:57:35.525Z"
     },
     {
       "productId": "fund-omid-sepah",
@@ -283,7 +273,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-11-28T12:43:08.121Z"
+      "checkedAt": "2026-12-05T12:57:13.744Z"
     },
     {
       "productId": "refah-special-certificate-farmad",
@@ -293,7 +283,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:24.122Z"
+      "checkedAt": "2026-12-05T12:57:42.288Z"
     },
     {
       "productId": "tobank-club",
@@ -302,17 +292,25 @@
       "url": "https://tobank.ir",
       "ok": false,
       "status": 403,
-      "checkedAt": "2026-11-28T12:43:22.517Z"
+      "checkedAt": "2026-12-05T12:57:28.687Z"
+    },
+    {
+      "productId": "vadiye-farzand-svom-450",
+      "bank": "شبکه بانکی عامل (مسکن، تجارت، صادرات، ملت، پست‌بانک)",
+      "product": "وام ودیعه مسکن خانواده‌های دارای فرزند سوم",
+      "url": "https://way2pay.ir/%db%b4-%d9%88%d8%a7%d9%85-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%a8%d9%84%d8%a7%d8%ba-%d8%b4%d8%af",
+      "ok": true,
+      "status": 200,
+      "checkedAt": "2026-12-05T12:57:26.287Z"
     },
     {
       "productId": "vipad-weclub",
       "bank": "ویپاد",
       "product": "وی‌کلاب — باشگاه مشتریان و سکه وفاداری ویپاد (ترابانک پاسارگاد)",
       "url": "https://wepod.ir/blog/club/",
-      "ok": false,
-      "status": 0,
-      "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:37.656Z"
+      "ok": true,
+      "status": 200,
+      "checkedAt": "2026-12-05T12:57:28.986Z"
     },
     {
       "productId": "deposit-kootah-moddate-adi",
@@ -321,7 +319,7 @@
       "url": "https://www.cbi.ir",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:28.621Z"
+      "checkedAt": "2026-12-05T12:57:33.555Z"
     },
     {
       "productId": "blu-loan-instant",
@@ -330,7 +328,7 @@
       "url": "https://www.rade.ir/service/694259-%D9%88%D8%A7%D9%85-%D8%A8%D9%84%D9%88%D8%A8%D8%A7%D9%86%DA%A9/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-11-28T12:43:32.919Z"
+      "checkedAt": "2026-12-05T12:57:37.939Z"
     },
     {
       "productId": "tejarat-special-certificate-choopan",
@@ -340,7 +338,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-11-28T12:43:48.920Z"
+      "checkedAt": "2026-12-05T12:57:53.730Z"
     }
   ]
 }
