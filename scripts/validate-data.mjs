@@ -10,7 +10,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DEFUNCT_BANK_IDS, daysSince, isDefunctBank, today } from '../tools/lib/parse.mjs';
+import { DEFUNCT_BANK_IDS, daysSince, isDefunctBank, today, validYmd } from '../tools/lib/parse.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -48,11 +48,38 @@ function checkProduct(p, index, productSchema = {}) {
   for (const field of ['id', 'bank', 'product', 'category']) {
     if (p[field] == null || p[field] === '') err(`${at}: فیلد الزامی «${field}» خالی است`);
   }
+  // نوع فیلدها را هم بسنج: HTML رابط با فرض رشته/عدد ساخته می‌شود و مقدار
+  // رشته‌ای در جای مبلغ، هم محاسبه را می‌شکند و هم می‌تواند به attribute تزریق شود.
+  for (const field of ['id', 'bank', 'product', 'category']) {
+    if (p[field] != null && typeof p[field] !== 'string') err(`${at}: «${field}» باید رشته باشد`);
+  }
+  for (const field of ['minAmount', 'maxAmount', 'termMonths']) {
+    if (p[field] != null && (typeof p[field] !== 'number' || !Number.isFinite(p[field]))) {
+      err(`${at}: «${field}» باید عدد متناهی یا null باشد`);
+    }
+  }
   if (p.id && !ID_RE.test(p.id)) err(`${at}: شناسه با الگوی مجاز مطابق نیست`);
   if (isDefunctBank(p)) err(`${at}: محصول متعلق به بانک ادغام‌شده/منحل‌شده است`);
   if (p.category && !CATEGORIES.has(p.category)) err(`${at}: دسته‌بندی نامعتبر «${p.category}»`);
   if (p.confidence && !CONFIDENCE.has(p.confidence)) err(`${at}: سطح اطمینان نامعتبر «${p.confidence}»`);
-  if (p.lastUpdated && !ISO_RE.test(p.lastUpdated)) err(`${at}: تاریخ به‌روزرسانی ISO نیست`);
+  for (const field of ['lastUpdated', 'lastSeen', 'lastVerified', 'sourceObservedAt']) {
+    const v = p[field];
+    if (v == null) continue;
+    if (typeof v !== 'string' || !ISO_RE.test(v)) {
+      err(`${at}: «${field}» تاریخ ISO معتبر نیست`);
+      continue;
+    }
+    const [y, m, d] = v.split('-').map(Number);
+    if (!validYmd(y, m, d)) err(`${at}: «${field}» تاریخ تقویمی ناممکن است (${v})`);
+  }
+  if (p.source?.checked != null) {
+    const v = p.source.checked;
+    if (typeof v !== 'string' || !ISO_RE.test(v)) err(`${at}: تاریخ کنترل منبع ISO نیست`);
+    else {
+      const [y, m, d] = v.split('-').map(Number);
+      if (!validYmd(y, m, d)) err(`${at}: تاریخ کنترل منبع تقویمی ناممکن است (${v})`);
+    }
+  }
   if (p.lastUpdated && p.lastUpdated > today(48)) err(`${at}: تاریخ به‌روزرسانی در آینده است`);
 
   if (typeof p.rate !== 'number' || Number.isNaN(p.rate)) err(`${at}: نرخ عدد معتبر نیست`);
@@ -72,9 +99,10 @@ function checkProduct(p, index, productSchema = {}) {
     if (typeof v !== 'number' || v < min || v > max) err(`${at}: «${field}» باید عددی بین ${min} و ${max} باشد`);
   }
 
-  if (!p.source || !p.source.url) err(`${at}: منبع ثبت نشده است`);
+  if (!p.source || typeof p.source !== 'object') err(`${at}: منبع ثبت نشده است`);
+  else if (!p.source.url) err(`${at}: نشانی منبع خالی است`);
   else if (!/^https?:\/\//.test(p.source.url)) err(`${at}: نشانی منبع معتبر نیست`);
-  else if (!p.source.title) warn(`${at}: عنوان منبع خالی است`);
+  if (p.source && typeof p.source === 'object' && !p.source.title) err(`${at}: عنوان منبع الزامی است`);
 
   if (p.minAmount != null && p.maxAmount != null && p.minAmount > p.maxAmount) {
     warn(`${at}: حداقل مبلغ از سقف بیشتر است`);
@@ -85,10 +113,12 @@ function checkProduct(p, index, productSchema = {}) {
   //   lastUpdated — آخرین باری که خود منبع (صفحه بانک) به‌روز شد
   // اگر این دو یکی گرفته شوند، رکوردی که به‌تازگی واکشی شده ولی صفحه‌اش ماه‌ها
   // دست‌نخورده مانده، «کنترل‌نشده» گزارش می‌شود و هشدار بی‌معنا می‌شود.
-  const candidateDates = [p.lastSeen, p.lastVerified, p.source?.checked, p.lastUpdated].filter(
+  // هشدار «بازبینی خط لوله» فقط باید از تاریخ‌های بازبینی بیاید؛ lastUpdated
+  // تاریخ ویرایش منبع است و نباید بازبینی‌نشدن را بپوشاند.
+  const candidateDates = [p.lastSeen, p.lastVerified, p.source?.checked].filter(
     (d) => typeof d === 'string' && ISO_RE.test(d),
   );
-  const lastChecked = candidateDates.sort().pop() || p.lastSeen || p.lastVerified || p.source?.checked || p.lastUpdated;
+  const lastChecked = candidateDates.sort().pop() || null;
   if (lastChecked) {
     const checkedAge = daysSince(lastChecked);
     if (checkedAge > 14) {
@@ -150,8 +180,11 @@ async function main() {
   if (products.length === 0) err('products: آرایه خالی یا نامعتبر است');
 
   let productSchema = {};
+  let requiredFields = [];
   try {
-    productSchema = (await readJSON('schema.json'))?.definitions?.product?.properties;
+    const productDef = (await readJSON('schema.json'))?.definitions?.product;
+    productSchema = productDef?.properties;
+    requiredFields = Array.isArray(productDef?.required) ? productDef.required : [];
     if (!productSchema || typeof productSchema !== 'object') throw new Error('تعریف محصول موجود نیست');
   } catch (e) {
     err(`خواندن schema.json ناموفق بود: ${e.message}`);
@@ -161,6 +194,13 @@ async function main() {
   const seen = new Set();
   products.forEach((p, i) => {
     checkProduct(p, i, productSchema);
+    // فیلدهای required طرح‌واره، حتی با مقدار null، باید کلید داشته باشند.
+    // پیش‌تر دو رکورد بدون lastUpdated از دروازه رد می‌شدند.
+    for (const field of requiredFields) {
+      if (p && typeof p === 'object' && !Object.hasOwn(p, field)) {
+        err(`products[${i}] (${p.id ?? 'بدون شناسه'}): فیلد الزامی «${field}» وجود ندارد`);
+      }
+    }
     if (p?.id) {
       if (seen.has(p.id)) err(`شناسه تکراری: «${p.id}»`);
       seen.add(p.id);

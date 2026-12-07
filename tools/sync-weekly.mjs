@@ -31,7 +31,7 @@ import * as cbi from './sources/cbi.mjs';
 import * as dgshahr from './sources/dgshahr.mjs';
 import * as isignal from './sources/isignal.mjs';
 import { buildBundle } from './build-bundle.mjs';
-import { sortDeep, mergeProducts, deepEqual } from './collect.mjs';
+import { sortDeep, mergeProducts, deepEqual, freshnessBuckets } from './collect.mjs';
 import { signatureOf } from './data-signature.mjs';
 import { diffProducts, changelogToMarkdown, changelogToRSS } from './lib/changelog.mjs';
 import { bankTransparency } from './lib/transparency.mjs';
@@ -77,7 +77,15 @@ async function writeJSON(file, value) {
   }
   const fullPath = path.isAbsolute(file) ? file : path.join(DATA, file);
   const sorted = sortDeep(value);
-  await fs.writeFile(fullPath, `${JSON.stringify(sorted, null, 2)}\n`, 'utf8');
+  const body = `${JSON.stringify(sorted, null, 2)}\n`;
+  const tmp = `${fullPath}.${process.pid}.tmp`;
+  await fs.writeFile(tmp, body, 'utf8');
+  try {
+    await fs.rename(tmp, fullPath);
+  } catch {
+    await fs.writeFile(fullPath, body, 'utf8');
+    await fs.rm(tmp, { force: true }).catch(() => {});
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -200,8 +208,11 @@ export function parseInputData(rawContent, filename = 'input.json', banksList = 
       ? raw.id
       : makeLatinId(matchedBank.id, productTitle);
 
-    const sourceUrl = raw.sourceUrl || raw.url || raw.source?.url || 'https://www.cbi.ir';
-    const sourceTitle = raw.sourceTitle || raw.source?.title || matchedBank.name;
+    // منبع جعلی نمی‌سازیم: نبود نشانی یعنی «منبع نامعلوم» و اعتبارسنجی آن را
+    // می‌گیرد؛ نسبت دادن بی‌دلیل به بانک مرکزی، شفافیت را خراب می‌کرد.
+    const sourceUrl = raw.sourceUrl || raw.url || raw.source?.url || '';
+    const sourceTitle = raw.sourceTitle || raw.source?.title || `درون‌ریزی خارجی — ${matchedBank.name}`;
+    const sourceChecked = raw.source?.checked || raw.sourceChecked || null;
 
     normalized.push({
       id,
@@ -233,14 +244,16 @@ export function parseInputData(rawContent, filename = 'input.json', banksList = 
       confidence: ['high', 'medium', 'low'].includes(raw.confidence) ? raw.confidence : 'medium',
       regulatory: raw.regulatory === true,
       autoDiscovered: false,
-      lastUpdated: raw.lastUpdated || today(),
-      lastSeen: today(),
-      lastVerified: today(),
+      // درون‌ریزی فایل، مشاهدهٔ زندهٔ شبکه نیست: مهر بازبینی امروز نمی‌گیرد.
+      live: false,
+      lastUpdated: raw.lastUpdated || null,
+      lastSeen: raw.lastSeen || null,
+      lastVerified: raw.lastVerified || null,
       source: {
         title: sourceTitle,
         url: sourceUrl,
-        kind: raw.source?.kind || 'bank',
-        checked: today(),
+        kind: raw.source?.kind || 'snapshot',
+        ...(sourceChecked ? { checked: sourceChecked } : {}),
       },
       extra: raw.extra || {},
     });
@@ -551,6 +564,9 @@ export async function syncWeekly(opts = {}) {
         touched: cbiResult.data.touched,
         ms: cbiResult.ms,
       });
+    } else {
+      // شکست تازه نباید با وضعیت سبز اجرای قبلی پوشیده شود.
+      sourcesLog.push({ name: 'macro-indicators', ok: false, error: cbiResult.error, ms: cbiResult.ms });
     }
 
     // سایت بانک‌ها
@@ -561,8 +577,12 @@ export async function syncWeekly(opts = {}) {
         ok: true,
         targets: bankResult.data.targets,
         reachable: bankResult.data.ok,
+        reached: bankResult.data.reached,
+        empty: bankResult.data.empty,
         ms: bankResult.ms,
       });
+    } else {
+      sourcesLog.push({ name: 'bank-sites', ok: false, error: bankResult.error, ms: bankResult.ms });
     }
 
     // مجله دیجی‌شهر — جدول نرخ‌های سود سپرده (ترجیحی و طرح‌های ویژه)
@@ -578,6 +598,11 @@ export async function syncWeekly(opts = {}) {
         parsed: dgResult.data.products.length,
         tiers: dgResult.data.tierRows,
         schemes: dgResult.data.schemeRows,
+        // وضعیت مسیر و تاریخ snapshot حفظ شود؛ وگرنه weekly meta همه‌چیز را
+        // سبز نشان می‌دهد و آزمون via=wayback→degraded هم بی‌اثر می‌شود.
+        ...(dgResult.data.via ? { via: dgResult.data.via } : {}),
+        ...(dgResult.data.via && dgResult.data.via !== 'direct' ? { degraded: true } : {}),
+        ...(dgResult.data.observedAt ? { observedAt: dgResult.data.observedAt } : {}),
         ms: dgResult.ms,
       });
       log(`دیجی‌شهر: ${dgResult.data.products.length} محصول سپرده در ممیزی هفتگی`);
@@ -693,9 +718,13 @@ export async function syncWeekly(opts = {}) {
       ...existingMeta,
       lastRun: report.generatedAt,
       lastRunMode: report.mode,
+      // مهر نسخهٔ products.json باید با خود فایل یکی بماند؛ وگرنه کلاینت
+      // بستهٔ کهنه را هم‌نسخه می‌پندارد و دانلود products.json را رد می‌کند.
+      productsGeneratedAt: productsOut.generatedAt,
       counts: productsOut.counts,
       stale: productsOut.stale,
       autoDiscovered: merged.filter((p) => p.autoDiscovered).length,
+      freshness: freshnessBuckets(merged),
       sources: [...sourceByName.values()],
     });
 

@@ -125,10 +125,28 @@ export function faSignedPercent(value, digits = 1) {
 /** تاریخ ISO → نمایش شمسی خوانا */
 const J_MONTHS = ['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'];
 
+/**
+ * اعتبار تقویمی اجزای تاریخ (نه فقط شکل رشته).
+ *
+ * «2026-02-31» با Date.UTC به ۳ مارس غلت می‌خورد و اگر فقط بازهٔ ۱..۳۱
+ * بررسی شود، تاریخ نامعتبر به‌عنوان تاریخ معتبر و تازه محاسبه می‌شود.
+ * بازسازی و مقایسهٔ سه جزء، این سرریز را می‌بندد.
+ */
+function validYmd(year, month, day) {
+  if (!Number.isInteger(year) || !Number.isInteger(month) || !Number.isInteger(day)) return false;
+  if (year < 1900 || year > 2200 || month < 1 || month > 12 || day < 1 || day > 31) return false;
+  const dt = new Date(Date.UTC(year, month - 1, day));
+  return dt.getUTCFullYear() === year && dt.getUTCMonth() === month - 1 && dt.getUTCDate() === day;
+}
+
 export function faDate(iso) {
   const m = String(iso ?? '').match(/^(\d{4})-(\d{2})-(\d{2})/);
   if (!m) return '—';
-  const { jy, jm, jd } = g2j(Number(m[1]), Number(m[2]), Number(m[3]));
+  const year = Number(m[1]);
+  const month = Number(m[2]);
+  const day = Number(m[3]);
+  if (!validYmd(year, month, day)) return '—';
+  const { jy, jm, jd } = g2j(year, month, day);
   return `${fa(jd)} ${J_MONTHS[jm - 1] ?? ''} ${fa(jy)}`;
 }
 
@@ -139,11 +157,10 @@ export function daysSince(iso) {
   const year = Number(m[1]);
   const month = Number(m[2]);
   const day = Number(m[3]);
-  // تاریخ نامعتبر (ماه ۱۹ یا روز ۹۹) نباید با سرریز Date.UTC به «امروز» یا
-  // آینده تبدیل شود؛ برای داده خراب، حکم «کهنه/نامشخص» امن‌تر است.
-  if (month < 1 || month > 12 || day < 1 || day > 31) return Infinity;
+  // تاریخ نامعتبر (ماه ۱۹، روز ۹۹ یا ۳۱ فوریه) نباید با سرریز Date.UTC به
+  // «امروز» یا آینده تبدیل شود؛ برای داده خراب، حکم «کهنه/نامشخص» امن‌تر است.
+  if (!validYmd(year, month, day)) return Infinity;
   const target = Date.UTC(year, month - 1, day);
-  if (Number.isNaN(target)) return Infinity;
   const now = new Date();
   const todayMs = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
   return Math.max(0, Math.floor((todayMs - target) / 86_400_000));

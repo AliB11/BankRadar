@@ -129,9 +129,13 @@ export function stripTags(html) {
   );
 }
 
-/** تبدیل متن عددی به Number؛ «۲۳.۵» و «24/5» هر دو پشتیبانی می‌شوند */
+/** تبدیل متن عددی به Number؛ «۲۳.۵»، «۲۳٫۵» و «24/5» پشتیبانی می‌شوند */
 export function toNumber(value) {
-  const t = normalizeText(value).replace(/,/g, '').replace(/\//g, '.').replace(/[^\d.\-]/g, '');
+  const t = normalizeText(value)
+    .replace(/[٬,]/g, '') // جداکنندهٔ هزارگان
+    .replace(/٫/g, '.') // ممیز فارسی
+    .replace(/\//g, '.')
+    .replace(/[^\d.\-]/g, '');
   const n = Number.parseFloat(t);
   return Number.isFinite(n) ? n : null;
 }
@@ -151,7 +155,7 @@ const MULTIPLIERS = [
  * @returns {number|null}
  */
 export function parseTomanAmount(text) {
-  const t = normalizeText(text).replace(/,/g, '');
+  const t = normalizeText(text).replace(/[٬,]/g, '').replace(/٫/g, '.');
   const m = t.match(/(\d+(?:\.\d+)?)\s*(تریلیون|میلیارد|میلیون|هزار)?/);
   if (!m) return null;
 
@@ -218,6 +222,18 @@ export function parseRates(text) {
 }
 
 /**
+ * اعتبار تقویمی یک تاریخ میلادی (نه فقط شکل رشته).
+ * Date.UTC برای «2026-02-31» به ۳ مارس سرریز می‌کند؛ بازسازی و مقایسهٔ
+ * سه جزء جلوی تاریخ‌های ناممکن را می‌گیرد.
+ */
+export function validYmd(year, month, day) {
+  if (![year, month, day].every(Number.isInteger)) return false;
+  if (year < 1900 || year > 2200 || month < 1 || month > 12 || day < 1 || day > 31) return false;
+  const dt = new Date(Date.UTC(year, month - 1, day));
+  return dt.getUTCFullYear() === year && dt.getUTCMonth() === month - 1 && dt.getUTCDate() === day;
+}
+
+/**
  * تعداد روزهای کامل گذشته از یک تاریخ ISO.
  * هر دو سر مقایسه به نیمه‌شب UTC نرمال می‌شوند تا نتیجه به ساعت اجرا وابسته نباشد.
  */
@@ -227,9 +243,8 @@ export function daysSince(iso, now = new Date()) {
   const y = Number(m[1]);
   const mo = Number(m[2]);
   const d = Number(m[3]);
-  if (mo < 1 || mo > 12 || d < 1 || d > 31) return Infinity;
+  if (!validYmd(y, mo, d)) return Infinity;
   const target = Date.UTC(y, mo - 1, d);
-  if (Number.isNaN(target)) return Infinity;
   const todayMs = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
   return Math.max(0, Math.floor((todayMs - target) / 86_400_000));
 }
@@ -390,11 +405,19 @@ export function matchBank(rawBankName, bankList = []) {
   const GENERIC = new Set(['بانک', 'مؤسسه', 'موسسه', 'اعتباری', 'قرض الحسنه', 'ایران', 'اسلامی', 'کارگزاری', 'صندوق']);
   if (GENERIC.has(folded)) return { id: slugify(rawBankName), name: rawBankName.trim() };
 
+  // نام‌های مدیر (تأمین سرمایه، سبدگردان، …) نباید با نام مستعار کوتاهِ یک
+  // بانک دیگر گره بخورند: «تأمین سرمایه نوین» ≠ «بانک سرمایه» و «سبدگردان
+  // کارا» ≠ «گروه مالی کاریزما». تطبیق کامل نام/مستعار بالا دست‌نخورده است.
+  const MANAGER_PREFIX = /^(?:تأمین|تامین|سبدگردان|مشاور|گروه|شرکت|کارگزاری)\s/;
+  const rawIsManager = MANAGER_PREFIX.test(folded);
+
   let best = null;
   let bestLen = 0;
-  const consider = (b, raw) => {
+  const consider = (b, raw, isAlias = false) => {
     const needle = foldForMatch(raw);
     if (!needle || GENERIC.has(needle)) return;
+    // تطبیق زیررشته‌ای فقط با نام کامل/مستعار بلند برای نام‌های مدیر مجاز است.
+    if (rawIsManager && isAlias && needle.length < 10) return;
     const hit = folded.includes(needle) || needle.includes(folded);
     if (hit && needle.length > bestLen) {
       best = b;
@@ -404,7 +427,7 @@ export function matchBank(rawBankName, bankList = []) {
   for (const b of bankList) {
     consider(b, b.name);
     if (Array.isArray(b.aliases)) {
-      for (const alias of b.aliases) consider(b, alias);
+      for (const alias of b.aliases) consider(b, alias, true);
     }
   }
   if (best) return best;

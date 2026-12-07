@@ -48,6 +48,13 @@ export function freshnessClass(iso, now = new Date()) {
 /** سلامت یک منبع بر پایهٔ ورودی meta */
 export function sourceStatus(entry) {
   if (!entry) return 'unknown';
+  // «ok» فقط یعنی تابع منبع استثنا نداد. اگر هیچ هدفی سیگنال معتبر نداد یا
+  // هیچ صفحه‌ای تجزیه نشد، گزارش سبز گمراه‌کننده است.
+  const trustworthy = entry.reachable ?? entry.reached ?? null;
+  if (entry.ok === true && entry.targets > 0 && (trustworthy ?? 0) === 0) return 'down';
+  if (entry.ok === true && entry.targets > 0 && trustworthy != null && trustworthy < entry.targets * 0.5) return 'degraded';
+  if (entry.ok === true && entry.discovered > 0 && entry.parsed === 0) return 'down';
+  if (entry.ok === true && entry.sourcesOk === 0) return 'down';
   // «سالم ولی از مسیر جایگزین» با «سالم مستقیم» یکی نیست: snapshot آرشیو یا
   // پروکسی متن یعنی داده ممکن است کهنه یا بازنویسی‌شده باشد.
   if (entry.ok === true && (entry.degraded === true || entry.via === 'wayback' || entry.via === 'proxy')) return 'degraded';
@@ -73,7 +80,13 @@ export function buildHealthReport(input = {}) {
     ...(entry.observedAt ? { observedAt: entry.observedAt } : {}),
     ...(entry.error ? { error: entry.error } : {}),
     ...(entry.parsed != null ? { parsed: entry.parsed } : {}),
-    ...(entry.reachable != null ? { reached: entry.reachable, targets: entry.targets } : {}),
+    // reached = هدفی که پاسخ داد؛ trustworthy = هدفی که سیگنال معتبر داد.
+    // قبلاً reachable (سیگنال معتبر) به نام reached گزارش می‌شد و «۱۶ هدف
+    // پاسخ داد» با «۱ هدف سیگنال معتبر داد» قاطی می‌شد.
+    ...(entry.reached != null || entry.reachable != null
+      ? { reached: entry.reached ?? entry.reachable, targets: entry.targets }
+      : {}),
+    ...(entry.reachable != null ? { trustworthy: entry.reachable } : {}),
     ...(entry.viaFallback != null ? { viaFallback: entry.viaFallback } : {}),
     ...(entry.empty != null ? { empty: entry.empty } : {}),
     ...(entry.sourcesOk != null ? { sourcesOk: entry.sourcesOk } : {}),
@@ -97,7 +110,7 @@ export function buildHealthReport(input = {}) {
     label: item.label ?? key,
     value: item.value,
     period: item.period ?? null,
-    sourceKind: item.source?.kind ?? null,
+    sourceKind: item.sourceKind ?? item.source?.kind ?? null,
     class: freshnessClass(item.officialDate ?? input.indicators?.generatedAt, now),
   }));
 
@@ -174,7 +187,7 @@ async function main() {
     const detail =
       s.error ? String(s.error).slice(0, 70)
       : s.via ? `${s.via}${s.observedAt ? ` · ${s.observedAt.slice(0, 10)}` : ''}${s.parsed != null ? ` · ${s.parsed} رکورد` : ''}`
-      : s.reached != null ? `${s.reached}/${s.targets} هدف`
+      : s.targets != null ? `${s.trustworthy ?? s.reached}/${s.targets} سیگنال معتبر (${s.reached} پاسخ)`
       : s.sourcesOk != null ? `${s.sourcesOk} منبع`
       : s.matched != null ? `${s.matched} توافق / ${s.mismatched} اختلاف`
       : '—';

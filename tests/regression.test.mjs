@@ -208,3 +208,141 @@ test('نگهبان مسیر سرور، خروج از ریشه و مسیرهای 
   assert.ok(!/if \(!absolute\.startsWith\(ROOT\)\)/.test(src), 'مقایسه پیشوندی ساده ناامن است و نباید برگردد');
   assert.ok(src.includes("seg.startsWith('.')"), 'مسیرهای نقطه‌ای (مثل .git) باید مسدود شوند');
 });
+
+/* ---------- امنیت و صحت دادهٔ واردشده ---------- */
+
+test('normalizeProduct مقدارهای غیرعددی/غیررشته‌ای را قبل از رندر پاک می‌کند', async () => {
+  const { normalizeProduct } = await import('../assets/js/store.js');
+  const p = normalizeProduct(
+    {
+      id: 123,
+      bank: 456,
+      product: { evil: true },
+      category: 'loans',
+      rate: 23,
+      minAmount: '1"><img src=x onerror=alert(1)>',
+      maxAmount: '9',
+      termMonths: '12',
+    },
+    0,
+  );
+  assert.equal(p.id, '123');
+  assert.equal(p.bank, '456');
+  assert.equal(p.product, '[object Object]');
+  assert.equal(p.minAmount, null, 'مقدار رشته‌ای غیرعددی نباید به attribute برسد');
+  assert.equal(p.maxAmount, 9);
+  assert.equal(p.termMonths, 12);
+});
+
+test('تاریخ‌های تقویمی ناممکن رد می‌شوند و به تاریخ دیگری تبدیل نمی‌شوند', async () => {
+  const { daysSince, faDate } = await import('../assets/js/util.js');
+  assert.equal(daysSince('2026-02-31'), Infinity);
+  assert.equal(faDate('2026-02-31'), '—');
+  const parse = await import('../tools/lib/parse.mjs');
+  assert.equal(parse.daysSince('2026-02-31'), Infinity);
+  const { parseJalaliDate } = await import('../tools/lib/jalali.mjs');
+  assert.equal(parseJalaliDate('1405/07/31'), null, 'مهر ۳۰ روز دارد');
+});
+
+test('جداکننده‌های عددی فارسی در toNumber و مبالغ حفظ می‌شوند', async () => {
+  const { toNumber, parseTomanAmount } = await import('../tools/lib/parse.mjs');
+  assert.equal(toNumber('۲۳٫۵'), 23.5);
+  assert.equal(parseTomanAmount('۱٬۵۰۰٬۰۰۰ تومان'), 1_500_000);
+});
+
+test('نشانی‌های نقشه سایت رده فقط از مبدأ رسمی پذیرفته می‌شوند', async () => {
+  const { isAllowedRadeUrl } = await import('../tools/sources/rade.mjs');
+  assert.equal(isAllowedRadeUrl('https://www.rade.ir/loan-cash-loan/1-x/'), true);
+  assert.equal(isAllowedRadeUrl('http://www.rade.ir/loan-cash-loan/1-x/'), false);
+  assert.equal(isAllowedRadeUrl('https://evil.example/loan-cash-loan/1-x/'), false);
+  assert.equal(isAllowedRadeUrl('not a url'), false);
+});
+
+test('ادغام، مرز دست‌نویس را با رکورد خودکار جابه‌جا نمی‌کند', async () => {
+  const { mergeProducts } = await import('../tools/collect.mjs');
+  const curated = {
+    id: 'curated-1',
+    bank: 'بانک نمونه',
+    product: 'محصول دست‌نویس',
+    category: 'loans',
+    rate: 18,
+    rateKind: 'profit',
+    autoDiscovered: false,
+    source: { title: 'دستی', url: 'https://example.com' },
+    confidence: 'high',
+    benefit: 80,
+  };
+  const incoming = {
+    id: 'curated-1',
+    bank: 'بانک نمونه',
+    product: 'محصول دست‌نویس',
+    category: 'loans',
+    rate: 18,
+    autoDiscovered: true,
+    confidence: 'low',
+    benefit: 10,
+    source: { title: 'منبع خودکار', url: 'https://example.com/auto' },
+  };
+  const { merged } = mergeProducts([curated], [incoming]);
+  const p = merged.find((x) => x.id === 'curated-1');
+  assert.equal(p.autoDiscovered, false, 'رکورد دست‌نویس نباید خودکار شود');
+  assert.equal(p.confidence, 'high');
+  assert.equal(p.benefit, 80);
+  assert.equal(p.source.title, 'دستی');
+});
+
+test('تجزیهٔ ناقص با rateKnown=false نرخ مثبت رکورد خودکار را صفر نمی‌کند', async () => {
+  const { mergeProducts } = await import('../tools/collect.mjs');
+  const existing = {
+    id: 'auto-1',
+    bank: 'بانک نمونه',
+    product: 'وام نمونه',
+    category: 'loans',
+    rate: 23,
+    rateKnown: true,
+    rateKind: 'profit',
+    autoDiscovered: true,
+    source: { title: 'رده', url: 'https://example.com' },
+  };
+  const incoming = {
+    id: 'auto-1',
+    bank: 'بانک نمونه',
+    product: 'وام نمونه',
+    category: 'loans',
+    rate: 0,
+    rateKnown: false,
+    rateLabel: 'نامشخص',
+    rateKind: 'profit',
+    autoDiscovered: true,
+    desc: 'توضیح بلند و سالم صفحه که تجزیهٔ ناقص را پنهان نمی‌کند و بیش از چهل نویسه است.',
+    source: { title: 'رده', url: 'https://example.com' },
+  };
+  const { merged } = mergeProducts([existing], [incoming]);
+  const p = merged.find((x) => x.id === 'auto-1');
+  assert.equal(p.rate, 23);
+  assert.equal(p.rateKnown, true);
+});
+
+test('سلامت منبع، «اجرا شد» را با «سیگنال معتبر داد» قاطی نمی‌کند', async () => {
+  const { sourceStatus, buildHealthReport } = await import('../tools/source-health.mjs');
+  assert.equal(sourceStatus({ ok: true, targets: 24, reachable: 1, reached: 16 }), 'degraded');
+  assert.equal(sourceStatus({ ok: true, targets: 24, reachable: 0, reached: 0 }), 'down');
+  assert.equal(sourceStatus({ ok: true, discovered: 629, parsed: 0 }), 'down');
+  assert.equal(sourceStatus({ ok: true, discovered: 629, parsed: 148 }), 'ok');
+  const report = buildHealthReport({
+    meta: { sources: [{ name: 'bank-sites', ok: true, targets: 24, reachable: 1, reached: 16 }] },
+    products: { products: [] },
+  });
+  assert.equal(report.sources[0].reached, 16, 'تعداد پاسخ‌دهنده حفظ شود');
+  assert.equal(report.sources[0].trustworthy, 1, 'تعداد سیگنال معتبر جدا بماند');
+});
+
+test('نام مدیر با نام مستعار کوتاه بانک دیگر تطبیق داده نمی‌شود', async () => {
+  const { matchBank } = await import('../tools/sync-weekly.mjs');
+  const banks = JSON.parse(read('data/banks.json')).banks;
+  assert.notEqual(matchBank('تأمین سرمایه نوین', banks).id, 'sarmayeh');
+  assert.notEqual(matchBank('سبدگردان کارا', banks).id, 'charisma');
+  assert.equal(matchBank('بانک سرمایه', banks).id, 'sarmayeh');
+  assert.equal(matchBank('سرمایه', banks).id, 'sarmayeh');
+  assert.equal(matchBank('گروه مالی کاریزما', banks).id, 'charisma');
+});

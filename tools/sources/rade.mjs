@@ -271,7 +271,9 @@ export function mapToProduct(url, html) {
   const guarantee = specSel(spec, 'نوع ضمانت');
   const explicitlyNoGuarantor = /بدون\s*ضامن|عدم\s*نیاز\s*به\s*ضامن/.test(guarantee);
   const hasGuarantor = /ضامن/.test(guarantee) && !explicitlyNoGuarantor;
-  const needsDeposit = /بله|دارد|الزام/.test(specSel(spec, 'نیاز به سپرده'));
+  // «ندارد» شامل «دارد» است؛ ابتدا نفی را کنار می‌گذاریم و بعد مثبت را می‌سنجیم.
+  const depositNeedRaw = specSel(spec, 'نیاز به سپرده');
+  const needsDeposit = !/ندارد|خیر|بدون|ممنوع/.test(depositNeedRaw) && /بله|دارد|الزام/.test(depositNeedRaw);
 
   // ── سقف مشروط ──────────────────────────────────────────────────────────
   // اگر خود صفحه بگوید سقف بر پایه رتبه اعتباری، میانگین حساب یا نسبت سپرده
@@ -323,6 +325,10 @@ export function mapToProduct(url, html) {
 
   const isDeposit = meta.category === 'deposits';
   const onlineOpening = specSel(spec, 'امکان گشایش غیرحضوری');
+  // «ندارد» نباید به‌خاطر اشتراک رشته‌ای با «دارد» مثبت خوانده شود.
+  const onlineOpeningPositive =
+    !/ندارد|خیر|بدون|ممنوع/.test(onlineOpening) &&
+    /بله|دارد|آنلاین|اپلیکیشن|غیرحضوری/.test(onlineOpening);
 
   return {
     id,
@@ -347,7 +353,7 @@ export function mapToProduct(url, html) {
     ceilingContingent: ceilingContingent || multiPlan,
     multiPlan,
     speed: 60,
-    digital: /دارد|آنلاین|اپلیکیشن|غیرحضوری/.test(onlineOpening + ' ' + descParts.join(' ')) ? 85 : 60,
+    digital: onlineOpeningPositive || /آنلاین|اپلیکیشن|غیرحضوری/.test(descParts.join(' ')) ? 85 : 60,
     friction: isDeposit ? 85 : hasGuarantor ? 50 : needsDeposit ? 60 : 72,
     collateral: isDeposit ? 'بدون وثیقه' : guarantee || specSel(spec, 'نوع ضمانت', 'detail') || 'نامشخص',
     collateralKind: isDeposit ? 'none' : hasGuarantor ? 'guarantor' : needsDeposit ? 'deposit-block' : /اعتبارسنجی|بدون\s*ضامن/.test(guarantee) ? 'credit-score' : 'mixed',
@@ -382,8 +388,21 @@ export function mapToProduct(url, html) {
   };
 }
 
+/** فقط نشانی‌های همان مبدأ رده و طرح https پذیرفته می‌شوند. */
+export function isAllowedRadeUrl(value) {
+  try {
+    const u = new URL(String(value));
+    return u.origin === new URL(BASE).origin && u.protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
 /**
  * فهرست همه صفحات وام از sitemap.
+ *
+ * اعتبار مبدأ مهم است: نقشه سایت داده‌ای خارجی است و اگر نشانی به میزبان
+ * دیگری (شبکه داخلی/آینهٔ نامعتبر) اشاره کند، نباید واکشی شود.
  * @returns {Promise<Array<{url:string, lastmod:string|null}>>}
  */
 export async function fetchLoanIndex() {
@@ -393,6 +412,7 @@ export async function fetchLoanIndex() {
   let m;
   while ((m = re.exec(xml)) !== null) {
     const url = m[1].trim();
+    if (!isAllowedRadeUrl(url)) continue;
     if (url === `${BASE}/loan/` || url === `${BASE}/loan`) continue;
     if (!Object.keys(CATEGORY_MAP).some((slug) => url.includes(`/${slug}/`))) continue;
     out.push({ url, lastmod: m[2] ? m[2].slice(0, 10) : null });

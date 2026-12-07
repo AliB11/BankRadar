@@ -85,8 +85,12 @@ test('parseInputData ورودی خروجی را به ساختار استاندا
   assert.equal(p.maxAmount, 200_000_000);
   assert.equal(p.termMonths, 36);
   assert.equal(p.source.url, 'https://tejaratbank.ir/loan');
-  assert.ok(p.lastVerified);
-  assert.ok(p.lastSeen);
+  // درون‌ریزی فایل، مشاهدهٔ زنده نیست و نباید مهر بازبینی امروز بگیرد.
+  assert.equal(p.lastVerified, null);
+  assert.equal(p.lastSeen, null);
+  assert.equal(p.lastUpdated, null);
+  assert.equal(p.source.kind, 'snapshot');
+  assert.equal(p.live, false);
 });
 
 /* ---------- ۴) پایش ناهنجاری‌ها و مصوبات ---------- */

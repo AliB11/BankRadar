@@ -70,6 +70,7 @@ export async function get(url, opts = {}) {
     signal,
     method = 'GET',
     body,
+    maxBytes = 8 * 1024 * 1024,
   } = opts;
 
   // بدنهٔ شیء به JSON تبدیل می‌شود (برای APIهای POST مثل آی‌سیگنال)؛ رشته/بافر دست‌نخورده می‌رود
@@ -115,7 +116,14 @@ export async function get(url, opts = {}) {
         if (!err.transient) throw err;
         lastError = err;
       } else {
+        const declared = Number(res.headers.get('content-length') || 0);
+        if (Number.isFinite(declared) && declared > maxBytes) {
+          throw new FetchError(url, `پاسخ بزرگ‌تر از سقف ${maxBytes} بایت است`, { ms, kind: 'size' });
+        }
         const buf = Buffer.from(await res.arrayBuffer());
+        if (buf.length > maxBytes) {
+          throw new FetchError(url, `پاسخ بزرگ‌تر از سقف ${maxBytes} بایت است`, { ms, kind: 'size' });
+        }
         const text = buf.toString('utf8');
 
         if (as === 'response') {

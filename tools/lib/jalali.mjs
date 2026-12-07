@@ -109,6 +109,14 @@ export function isLeapJalali(jy) {
   return jalCal(jy).leap === 0;
 }
 
+/** طول ماه شمسی: شش ماه اول ۳۱، ماه‌های ۷ تا ۱۱ سی، اسفند ۲۹/۳۰ */
+export function jalaliMonthLength(jy, jm) {
+  if (jm >= 1 && jm <= 6) return 31;
+  if (jm >= 7 && jm <= 11) return 30;
+  if (jm === 12) return isLeapJalali(jy) ? 30 : 29;
+  return 0;
+}
+
 /** امروز به شمسی (بر مبنای تقویم ایران، UTC+3:30) */
 export function todayJalali(now = new Date()) {
   const shifted = new Date(now.getTime() + 3.5 * 3_600_000);
@@ -137,7 +145,7 @@ export function parseJalaliDate(text) {
     const jd = Number(named[1]);
     const jm = PERSIAN_MONTHS.indexOf(named[2]) + 1;
     const jy = Number(named[3]);
-    if (jm > 0 && jd >= 1 && jd <= 31 && jy > 1200 && jy < 1600) {
+    if (jm > 0 && jy > 1200 && jy < 1600 && jd >= 1 && jd <= jalaliMonthLength(jy, jm)) {
       try {
         return toISO(jalaliToGregorian(jy, jm, jd));
       } catch {
@@ -151,7 +159,7 @@ export function parseJalaliDate(text) {
     const jy = Number(numeric[1]);
     const jm = Number(numeric[2]);
     const jd = Number(numeric[3]);
-    if (jm >= 1 && jm <= 12 && jd >= 1 && jd <= 31) {
+    if (jm >= 1 && jm <= 12 && jd >= 1 && jd <= jalaliMonthLength(jy, jm)) {
       try {
         return toISO(jalaliToGregorian(jy, jm, jd));
       } catch {

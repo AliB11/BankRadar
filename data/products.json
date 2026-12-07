@@ -1,15 +1,15 @@
 {
   "autoDiscovered": 697,
   "counts": {
-    "credit": 162,
+    "credit": 165,
     "deposits": 62,
     "funds": 109,
     "loans": 430,
     "loyalty": 14,
-    "total": 777
+    "total": 780
   },
   "disclaimer": "هر رکورد دارای منبع و تاریخ کنترل است. نرخ‌های سود تابع مصوبات شورای پول و اعتبار و بخشنامه‌های بانک مرکزی است و بانک‌ها می‌توانند شرایط را تغییر دهند. پیش از اقدام، شرایط را از منبع رسمی بانک تأیید کنید.",
-  "generatedAt": "2026-12-07T13:53:51.735Z",
+  "generatedAt": "2026-12-07T21:54:41.343Z",
   "generator": "tools/collect.mjs",
   "products": [
     {
@@ -195,7 +195,7 @@
       "digital": 70,
       "friction": 80,
       "id": "day-deposit-pref-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -226,7 +226,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -333,7 +333,7 @@
       "digital": 70,
       "friction": 80,
       "id": "eghtesad-novin-deposit-pref-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -365,7 +365,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -431,7 +431,7 @@
       "digital": 70,
       "friction": 80,
       "id": "gardeshgari-deposit-pref-28",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -463,7 +463,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -528,7 +528,7 @@
       "digital": 70,
       "friction": 80,
       "id": "iran-zamin-deposit-pref-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -560,7 +560,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -585,7 +585,7 @@
       "digital": 70,
       "friction": 80,
       "id": "karafarin-deposit-pref-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -618,7 +618,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -682,7 +682,7 @@
       "digital": 65,
       "friction": 80,
       "id": "keshavarzi-atiyeh-talayi",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -703,7 +703,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -726,6 +726,7 @@
       "digital": 70,
       "friction": 80,
       "id": "keshavarzi-deposit-pref-25",
+      "lastUpdated": null,
       "maxAmount": null,
       "minAmount": 500000000,
       "product": "سپرده با سود ترجیحی بانک کشاورزی (سقف ۲۵٪ برای مبالغ بالا)",
@@ -775,7 +776,7 @@
       "digital": 85,
       "friction": 80,
       "id": "maskan-atiyeh-talayi-3",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -796,7 +797,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -820,7 +821,7 @@
       "digital": 70,
       "friction": 80,
       "id": "maskan-sp-deposit-pref-28",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -851,7 +852,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -876,7 +877,7 @@
       "digital": 70,
       "friction": 80,
       "id": "mellal-deposit-pref-26",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -908,7 +909,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -933,7 +934,7 @@
       "digital": 65,
       "friction": 80,
       "id": "mellal-vijehe",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -953,7 +954,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -977,7 +978,7 @@
       "digital": 70,
       "friction": 80,
       "id": "mellat-deposit-pref-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -1011,7 +1012,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -1076,7 +1077,7 @@
       "digital": 70,
       "friction": 80,
       "id": "melli-deposit-pref-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -1112,7 +1113,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -1136,6 +1137,7 @@
       "digital": 70,
       "friction": 80,
       "id": "middle-east-deposit-pref-25",
+      "lastUpdated": null,
       "maxAmount": null,
       "minAmount": 200000000,
       "product": "سپرده با سود ترجیحی بانک خاورمیانه (سقف ۲۵٪ برای مبالغ بالا)",
@@ -1185,7 +1187,7 @@
       "digital": 70,
       "friction": 80,
       "id": "parsian-deposit-pref-27",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -1217,7 +1219,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -1242,7 +1244,7 @@
       "digital": 85,
       "friction": 80,
       "id": "parsian-saba",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -1263,7 +1265,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "current",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -1287,7 +1289,7 @@
       "digital": 65,
       "friction": 80,
       "id": "pasargad-bist-plus",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": 10000000000,
@@ -1308,7 +1310,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -1332,7 +1334,7 @@
       "digital": 65,
       "friction": 80,
       "id": "pasargad-danesh-amoozi",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -1352,7 +1354,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -1376,7 +1378,7 @@
       "digital": 70,
       "friction": 80,
       "id": "pasargad-deposit-pref-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -1409,7 +1411,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -1434,7 +1436,7 @@
       "digital": 65,
       "friction": 80,
       "id": "pasargad-rasta",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": 10000000000,
@@ -1455,7 +1457,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -1479,7 +1481,7 @@
       "digital": 65,
       "friction": 80,
       "id": "pasargad-rooyesh",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": 10000000000,
@@ -1500,7 +1502,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -1949,7 +1951,7 @@
       "digital": 70,
       "friction": 80,
       "id": "refah-deposit-pref-28",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -1979,7 +1981,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -2004,7 +2006,7 @@
       "digital": 65,
       "friction": 80,
       "id": "refah-farda",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2025,7 +2027,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -2145,7 +2147,7 @@
       "digital": 65,
       "friction": 80,
       "id": "saderat-saheem-1",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2166,7 +2168,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -2190,7 +2192,7 @@
       "digital": 65,
       "friction": 80,
       "id": "saderat-saheem-2",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2211,7 +2213,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -2235,7 +2237,7 @@
       "digital": 65,
       "friction": 80,
       "id": "saman-atiyeh-plus",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2256,7 +2258,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "premium",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -2320,7 +2322,7 @@
       "digital": 70,
       "friction": 80,
       "id": "saman-sp-deposit-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2354,7 +2356,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -2379,7 +2381,7 @@
       "digital": 85,
       "friction": 80,
       "id": "saman-win-card",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2400,7 +2402,7 @@
         "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/"
       },
       "speed": 65,
-      "stale": false,
+      "stale": true,
       "subcategory": "current",
       "tags": [
         "طرح ویژه سپرده‌گذاری",
@@ -2555,7 +2557,7 @@
       "digital": 70,
       "friction": 80,
       "id": "sepah-deposit-pref-27",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2587,7 +2589,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -2652,7 +2654,7 @@
       "digital": 70,
       "friction": 80,
       "id": "shahr-deposit-pref-26",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2684,7 +2686,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -2750,7 +2752,7 @@
       "digital": 70,
       "friction": 80,
       "id": "sina-sp-deposit-pref-27",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2783,7 +2785,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -2808,7 +2810,7 @@
       "digital": 70,
       "friction": 80,
       "id": "tejarat-deposit-pref-29",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -2839,7 +2841,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -2996,7 +2998,7 @@
       "digital": 70,
       "friction": 80,
       "id": "tosee-taavon-deposit-pref-26",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-10-12",
       "lastUpdated": "2026-08-23",
       "lastVerified": "2026-10-12",
       "maxAmount": null,
@@ -3028,7 +3030,7 @@
         }
       ],
       "speed": 60,
-      "stale": false,
+      "stale": true,
       "subcategory": "preferential",
       "tags": [
         "سود ترجیحی",
@@ -3338,6 +3340,224 @@
       ],
       "termLabel": "معمولاً ۶ تا ۱۲ ماه",
       "termMonths": 12
+    },
+    {
+      "amountLabel": "تا ۱۵ میلیون تومان",
+      "audience": "متقاضیان خریدهای درمانی کوچک تا ۱۵ میلیون تومان",
+      "autoDiscovered": false,
+      "availability": "available",
+      "bank": "دکترپی",
+      "bankId": "doctorpay",
+      "benefit": 100,
+      "category": "credit",
+      "collateral": "بدون ضامن و بدون چک؛ اعتبارسنجی آنلاین",
+      "collateralKind": "credit-score",
+      "confidence": "high",
+      "desc": "طرح ۴ قسطهٔ دکترپی برای خرید خدمات درمانی تا ۱۵ میلیون تومان: بازپرداخت در چهار قسط ماهانه، بدون کارمزد، بدون ضامن و بدون چک. ثبت‌نام و اعتبارسنجی آنلاین انجام می‌شود و پاسخ معمولاً در چند دقیقه آماده است. این طرح برای خریدهای کوچک‌تر مناسب است و سقف ۱۵ میلیونی آن با گذر زمان یا سابقهٔ بازپرداخت تغییر می‌کند؛ شرایط روز را از اپلیکیشن دکترپی بگیرید.",
+      "digital": 98,
+      "extra": {
+        "fee": 0,
+        "plan": "۴ قسطه",
+        "providerType": "فین‌تک لندتک"
+      },
+      "friction": 85,
+      "id": "doctorpay-4-installment",
+      "lastSeen": "2026-12-07",
+      "lastUpdated": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "maxAmount": 15000000,
+      "minAmount": null,
+      "paymentSchedule": "monthly",
+      "product": "اعتبار ۴ قسطه دکترپی — بدون کارمزد و بدون ضامن",
+      "rate": 0,
+      "rateKind": "none",
+      "rateKnown": true,
+      "rateLabel": "بدون کارمزد و بدون سود",
+      "regulatory": false,
+      "requirements": [
+        "ثبت‌نام و اعتبارسنجی آنلاین",
+        "بازپرداخت در ۴ قسط ماهانه",
+        "بدون چک و بدون ضامن"
+      ],
+      "source": {
+        "checked": "2026-12-07",
+        "kind": "bank",
+        "title": "دکترپی — اعتبار درمانی و خرید اقساطی خدمات درمانی",
+        "url": "https://doctorpay.ir/"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-07",
+          "kind": "bank",
+          "title": "دکترپی — اعتبار درمانی و خرید اقساطی خدمات درمانی",
+          "url": "https://doctorpay.ir/"
+        },
+        {
+          "checked": "2026-12-07",
+          "kind": "aggregator",
+          "title": "رده — دکترپی (خرید قسطی خدمات درمانی)",
+          "url": "https://www.rade.ir/installment/709933-%D8%AF%DA%A9%D8%AA%D8%B1%D9%BE%DB%8C/"
+        }
+      ],
+      "speed": 95,
+      "stale": false,
+      "subcategory": "bnpl",
+      "tags": [
+        "اعتبار درمانی",
+        "چهار قسط",
+        "بدون کارمزد",
+        "بدون ضامن",
+        "دکترپی"
+      ],
+      "termLabel": "۴ قسط ماهانه",
+      "termMonths": 4
+    },
+    {
+      "amountLabel": "تا ۵۰ میلیون تومان",
+      "audience": "متقاضیان خدمات درمانی تا ۵۰ میلیون تومان",
+      "autoDiscovered": false,
+      "availability": "available",
+      "bank": "دکترپی",
+      "bankId": "doctorpay",
+      "benefit": 84,
+      "category": "credit",
+      "collateral": "یک برگ چک صیادی به نام وام‌گیرنده",
+      "collateralKind": "collateral",
+      "confidence": "high",
+      "desc": "طرح ۶ قسطهٔ دکترپی تا سقف ۵۰ میلیون تومان با کارمزد ۸ درصد و بازپرداخت در شش قسط ماهانه. برای دریافت این طرح یک برگ چک صیادی به نام وام‌گیرنده لازم است و اعتبارسنجی به‌صورت آنلاین انجام می‌شود. اقساط پس از اولین پرداخت شروع می‌شوند. شرایط و سقف نهایی به نتیجهٔ اعتبارسنجی وابسته است و باید در اپلیکیشن دکترپی تأیید شود.",
+      "digital": 90,
+      "extra": {
+        "fee": 8,
+        "plan": "۶ قسطه",
+        "providerType": "فین‌تک لندتک"
+      },
+      "feeModel": "one-time",
+      "friction": 65,
+      "id": "doctorpay-6-installment",
+      "lastSeen": "2026-12-07",
+      "lastUpdated": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "maxAmount": 50000000,
+      "minAmount": null,
+      "paymentSchedule": "monthly",
+      "product": "اعتبار ۶ قسطه دکترپی — تا ۵۰ میلیون تومان",
+      "rate": 8,
+      "rateKind": "fee",
+      "rateLabel": "کارمزد ۸٪",
+      "regulatory": false,
+      "requirements": [
+        "اعتبارسنجی آنلاین",
+        "یک برگ چک صیادی به نام متقاضی",
+        "بازپرداخت در ۶ قسط ماهانه"
+      ],
+      "source": {
+        "checked": "2026-12-07",
+        "kind": "bank",
+        "title": "دکترپی — اعتبار درمانی و خرید اقساطی خدمات درمانی",
+        "url": "https://doctorpay.ir/"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-07",
+          "kind": "bank",
+          "title": "دکترپی — اعتبار درمانی و خرید اقساطی خدمات درمانی",
+          "url": "https://doctorpay.ir/"
+        },
+        {
+          "checked": "2026-12-07",
+          "kind": "aggregator",
+          "title": "رده — دکترپی (خرید قسطی خدمات درمانی)",
+          "url": "https://www.rade.ir/installment/709933-%D8%AF%DA%A9%D8%AA%D8%B1%D9%BE%DB%8C/"
+        }
+      ],
+      "speed": 85,
+      "stale": false,
+      "subcategory": "bnpl",
+      "tags": [
+        "اعتبار درمانی",
+        "شش قسط",
+        "چک صیادی",
+        "دکترپی"
+      ],
+      "termLabel": "۶ قسط ماهانه",
+      "termMonths": 6
+    },
+    {
+      "amountLabel": "تا ۳۰۰ میلیون تومان",
+      "audience": "متقاضیان خدمات پزشکی، دندان‌پزشکی، زیبایی و درمانی",
+      "autoDiscovered": false,
+      "availability": "available",
+      "bank": "دکترپی",
+      "bankId": "doctorpay",
+      "benefit": 55,
+      "category": "credit",
+      "collateral": "اعتبارسنجی آنلاین؛ پرداخت مستقیم در مراکز طرف قرارداد یا معرفی‌نامه",
+      "collateralKind": "credit-score",
+      "confidence": "high",
+      "desc": "اعتبار درمانی دکترپی برای پرداخت اقساطی هزینهٔ خدمات پزشکی، دندان‌پزشکی، پوست و مو، جراحی و زیبایی؛ سقف تا ۳۰۰ میلیون تومان با بازپرداخت ۶، ۱۲، ۱۸ یا ۲۴ ماهه. اعتبارسنجی آنلاین و سریع است و پرداخت در مراکز طرف قرارداد مستقیم انجام می‌شود؛ برای سایر مراکز معرفی‌نامه صادر می‌شود. نرخ سود پایه ۲۳٪ است (نرخ مؤثر را با ماشین‌حساب اقساط همین سامانه و بر پایه مبلغ و مدت انتخابی ببینید). اعتبار پیش از اقدام باید از خود دکترپی و مرکز درمانی تأیید شود.",
+      "digital": 95,
+      "extra": {
+        "installmentExample": 15711990,
+        "plans": [
+          "۶ ماهه",
+          "۱۲ ماهه",
+          "۱۸ ماهه",
+          "۲۴ ماهه"
+        ],
+        "providerType": "فین‌تک لندتک",
+        "sourceReportedEffectiveRate": 51.058
+      },
+      "friction": 70,
+      "id": "doctorpay-treatment-credit",
+      "lastSeen": "2026-12-07",
+      "lastUpdated": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "maxAmount": 300000000,
+      "minAmount": null,
+      "paymentSchedule": "monthly",
+      "product": "اعتبار درمانی اقساطی دکترپی (پزشکی، دندان‌پزشکی و زیبایی)",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "اعتبارسنجی آنلاین هویت و اعتبار",
+        "پرداخت مستقیم در مراکز طرف قرارداد یا دریافت معرفی‌نامه",
+        "بازپرداخت ۶ تا ۲۴ ماهه"
+      ],
+      "source": {
+        "checked": "2026-12-07",
+        "kind": "aggregator",
+        "title": "رده — دکترپی (خرید قسطی خدمات درمانی)",
+        "url": "https://www.rade.ir/installment/709933-%D8%AF%DA%A9%D8%AA%D8%B1%D9%BE%DB%8C/"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-07",
+          "kind": "bank",
+          "title": "دکترپی — اعتبار درمانی و خرید اقساطی خدمات درمانی",
+          "url": "https://doctorpay.ir/"
+        },
+        {
+          "checked": "2026-12-07",
+          "kind": "aggregator",
+          "title": "رده — دکترپی (خرید قسطی خدمات درمانی)",
+          "url": "https://www.rade.ir/installment/709933-%D8%AF%DA%A9%D8%AA%D8%B1%D9%BE%DB%8C/"
+        }
+      ],
+      "speed": 88,
+      "stale": false,
+      "subcategory": "bnpl",
+      "tags": [
+        "اعتبار درمانی",
+        "خرید اقساطی",
+        "دندان‌پزشکی",
+        "زیبایی",
+        "دکترپی"
+      ],
+      "termLabel": "۶ تا ۲۴ ماه",
+      "termMonths": 24
     },
     {
       "amountLabel": "تا ۱۰۰ میلیون تومان",
@@ -43483,6 +43703,6 @@
       "termMonths": null
     }
   ],
-  "stale": 6,
+  "stale": 37,
   "version": 2
 }

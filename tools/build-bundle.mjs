@@ -17,8 +17,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 async function readJSON(dir, file, fallback) {
   try {
     return JSON.parse(await fs.readFile(path.join(dir, file), 'utf8'));
-  } catch {
-    return fallback;
+  } catch (err) {
+    // فایل غایب می‌تواند بخش اختیاری باشد، اما JSON خراب نباید با یک بستهٔ
+    // خالی/ناقص پنهان شود؛ همان فایلی که سایت از آن می‌خواند باید صریح fail کند.
+    if (err.code === 'ENOENT') return fallback;
+    throw new Error(`خواندن ${file} برای ساخت بسته ناموفق بود: ${err.message}`);
   }
 }
 

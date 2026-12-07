@@ -102,37 +102,41 @@ export const store = {
 /* ---------- بارگذاری داده ---------- */
 
 export function normalizeProduct(raw, index) {
+  // شناسه و متن‌ها همیشه رشته می‌شوند: دادهٔ درون‌ریزی‌شده یا منتشرشده ممکن
+  // است عدد باشد؛ آن‌وقت data-id به «"123"» تبدیل می‌شد ولی جست‌وجوی داخلی
+  // با === روی عدد شکست می‌خورد. مبلغ و مدت هم فقط عدد متناهی/null می‌پذیرند
+  // تا مقدار رشته‌ای (که می‌تواند به attribute تزریق شود) به رندر نرسد.
   const product = {
-    id: raw.id || `product-${index}`,
-    bank: raw.bank || 'نامشخص',
-    bankId: raw.bankId || null,
-    product: raw.product || 'محصول بدون نام',
+    id: str(raw.id, `product-${index}`),
+    bank: str(raw.bank, 'نامشخص'),
+    bankId: raw.bankId == null ? null : str(raw.bankId, ''),
+    product: str(raw.product, 'محصول بدون نام'),
     category: CATEGORY_META[raw.category] ? raw.category : 'loans',
-    subcategory: raw.subcategory || 'other',
+    subcategory: str(raw.subcategory, 'other'),
     rate: Number(raw.rate) || 0,
     rateKind: raw.rateKind || 'profit',
-    rateLabel: raw.rateLabel || '',
+    rateLabel: str(raw.rateLabel, ''),
     rateKnown: raw.rateKnown ?? (raw.rate != null && !(Number(raw.rate) === 0 && /نامشخص|متغیر/.test(raw.rateLabel || ''))),
     feeModel: raw.feeModel || null,
     paymentSchedule: raw.paymentSchedule || null,
     availability: raw.availability || 'available',
-    availabilityNote: raw.availabilityNote || '',
+    availabilityNote: str(raw.availabilityNote, ''),
     availabilitySource: raw.availabilitySource || null,
     benefit: numOr(raw.benefit, 55),
-    minAmount: raw.minAmount ?? null,
-    maxAmount: raw.maxAmount ?? null,
-    amountLabel: raw.amountLabel || '',
-    termMonths: raw.termMonths ?? null,
-    termLabel: raw.termLabel || '',
+    minAmount: numOrNull(raw.minAmount),
+    maxAmount: numOrNull(raw.maxAmount),
+    amountLabel: str(raw.amountLabel, ''),
+    termMonths: numOrNull(raw.termMonths),
+    termLabel: str(raw.termLabel, ''),
     speed: numOr(raw.speed, 55),
     digital: numOr(raw.digital, 55),
     friction: numOr(raw.friction, 55),
-    collateral: raw.collateral || 'نامشخص',
+    collateral: str(raw.collateral, 'نامشخص'),
     collateralKind: raw.collateralKind || 'mixed',
-    audience: raw.audience || '',
-    desc: raw.desc || '',
-    tags: Array.isArray(raw.tags) ? raw.tags : [],
-    requirements: Array.isArray(raw.requirements) ? raw.requirements : [],
+    audience: str(raw.audience, ''),
+    desc: str(raw.desc, ''),
+    tags: Array.isArray(raw.tags) ? raw.tags.map((t) => String(t)) : [],
+    requirements: Array.isArray(raw.requirements) ? raw.requirements.map((r) => String(r)) : [],
     confidence: raw.confidence || 'medium',
     regulatory: raw.regulatory === true,
     ceilingContingent: raw.ceilingContingent === true,
@@ -152,6 +156,12 @@ export function normalizeProduct(raw, index) {
 }
 
 const numOr = (v, fallback) => (typeof v === 'number' && Number.isFinite(v) ? v : fallback);
+const numOrNull = (v) => {
+  if (v == null || v === '') return null;
+  const n = Number(v);
+  return Number.isFinite(n) ? n : null;
+};
+const str = (v, fallback) => (v == null || v === '' ? fallback : String(v));
 
 /** داده درون‌خطی bundle.js */
 function fromBundle() {
@@ -262,6 +272,7 @@ export async function reloadFreshData() {
     if (!json?.products?.length) return { ok: false, error: 'داده فاقد محصولات معتبر است.' };
 
     store.products = json.products.map(normalizeProduct);
+    sanitizeFilters();
     if (json.counts && store.meta) {
       store.meta.counts = json.counts;
     }
@@ -371,15 +382,16 @@ export async function loadData() {
       if (typeof savedWeights[k] === 'number') store.weights[k] = savedWeights[k];
     }
   }
+  const savedPreset = storage.get('activePreset');
+  if (savedPreset === 'custom') store.activePreset = null;
+  else if (typeof savedPreset === 'string' && PRESETS[savedPreset]) store.activePreset = savedPreset;
   const savedCompare = storage.get('compare');
   if (Array.isArray(savedCompare)) store.compare = new Set(savedCompare);
   const savedFilters = storage.get('filters');
   if (savedFilters && typeof savedFilters === 'object') {
     Object.assign(store.filters, savedFilters);
-    if (!CATEGORY_META[store.filters.category]) store.filters.category = 'deposits';
-    if (store.filters.contract !== 'all' && !CONTRACT_META[store.filters.contract]) {
-      store.filters.contract = 'all';
-    }
+    sanitizeFilters();
+    saveFilters();
   }
 
   recalculate();
@@ -410,6 +422,9 @@ export function saveFilters() {
 
 export function saveWeights() {
   storage.set('weights', store.weights);
+  // پروفایل فعال هم ذخیره می‌شود؛ وگرنه پس از reload وزن‌های «سریع‌ترین»
+  // بازیابی می‌شوند ولی دکمهٔ «متعادل» به‌عنوان انتخاب‌شده نشان داده می‌شود.
+  storage.set('activePreset', store.activePreset ?? 'custom');
 }
 
 export function saveCompare() {
@@ -576,6 +591,24 @@ export function availableBanks() {
 export function availableBanksIn(category) {
   const set = new Set(store.products.filter((p) => p.category === category).map((p) => p.bank));
   return [...set].sort((a, b) => a.localeCompare(b, 'fa'));
+}
+
+/**
+ * فیلترهای ذخیره‌شده را با داده فعلی آشتی می‌دهد.
+ *
+ * سناریوی واقعی: کاربر در دستهٔ سپرده بانک «اقتصاد نوین» را انتخاب می‌کند،
+ * به صندوق‌ها می‌رود و صفحه را می‌بندد. بانک ذخیره‌شده در دستهٔ تازه وجود
+ * ندارد، اما select اولین گزینه («همه») را نشان می‌دهد و فهرست خالی می‌ماند.
+ * بانک ناموجود باید صریحاً به «همه» برگردد و همان مقدار ذخیره شود.
+ */
+function sanitizeFilters() {
+  if (!CATEGORY_META[store.filters.category]) store.filters.category = 'deposits';
+  if (store.filters.contract !== 'all' && !CONTRACT_META[store.filters.contract]) {
+    store.filters.contract = 'all';
+  }
+  if (store.filters.bank !== 'all' && !availableBanksIn(store.filters.category).includes(store.filters.bank)) {
+    store.filters.bank = 'all';
+  }
 }
 
 /* ---------- آمار کلی ---------- */

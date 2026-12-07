@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-07T13:57:33.706Z",
+  "generatedAt": "2026-12-07T22:11:34.203Z",
   "lastRun": "2026-12-07T13:57:33.580Z",
   "lastRunMode": "full",
   "counts": {
-    "credit": 162,
+    "credit": 165,
     "deposits": 62,
     "funds": 109,
     "loans": 430,
     "loyalty": 14,
-    "total": 777
+    "total": 780
   },
   "freshness": {
-    "d7": 420,
+    "d7": 423,
     "d30": 55,
     "d90": 173,
     "older": 123,
     "unknown": 6,
-    "total": 777,
+    "total": 780,
     "medianDays": 6
   },
   "categoryFreshness": {
@@ -29,8 +29,8 @@
       "unknown": 5
     },
     "credit": {
-      "total": 162,
-      "fresh": 88,
+      "total": 165,
+      "fresh": 91,
       "recent": 9,
       "aging": 44,
       "stale": 20,
@@ -224,10 +224,11 @@
     },
     {
       "name": "bank-sites",
-      "status": "ok",
+      "status": "degraded",
       "ok": true,
-      "reached": 1,
+      "reached": 16,
       "targets": 24,
+      "trustworthy": 1,
       "viaFallback": 1,
       "empty": 14
     },
@@ -269,6 +270,7 @@
     }
   ],
   "degradedSources": [
+    "bank-sites",
     "dgshahr.com"
   ],
   "crosscheck": {

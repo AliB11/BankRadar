@@ -49,7 +49,8 @@ async function checkUrl(url, timeout = 8000) {
       redirect: 'follow',
       headers,
     });
-    if (!res.ok && (res.status === 405 || res.status === 403 || res.status >= 500)) {
+    // برخی سرورها HEAD را ۴۰۴/۴۰۵ می‌دهند ولی GET موفق است.
+    if (!res.ok && (res.status === 404 || res.status === 405 || res.status === 403 || res.status >= 500)) {
       res = await fetch(url, {
         method: 'GET',
         signal: AbortSignal.timeout(timeout),

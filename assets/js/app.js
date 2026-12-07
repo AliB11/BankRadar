@@ -143,6 +143,9 @@ function refreshBankOptions() {
   ].join('');
   select.value = current;
   store.filters.bank = current;
+  // انتخاب اصلاح‌شده باید ماندگار شود؛ وگرنه با بارگذاری بعدی همان بانک
+  // ناموجود برمی‌گردد و فهرست را خالی می‌کند.
+  saveFilters();
 }
 
 /* ---------- فیلترها ---------- */
@@ -449,11 +452,37 @@ function resetCalculator(scope) {
 
 /* ---------- گفتگوها ---------- */
 
+let modalOpener = null;
+
+/** Tab را درون گفتگوی باز نگه می‌دارد (همان قاعدهٔ کشوی جزئیات). */
+function trapModalFocus(e) {
+  if (e.key !== 'Tab') return;
+  const modal = e.currentTarget;
+  const focusables = modal.querySelectorAll(
+    'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])',
+  );
+  if (!focusables.length) return;
+  const first = focusables[0];
+  const last = focusables[focusables.length - 1];
+  if (e.shiftKey && document.activeElement === first) {
+    e.preventDefault();
+    last.focus();
+  } else if (!e.shiftKey && document.activeElement === last) {
+    e.preventDefault();
+    first.focus();
+  }
+}
+
 function openModal(id, htmlContent) {
   const node = $(id);
+  modalOpener =
+    document.activeElement && typeof document.activeElement.focus === 'function'
+      ? document.activeElement
+      : null;
   node.innerHTML = `<div class="modal" role="dialog" aria-modal="true">${htmlContent}</div>`;
   node.classList.add('is-open');
   document.body.style.overflow = 'hidden';
+  node.querySelector('.modal')?.addEventListener('keydown', trapModalFocus);
   node.querySelector('[data-action^="close"]')?.focus();
 }
 
@@ -462,6 +491,11 @@ function closeModal(id) {
   node.classList.remove('is-open');
   node.innerHTML = '';
   if (!drawer().classList.contains('is-open')) document.body.style.overflow = '';
+  // بازگشت تمرکز به دکمه‌ای که گفتگو را باز کرد.
+  if (modalOpener) {
+    modalOpener.focus?.();
+    modalOpener = null;
+  }
 }
 
 /* ---------- خروجی ---------- */
@@ -639,36 +673,41 @@ function mergeLocal(rows) {
   // مقدار عددی معتبر — صفر هم مقدار قانونی است و نباید با fallback عوض شود
   const numLike = (v, fallback) =>
     v == null || v === '' || !Number.isFinite(Number(v)) ? fallback : Number(v);
+  const numOrNull = (v) => (v == null || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
+  const text = (v, fallback) => (v == null || v === '' ? fallback : String(v));
+  const RATE_KINDS = new Set(['profit', 'fee', 'yield', 'none']);
+  const COLLATERAL_KINDS = new Set(['none', 'credit-score', 'guarantor', 'deposit-block', 'collateral', 'promissory', 'mixed']);
+  const CONFIDENCE = new Set(['high', 'medium', 'low']);
   for (const raw of rows) {
     const normalized = {
-      id: raw.id || `local-${Math.random().toString(36).slice(2, 9)}`,
-      bank: raw.bank || 'نامشخص',
-      product: raw.product || raw.name,
+      id: text(raw.id, `local-${Math.random().toString(36).slice(2, 9)}`),
+      bank: text(raw.bank, 'نامشخص'),
+      product: text(raw.product ?? raw.name, 'محصول محلی'),
       category: CATEGORY_META[raw.category] ? raw.category : 'loans',
-      subcategory: raw.subcategory || 'local',
+      subcategory: text(raw.subcategory, 'local'),
       rate: numLike(raw.rate, 0),
-      rateKind: raw.rateKind || 'profit',
+      rateKind: RATE_KINDS.has(raw.rateKind) ? raw.rateKind : 'profit',
       benefit: numLike(raw.benefit, 55),
-      minAmount: raw.minAmount ?? null,
-      maxAmount: raw.maxAmount ?? null,
-      amountLabel: raw.amountLabel || '',
-      termMonths: raw.termMonths ?? null,
-      termLabel: raw.termLabel || '',
+      minAmount: numOrNull(raw.minAmount),
+      maxAmount: numOrNull(raw.maxAmount),
+      amountLabel: text(raw.amountLabel, ''),
+      termMonths: numOrNull(raw.termMonths),
+      termLabel: text(raw.termLabel, ''),
       speed: numLike(raw.speed, 55),
       digital: numLike(raw.digital, 55),
       friction: numLike(raw.friction, 55),
-      collateral: raw.collateral || 'نامشخص',
-      collateralKind: raw.collateralKind || 'mixed',
-      audience: raw.audience || '',
-      desc: raw.desc || '',
-      tags: Array.isArray(raw.tags) ? raw.tags : [],
-      requirements: Array.isArray(raw.requirements) ? raw.requirements : [],
-      confidence: raw.confidence || 'medium',
+      collateral: text(raw.collateral, 'نامشخص'),
+      collateralKind: COLLATERAL_KINDS.has(raw.collateralKind) ? raw.collateralKind : 'mixed',
+      audience: text(raw.audience, ''),
+      desc: text(raw.desc, ''),
+      tags: Array.isArray(raw.tags) ? raw.tags.map((t) => String(t)) : [],
+      requirements: Array.isArray(raw.requirements) ? raw.requirements.map((r) => String(r)) : [],
+      confidence: CONFIDENCE.has(raw.confidence) ? raw.confidence : 'medium',
       regulatory: false,
       autoDiscovered: false,
       stale: false,
-      lastUpdated: raw.lastUpdated || todayISO(),
-      source: raw.source || { title: 'بارگذاری محلی', url: '' },
+      lastUpdated: typeof raw.lastUpdated === 'string' ? raw.lastUpdated : todayISO(),
+      source: raw.source && typeof raw.source === 'object' ? raw.source : { title: 'بارگذاری محلی', url: '' },
       extra: {},
       local: true,
     };
@@ -682,6 +721,28 @@ function mergeLocal(rows) {
     }
   }
   return base;
+}
+
+/**
+ * رکوردهای محلی ذخیره‌شده را روی فهرست جاری اعمال می‌کند.
+ *
+ * این کار باید پیش از رندر قهرمان/پاصفحه هم انجام شود؛ وگرنه آمار کلی از
+ * فهرست تازه و کارت‌ها از فهرست ادغام‌شده ساخته می‌شوند و عددها با هم
+ * نمی‌خوانند. مقایسه هم به شناسه‌های موجود محدود می‌شود.
+ */
+function applyStoredLocalProducts() {
+  const custom = storage.get('customProducts');
+  if (Array.isArray(custom) && custom.length) {
+    store.products = mergeLocal(custom);
+    recalculate();
+  }
+  const ids = new Set(store.products.map((p) => p.id));
+  const pruned = [...store.compare].filter((id) => ids.has(id));
+  if (pruned.length !== store.compare.size) {
+    store.compare = new Set(pruned);
+    saveCompare();
+  }
+  return Array.isArray(custom) && custom.length > 0;
 }
 
 function resetLocal() {
@@ -724,14 +785,16 @@ async function manualRefresh() {
   btns.forEach((b) => b.removeAttribute('disabled'));
 
   if (reloadRes.ok) {
+    // رکوردهای محلی پس از بازخوانی از بین نروند و آمار کلی با فهرست بخواند.
+    applyStoredLocalProducts();
     renderHero();
     renderFilters();
     renderSoon();
     renderFooter();
     toast(
       serverSynced
-        ? `✓ همگام‌سازی زنده سرور انجام شد (${fa(reloadRes.count)} محصول).`
-        : `✓ بازخوانی از آخرین نسخه منتشرشده انجام شد (${fa(reloadRes.count)} محصول) — همگام‌سازی زنده سرور در این محیط فعال نیست.`,
+        ? `✓ همگام‌سازی زنده سرور انجام شد (${fa(store.products.length)} محصول).`
+        : `✓ بازخوانی از آخرین نسخه منتشرشده انجام شد (${fa(store.products.length)} محصول) — همگام‌سازی زنده سرور در این محیط فعال نیست.`,
       'good',
     );
   } else {
@@ -1004,12 +1067,12 @@ async function boot() {
       });
     }
 
-    // بارگذاری داده محلی ذخیره‌شده
-    const custom = storage.get('customProducts');
-    if (Array.isArray(custom) && custom.length) {
-      store.products = mergeLocal(custom);
-      recalculate();
+    // بارگذاری داده محلی ذخیره‌شده — پیش از رندر نهایی، تا قهرمان و پاصفحه
+    // هم همان مجموع ادغام‌شده را نشان دهند.
+    if (applyStoredLocalProducts()) {
+      renderHero();
       render();
+      renderFooter();
     }
 
     loading?.remove();

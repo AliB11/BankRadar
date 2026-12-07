@@ -45,6 +45,19 @@ jobs:
       - name: اعتبارسنجی داده پیش از انتشار
         run: node scripts/validate-data.mjs
 
+      # انتشار صفحات نباید به یک جریان CI جدا وابسته باشد: push روی main
+      # بدون سبز شدن آزمون‌ها منتشر نشود. دو دروازهٔ CI (آزمون‌ها و صحت نحو)
+      # اینجا هم تکرار می‌شوند.
+      - name: اجرای آزمون‌ها پیش از انتشار
+        run: node --test "tests/*.test.mjs"
+
+      - name: بررسی صحت نحو فایل‌های جاوااسکریپت
+        run: |
+          for f in assets/js/*.js tools/*.mjs tools/lib/*.mjs tools/sources/*.mjs scripts/*.mjs; do
+            node --check "$f" || { echo "::error::خطای نحو در $f"; exit 1; }
+          done
+          echo "همه فایل‌های جاوااسکریپت از نظر نحو معتبرند."
+
       - name: بازسازی بسته داده
         run: node tools/build-bundle.mjs
 

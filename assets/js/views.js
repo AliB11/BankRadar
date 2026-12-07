@@ -855,8 +855,8 @@ export function detailHTML(p) {
       ? `
     <div class="section-title">ماشین‌حساب اقساط</div>
     <div class="calc" data-calc data-id="${esc(p.id)}"
-      data-max="${p.maxAmount || 0}" data-min="${p.minAmount || 0}"
-      data-rate="${p.rateKnown === false ? '' : p.rate}" data-term="${p.termMonths || 36}">
+      data-max="${esc(Number(p.maxAmount) || 0)}" data-min="${esc(Number(p.minAmount) || 0)}"
+      data-rate="${p.rateKnown === false ? '' : esc(Number(p.rate) || 0)}" data-term="${esc(Number(p.termMonths) || 36)}">
       <div class="row" style="gap:var(--sp-3)">
         <label class="field" style="flex:1;min-width:150px">
           <span class="field-label">مبلغ تسهیلات (میلیون تومان)</span>

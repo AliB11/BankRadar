@@ -11,6 +11,9 @@
  * همچنین بررسی لینک مرده (اختیاری، با شبکه) می‌تواند امتیاز را تعدیل کند.
  */
 
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { daysSince, mostRecentDate, slugify } from './parse.mjs';
 
 function freshnessScore(iso) {
@@ -81,4 +84,27 @@ export function overallHealthTrend(history = []) {
       anomalies: h.anomalies?.total ?? 0,
     }))
     .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+}
+
+/* ---------- CLI: npm run transparency ---------- */
+
+const isMain = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+if (isMain) {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+  fs.readFile(path.join(root, 'data/products.json'), 'utf8')
+    .then((raw) => {
+      const products = JSON.parse(raw)?.products ?? [];
+      const rows = bankTransparency(products);
+      console.log(`شفافیت ${rows.length} نهاد بر پایه ${products.length} محصول:`);
+      for (const row of rows.slice(0, 30)) {
+        console.log(
+          `${String(row.bank).padEnd(38)} ${String(row.transparencyScore).padStart(3)}  ` +
+            `(تازگی ${row.avgFreshness}، اطمینان ${row.highConfidence}/${row.total}، کهنه ${row.stale})`,
+        );
+      }
+    })
+    .catch((err) => {
+      console.error(`[transparency] خطا: ${err.message}`);
+      process.exit(1);
+    });
 }

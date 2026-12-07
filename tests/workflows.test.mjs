@@ -172,9 +172,9 @@ test('عبارت‌های درون پوسته از ورودی‌های کنتر�
 
 test('جریان به‌روزرسانی داده، ماشین‌های لازم را دارد', () => {
   const source = fs.readFileSync(path.join(WORKFLOWS, 'refresh-data.yml'), 'utf8');
-  // زمان‌بندی روزانه و هفتگی
+  // فقط یک زمان‌بندی روزانه؛ ممیزی هفتگی متولی جدا دارد (weekly-sync.yml)
   assert.match(source, /cron:\s*'30 3 \* \* \*'/);
-  assert.match(source, /cron:\s*'0 5 \* \* 4'/);
+  assert.doesNotMatch(source, /cron:\s*'0 5 \* \* 4'/);
   // دسترسی لازم برای کامیت و ایشو
   assert.match(source, /contents:\s*write/);
   assert.match(source, /issues:\s*write/);
@@ -194,6 +194,9 @@ test('انتشار صفحات فقط از شاخه اصلی و با بسته ک�
   for (const asset of ['index.html', 'assets', 'data/products.json', 'data/bundle.js', 'data/report.xlsx', '.nojekyll']) {
     assert.ok(source.includes(asset), `${asset} باید در بسته انتشار باشد`);
   }
+  // انتشار باید به همان دروازه‌های CI گره بخورد، نه صرفاً اعتبارسنجی داده.
+  assert.match(source, /node --test "tests\/\*\.test\.mjs"/, 'آزمون‌ها باید پیش از انتشار اجرا شوند');
+  assert.match(source, /node --check/, 'بررسی نحو باید پیش از انتشار اجرا شود');
 });
 
 /* ---------- زنجیره به‌روزرسانی هفتگی و انتشار ---------- */
@@ -210,9 +213,13 @@ test('push رباتِ داده، انتشار Pages را با workflow_dispatch 
   }
 });
 
-test('کرون پنجشنبه refresh-data در حالت هفتگی اجرا می‌شود نه روزانه', () => {
-  // رویداد schedule ورودی (inputs) ندارد؛ حالت باید از خود عبارت cron
-  // تشخیص داده شود وگرنه ممیزی جامع هفتگی بی‌صدا به واکشی روزانه ساده تنزل می‌یابد.
-  const source = fs.readFileSync(path.join(WORKFLOWS, 'refresh-data.yml'), 'utf8');
-  assert.match(source, /github\.event\.schedule == '0 5 \* \* 4' && 'weekly'/);
+test('ممیزی هفتگی فقط یک متولی دارد و با واکشی روزانه هم‌پوشانی نمی‌کند', () => {
+  // پیش‌تر refresh-data یک کرون پنجشنبه در حالت weekly داشت و weekly-sync هم
+  // شنبه‌ها همان sync-weekly را اجرا می‌کرد؛ نتیجه دو ممیزی و دو ردیف تاریخچه
+  // در هر هفته بود. حالا فقط weekly-sync.yml زمان‌بندی هفتگی دارد.
+  const refresh = fs.readFileSync(path.join(WORKFLOWS, 'refresh-data.yml'), 'utf8');
+  const weekly = fs.readFileSync(path.join(WORKFLOWS, 'weekly-sync.yml'), 'utf8');
+  assert.doesNotMatch(refresh, /github\.event\.schedule == '0 5 \* \* 4'/);
+  assert.match(weekly, /cron:\s*'0 4 \* \* 6'/);
+  assert.match(weekly, /sync-weekly\.mjs/);
 });

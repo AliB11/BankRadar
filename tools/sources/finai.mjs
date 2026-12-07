@@ -175,7 +175,9 @@ export function mapToProducts(rows, opts = {}) {
       ].filter(Boolean),
       confidence: 'medium',
       autoDiscovered: true,
-      lastUpdated: observedAt,
+      // FinAI تاریخ ویرایش جدول را اعلام نمی‌کند؛ تاریخ مشاهده را به‌جای
+      // «آخرین ویرایش منبع» جا نزدن، همان lastSeen/source.checked است.
+      lastUpdated: null,
       lastSeen: observedAt,
       lastVerified: observedAt,
       source: sourceRef(observedAt),
@@ -227,7 +229,10 @@ export async function collect(opts = {}) {
   if (!rows.length) throw new Error('هیچ سطر بانکی در جدول FinAI پیدا نشد');
 
   const observedAt = observedISO ? String(observedISO).slice(0, 10) : today();
-  const { products, corroboration } = mapToProducts(rows, { existing, banks, observedAt });
+  // snapshot آرشیو/فایل، مشاهدهٔ زنده نیست؛ فقط direct/mirror مهر تازه می‌گیرد.
+  const live = via === 'direct' || via === 'mirror';
+  const { products: mapped, corroboration } = mapToProducts(rows, { existing, banks, observedAt });
+  const products = mapped.map((p) => ({ ...p, live }));
   const agree = corroboration.filter((c) => c.agree).length;
   log(
     `FinAI: ${rows.length} سطر بانکی → ${products.length} محصول جدید، ${corroboration.length} تطبیق با منابع موجود (${agree} توافق، ${corroboration.length - agree} اختلاف) (${via})`,

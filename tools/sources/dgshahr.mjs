@@ -685,7 +685,10 @@ export async function collect(opts = {}) {
 
   // تاریخ مشاهده = تاریخ محتوا؛ برای snapshot آرشیو، همان روز آرشیو
   const observedAt = observedISO ? String(observedISO).slice(0, 10) : today();
-  const products = mapToProducts(parsed, { existing, banks, observedAt });
+  // snapshot آرشیو «مشاهدهٔ زنده» نیست: نباید lastSeen امروز و stale=false
+  // بگیرد. mergeProducts با live:false فقط تاریخ خود snapshot را نگه می‌دارد.
+  const live = via === 'direct' || via === 'mirror';
+  const products = mapToProducts(parsed, { existing, banks, observedAt }).map((p) => ({ ...p, live }));
   log(
     `دیجی‌شهر: ${byCount(parsed.tierRows)} پله نرخ ترجیحی و ${parsed.schemeRows.length} طرح ویژه → ${byCount(products)} محصول (${via})`,
   );

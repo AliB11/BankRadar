@@ -74,7 +74,18 @@ async function writeJSON(file, value) {
     return;
   }
   const sorted = sortDeep(value);
-  await fs.writeFile(path.join(DATA, file), `${JSON.stringify(sorted, null, 2)}\n`, 'utf8');
+  const fullPath = path.join(DATA, file);
+  const body = `${JSON.stringify(sorted, null, 2)}\n`;
+  // نوشتن اتمی: قطع برق/کرش وسط نوشتن نباید products.json را نیمه‌کاره کند.
+  const tmp = `${fullPath}.${process.pid}.tmp`;
+  await fs.writeFile(tmp, body, 'utf8');
+  try {
+    await fs.rename(tmp, fullPath);
+  } catch {
+    // برخی فایل‌سیستم‌های ویندوز rename روی فایل موجود را رد می‌کنند.
+    await fs.writeFile(fullPath, body, 'utf8');
+    await fs.rm(tmp, { force: true }).catch(() => {});
+  }
 }
 
 /** مرتب‌سازی بازگشتی کلیدها؛ آرایه‌ها دست‌نخورده می‌مانند */
@@ -268,7 +279,22 @@ export function mergeProducts(existing, incoming) {
     // قدیمی و نادرست را پاک کند.
     const skipEmpty = isCurated;
 
+    // مرز حفاظت رکورد دست‌نویس نباید با یک واکشی خودکار جابه‌جا شود؛ اگر
+    // autoDiscovered از منبع روی رکورد موجود نوشته شود، در اجرای بعدی
+    // isCurated=false می‌شود و همهٔ فیلدهای محافظت‌شده باز می‌شوند.
+    // یک رکورد خودکار می‌تواند خودکار بماند؛ دست‌نویس هم دست‌نویس.
+    const keepCurated = isCurated && candidate.autoDiscovered === true;
+    // تجزیهٔ ناقص صفحه (نرخ خوانده نشده) نباید نرخ مثبت رکورد خودکار را صفر کند.
+    const partialRate =
+      !isCurated &&
+      candidate.rateKnown === false &&
+      current.rateKnown !== false &&
+      Number(current.rate) > 0;
+
     for (const [k, v] of Object.entries(candidate)) {
+      if (k === 'autoDiscovered') continue;
+      if (keepCurated && ['category', 'subcategory', 'rateKind', 'benefit', 'speed', 'digital', 'friction', 'collateralKind', 'confidence', 'regulatory', 'source'].includes(k)) continue;
+      if (partialRate && ['rate', 'rateLabel', 'rateKind', 'rateKnown', 'benefit'].includes(k)) continue;
       if (frozen.includes(k)) continue;
       if (skipEmpty && (v === null || v === undefined || v === '')) continue;
       if (skipEmpty && Array.isArray(v) && v.length === 0) continue;
