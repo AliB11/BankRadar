@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-09T17:08:14.346Z",
+  "generatedAt": "2026-12-09T22:21:55.095Z",
   "lastRun": "2026-12-09T17:08:14.216Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 165,
-    "deposits": 62,
+    "deposits": 66,
     "funds": 109,
     "loans": 432,
     "loyalty": 14,
-    "total": 782
+    "total": 786
   },
   "freshness": {
-    "d7": 438,
-    "d30": 39,
-    "d90": 167,
+    "d7": 440,
+    "d30": 40,
+    "d90": 168,
     "older": 132,
     "unknown": 6,
-    "total": 782,
+    "total": 786,
     "medianDays": 5
   },
   "categoryFreshness": {
     "deposits": {
-      "total": 62,
-      "fresh": 0,
-      "recent": 5,
-      "aging": 14,
+      "total": 66,
+      "fresh": 2,
+      "recent": 6,
+      "aging": 15,
       "stale": 38,
       "unknown": 5
     },

@@ -2,14 +2,14 @@
   "autoDiscovered": 699,
   "counts": {
     "credit": 165,
-    "deposits": 62,
+    "deposits": 66,
     "funds": 109,
     "loans": 432,
     "loyalty": 14,
-    "total": 782
+    "total": 786
   },
   "disclaimer": "هر رکورد دارای منبع و تاریخ کنترل است. نرخ‌های سود تابع مصوبات شورای پول و اعتبار و بخشنامه‌های بانک مرکزی است و بانک‌ها می‌توانند شرایط را تغییر دهند. پیش از اقدام، شرایط را از منبع رسمی بانک تأیید کنید.",
-  "generatedAt": "2026-12-09T17:04:10.670Z",
+  "generatedAt": "2026-12-09T22:18:30.905Z",
   "generator": "tools/collect.mjs",
   "products": [
     {
@@ -137,6 +137,73 @@
       ],
       "termLabel": "۱۲ ماه (سررسید یک‌ساله)",
       "termMonths": 12
+    },
+    {
+      "amountLabel": "سقف تأمین مالی هر طرح: ۵۰ میلیون یورو یا معادل آن",
+      "audience": "دارندگان دلار/یورو و سرمایه‌گذاران ارزی",
+      "autoDiscovered": false,
+      "availability": "available",
+      "bank": "بانک مرکزی جمهوری اسلامی ایران",
+      "bankId": "cbi",
+      "benefit": 55,
+      "category": "deposits",
+      "collateral": "ندارد — اوراق با نام/الکترونیکی؛ بازخرید پیش از سررسید با ضوابط",
+      "collateralKind": "none",
+      "confidence": "medium",
+      "desc": "ابزار تازه بانک مرکزی برای جذب منابع ارزی و هدایت آن به طرح‌های صادرات‌محور: گواهی سپرده مدت‌دار ارزی ویژه سرمایه‌گذاری (خاص). اصل سرمایه و سود به همان ارز سرمایه‌گذاری (یورو یا معادل معتبر) تسویه می‌شود و تبدیل اجباری به ریال وجود ندارد. سقف تأمین مالی هر طرح ۵۰ میلیون یورو و حداکثر سررسید چهار سال است؛ نرخ سود و زمان پرداخت در قرارداد هر طرح تعیین می‌شود و عدد عمومی منتشر نشده است. بازخرید پیش از سررسید با رعایت ضوابط امکان‌پذیر است.",
+      "digital": 45,
+      "extra": {
+        "currencies": "یورو یا معادل آن",
+        "maxProjectFinancingEur": 50000000,
+        "maxTermYears": 4,
+        "rateDisclosure": "نرخ در قرارداد هر طرح",
+        "settlement": "ارزی"
+      },
+      "friction": 75,
+      "id": "cbi-fx-special-certificate",
+      "lastSeen": "2026-12-10",
+      "lastUpdated": "2026-12-06",
+      "lastVerified": "2026-12-10",
+      "maxAmount": null,
+      "minAmount": null,
+      "paymentSchedule": "variable",
+      "product": "گواهی سپرده مدت‌دار ارزی ویژه سرمایه‌گذاری (خاص) — تسویه ارزی",
+      "rate": 0,
+      "rateKind": "profit",
+      "rateKnown": false,
+      "rateLabel": "نرخ سود طبق قرارداد هر طرح — عدد عمومی اعلام نشده",
+      "regulatory": true,
+      "requirements": [
+        "سرمایه‌گذاری به یورو یا ارز معتبر معادل",
+        "تأمین مالی طرح مشخص و صادرات‌محور",
+        "پذیرش ضوابط بازخرید و تسویه ارزی"
+      ],
+      "source": {
+        "checked": "2026-12-10",
+        "kind": "press",
+        "title": "مهر — سه ابزار سرمایه‌گذاری ارزی فعال شد؛ تسویه به ارز سرمایه‌گذاری",
+        "url": "https://www.mehrnews.com/news/7035163/%D8%B3%D9%87-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C-%D9%81%D8%B9%D8%A7%D9%84-%D8%B4%D8%AF-%D8%AA%D8%B3%D9%88%DB%8C%D9%87-%D8%A8%D9%87-%D8%A7%D8%B1%D8%B2-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-10",
+          "kind": "press",
+          "title": "مهر — سه ابزار سرمایه‌گذاری ارزی فعال شد؛ تسویه به ارز سرمایه‌گذاری",
+          "url": "https://www.mehrnews.com/news/7035163/%D8%B3%D9%87-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B1%D8%B2%DB%8C-%D9%81%D8%B9%D8%A7%D9%84-%D8%B4%D8%AF-%D8%AA%D8%B3%D9%88%DB%8C%D9%87-%D8%A8%D9%87-%D8%A7%D8%B1%D8%B2-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C"
+        }
+      ],
+      "speed": 55,
+      "stale": false,
+      "subcategory": "certificate",
+      "tags": [
+        "سپرده ارزی",
+        "گواهی سپرده خاص",
+        "تسویه ارزی",
+        "بانک مرکزی",
+        "طرح صادرات‌محور"
+      ],
+      "termLabel": "حداکثر ۴ سال",
+      "termMonths": 48
     },
     {
       "amountLabel": "طبق سقف صدور هر بانک",
@@ -2039,6 +2106,151 @@
     {
       "amountLabel": "حداقل خرید در اطلاعیه اعلام نشده",
       "audience": "سپرده‌گذاران خرد و کلان؛ خرید حضوری از شعب رفاه",
+      "autoDiscovered": false,
+      "availability": "available",
+      "availabilityNote": "مهلت خرید نوبت جاری تا پایان روز شنبه ۲۱ آذر ۱۴۰۵ است.",
+      "availabilitySource": {
+        "checked": "2026-12-10",
+        "kind": "press",
+        "title": "ایلنا — تداوم انتشار اوراق گواهی سپرده خاص بانک رفاه (مدی‌تکسیس و دکتر عبیدی)",
+        "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1876143-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AF%D8%A7%D8%B1%D8%AF"
+      },
+      "bank": "بانک رفاه کارگران",
+      "bankId": "refah",
+      "benefit": 66,
+      "category": "deposits",
+      "collateral": "ندارد — اوراق با نام و الکترونیکی",
+      "collateralKind": "none",
+      "confidence": "high",
+      "desc": "نوبت تازه اوراق گواهی سپرده مدت‌دار ویژه سرمایه‌گذاری (خاص) بانک رفاه کارگران برای تأمین مالی شرکت‌های مدی‌تکسیس و داروسازی دکتر عبیدی. نرخ سود علی‌الحساب ۲۵٪ با پرداخت ماهانه، مدت یک‌ساله، اوراق با نام و الکترونیکی، معاف از مالیات و قابل بازخرید پیش از سررسید. مهلت خرید تا پایان روز شنبه ۲۱ آذر ۱۴۰۵ اعلام شده است.",
+      "digital": 50,
+      "extra": {
+        "issuerCompanies": [
+          "مدی‌تکسیس",
+          "داروسازی دکتر عبیدی"
+        ],
+        "payout": "monthly",
+        "taxExempt": true
+      },
+      "friction": 80,
+      "id": "refah-special-certificate-abidi-medtech",
+      "lastSeen": "2026-12-10",
+      "lastUpdated": "2026-12-06",
+      "lastVerified": "2026-12-10",
+      "maxAmount": null,
+      "minAmount": null,
+      "paymentSchedule": "monthly",
+      "product": "اوراق گواهی سپرده خاص — مدی‌تکسیس و داروسازی دکتر عبیدی (۲۵٪ علی‌الحساب)",
+      "rate": 25,
+      "rateKind": "yield",
+      "rateLabel": "۲۵٪ علی‌الحساب سالانه با پرداخت ماهانه",
+      "regulatory": true,
+      "requirements": [
+        "مراجعه حضوری به شعب بانک رفاه",
+        "اوراق با نام و الکترونیکی",
+        "خرید تا پایان ۲۱ آذر ۱۴۰۵"
+      ],
+      "source": {
+        "checked": "2026-12-10",
+        "kind": "press",
+        "title": "ایلنا — تداوم انتشار اوراق گواهی سپرده خاص بانک رفاه (مدی‌تکسیس و دکتر عبیدی)",
+        "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1876143-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AF%D8%A7%D8%B1%D8%AF"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-10",
+          "kind": "press",
+          "title": "ایلنا — تداوم انتشار اوراق گواهی سپرده خاص بانک رفاه (مدی‌تکسیس و دکتر عبیدی)",
+          "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1876143-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AF%D8%A7%D8%B1%D8%AF"
+        }
+      ],
+      "speed": 55,
+      "stale": false,
+      "subcategory": "certificate",
+      "tags": [
+        "گواهی سپرده خاص",
+        "دکتر عبیدی",
+        "مدی‌تکسیس",
+        "معاف از مالیات",
+        "سود ماهانه"
+      ],
+      "termLabel": "یک‌ساله",
+      "termMonths": 12
+    },
+    {
+      "amountLabel": "حداقل خرید در اطلاعیه اعلام نشده",
+      "audience": "سپرده‌گذاران خرد و کلان؛ خرید حضوری از شعب رفاه",
+      "autoDiscovered": false,
+      "availability": "historical",
+      "availabilityNote": "مهلت خرید نوبت آکو باتری تا پایان ۱۶ آذر ۱۴۰۵ بود؛ نوبت فعلی (مدی‌تکسیس و دکتر عبیدی) تا ۲۱ آذر ادامه دارد.",
+      "availabilitySource": {
+        "checked": "2026-12-10",
+        "kind": "press",
+        "title": "ایلنا — انتشار اوراق گواهی سپرده خاص بانک رفاه برای آکو باتری ایرانیان",
+        "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1873283-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86"
+      },
+      "bank": "بانک رفاه کارگران",
+      "bankId": "refah",
+      "benefit": 66,
+      "category": "deposits",
+      "collateral": "ندارد — اوراق با نام و الکترونیکی",
+      "collateralKind": "none",
+      "confidence": "high",
+      "desc": "اوراق گواهی سپرده مدت‌دار ویژه سرمایه‌گذاری (خاص) بانک رفاه کارگران برای تأمین مالی شرکت آکو باتری ایرانیان. نرخ سود علی‌الحساب ۲۵٪ با پرداخت ماهانه، مدت یک‌ساله، اوراق با نام و الکترونیکی، معاف از مالیات و قابل بازخرید پیش از سررسید. مهلت خرید این نوبت تا پایان روز دوشنبه ۱۶ آذر ۱۴۰۵ بود و نوبت‌های بعدی با همان ساختار منتشر شده است.",
+      "digital": 50,
+      "extra": {
+        "issuerCompany": "آکو باتری ایرانیان",
+        "payout": "monthly",
+        "taxExempt": true
+      },
+      "friction": 80,
+      "id": "refah-special-certificate-akobattery",
+      "lastSeen": "2026-12-10",
+      "lastUpdated": "2026-11-30",
+      "lastVerified": "2026-12-10",
+      "maxAmount": null,
+      "minAmount": null,
+      "paymentSchedule": "monthly",
+      "product": "اوراق گواهی سپرده خاص — آکو باتری ایرانیان (۲۵٪ علی‌الحساب)",
+      "rate": 25,
+      "rateKind": "yield",
+      "rateLabel": "۲۵٪ علی‌الحساب سالانه با پرداخت ماهانه",
+      "regulatory": true,
+      "requirements": [
+        "مراجعه حضوری به شعب بانک رفاه",
+        "اوراق با نام و الکترونیکی",
+        "خرید تا پایان مهلت نوبت"
+      ],
+      "source": {
+        "checked": "2026-12-10",
+        "kind": "press",
+        "title": "ایلنا — انتشار اوراق گواهی سپرده خاص بانک رفاه برای آکو باتری ایرانیان",
+        "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1873283-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-10",
+          "kind": "press",
+          "title": "ایلنا — انتشار اوراق گواهی سپرده خاص بانک رفاه برای آکو باتری ایرانیان",
+          "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1873283-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86"
+        }
+      ],
+      "speed": 55,
+      "stale": false,
+      "subcategory": "certificate",
+      "tags": [
+        "گواهی سپرده خاص",
+        "آکو باتری",
+        "معاف از مالیات",
+        "سود ماهانه",
+        "بانک رفاه"
+      ],
+      "termLabel": "یک‌ساله",
+      "termMonths": 12
+    },
+    {
+      "amountLabel": "حداقل خرید در اطلاعیه اعلام نشده",
+      "audience": "سپرده‌گذاران خرد و کلان؛ خرید حضوری از شعب رفاه",
       "availability": "historical",
       "availabilityNote": "مهلت خرید نوبت اول تا پایان روز سه‌شنبه ۱۲ آبان ۱۴۰۵ بود؛ برای نوبت‌های بعدی اطلاعیه بانک را ببینید.",
       "availabilitySource": {
@@ -2266,6 +2478,67 @@
       ],
       "termLabel": "بدون سررسید ثبت‌شده",
       "termMonths": null
+    },
+    {
+      "amountLabel": "از ۱ میلیارد تومان",
+      "audience": "سپرده‌گذاران با مانده ۱ میلیارد تومان به بالا",
+      "autoDiscovered": false,
+      "bank": "بانک سامان",
+      "bankId": "saman",
+      "benefit": 78,
+      "category": "deposits",
+      "collateral": "ندارد",
+      "collateralKind": "none",
+      "confidence": "medium",
+      "desc": "سقف طرح ویژه بانک سامان در جدول FinAI (به‌روزرسانی ۷ آبان ۱۴۰۵): تا ۳۰٪ برای مانده ۱ میلیارد تومان به بالا. این طرح «کلان» است و با نردبان ترجیحی ۲۴٫۵ تا ۲۷ درصدی سامان یکی نیست؛ حداقل مانده و نرخ قطعی را پیش از افتتاح از شعبه یا اپلیکیشن سامان بگیرید. نرخ‌های فراتر از سقف مصوب توافقی‌اند و ممکن است با تغییر شرایط بازار جمع شوند.",
+      "digital": 70,
+      "extra": {
+        "plan": "کلان",
+        "sourceCeiling": 30,
+        "sourceMin": "۱ میلیارد تومان"
+      },
+      "friction": 80,
+      "id": "saman-deposit-clan-30",
+      "lastSeen": "2026-12-10",
+      "lastUpdated": "2026-10-29",
+      "lastVerified": "2026-12-10",
+      "maxAmount": null,
+      "minAmount": 1000000000,
+      "paymentSchedule": "monthly",
+      "product": "سپرده طرح کلان سامان — تا ۳۰٪ با حداقل ۱ میلیارد تومان",
+      "rate": 30,
+      "rateKind": "profit",
+      "rateLabel": "سقف ۳۰٪ برای مانده ۱ میلیارد تومان به بالا (طرح کلان)",
+      "regulatory": false,
+      "requirements": [
+        "حداقل مانده ۱ میلیارد تومان",
+        "تأیید طرح و نرخ از شعبه/اپ سامان"
+      ],
+      "source": {
+        "checked": "2026-12-10",
+        "kind": "press",
+        "title": "FinAI — جدول نرخ سود سپرده بانکی ۱۴۰۵ (سقف طرح ویژه)",
+        "url": "https://finai.ir/blog/bank-deposit-interest-1405"
+      },
+      "sources": [
+        {
+          "checked": "2026-12-10",
+          "kind": "press",
+          "title": "FinAI — جدول نرخ سود سپرده بانکی ۱۴۰۵ (سقف طرح ویژه)",
+          "url": "https://finai.ir/blog/bank-deposit-interest-1405"
+        }
+      ],
+      "speed": 55,
+      "stale": false,
+      "subcategory": "preferential",
+      "tags": [
+        "سود ترجیحی",
+        "طرح کلان",
+        "بانک سامان",
+        "مانده بالا"
+      ],
+      "termLabel": "یک‌ساله — طرح کلان مانده بالا",
+      "termMonths": 12
     },
     {
       "amountLabel": "حداقل ۵۰۰ میلیون تومان",

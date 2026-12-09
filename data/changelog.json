@@ -1,28 +1,36 @@
 {
   "added": [
     {
-      "id": "doctorpay-4-installment",
-      "bank": "دکترپی",
-      "product": "اعتبار ۴ قسطه دکترپی — بدون کارمزد و بدون ضامن",
-      "category": "credit",
+      "id": "cbi-fx-special-certificate",
+      "bank": "بانک مرکزی جمهوری اسلامی ایران",
+      "product": "گواهی سپرده مدت‌دار ارزی ویژه سرمایه‌گذاری (خاص) — تسویه ارزی",
+      "category": "deposits",
       "rate": 0,
-      "maxAmount": 15000000
+      "maxAmount": null
     },
     {
-      "id": "doctorpay-6-installment",
-      "bank": "دکترپی",
-      "product": "اعتبار ۶ قسطه دکترپی — تا ۵۰ میلیون تومان",
-      "category": "credit",
-      "rate": 8,
-      "maxAmount": 50000000
+      "id": "refah-special-certificate-abidi-medtech",
+      "bank": "بانک رفاه کارگران",
+      "product": "اوراق گواهی سپرده خاص — مدی‌تکسیس و داروسازی دکتر عبیدی (۲۵٪ علی‌الحساب)",
+      "category": "deposits",
+      "rate": 25,
+      "maxAmount": null
     },
     {
-      "id": "doctorpay-treatment-credit",
-      "bank": "دکترپی",
-      "product": "اعتبار درمانی اقساطی دکترپی (پزشکی، دندان‌پزشکی و زیبایی)",
-      "category": "credit",
-      "rate": 23,
-      "maxAmount": 300000000
+      "id": "refah-special-certificate-akobattery",
+      "bank": "بانک رفاه کارگران",
+      "product": "اوراق گواهی سپرده خاص — آکو باتری ایرانیان (۲۵٪ علی‌الحساب)",
+      "category": "deposits",
+      "rate": 25,
+      "maxAmount": null
+    },
+    {
+      "id": "saman-deposit-clan-30",
+      "bank": "بانک سامان",
+      "product": "سپرده طرح کلان سامان — تا ۳۰٪ با حداقل ۱ میلیارد تومان",
+      "category": "deposits",
+      "rate": 30,
+      "maxAmount": null
     }
   ],
   "removed": [],
@@ -31,172 +39,16 @@
   "termChanged": [],
   "confidenceChanged": [],
   "revived": [],
-  "staleNow": [
-    {
-      "id": "day-deposit-pref-30",
-      "bank": "بانک دی",
-      "product": "سپرده با سود ترجیحی بانک دی (پلکانی ۲۷ تا ۳۰٪ بر اساس مانده)"
-    },
-    {
-      "id": "eghtesad-novin-deposit-pref-30",
-      "bank": "بانک اقتصاد نوین",
-      "product": "سپرده با سود ترجیحی بانک اقتصاد نوین (پلکانی ۲۵ تا ۳۰٪ بر اساس مانده)"
-    },
-    {
-      "id": "gardeshgari-deposit-pref-28",
-      "bank": "بانک گردشگری",
-      "product": "سپرده با سود ترجیحی بانک گردشگری (سقف ۳۱٪ برای مبالغ بالا)"
-    },
-    {
-      "id": "iran-zamin-deposit-pref-30",
-      "bank": "بانک ایران زمین",
-      "product": "سپرده با سود ترجیحی بانک ایران زمین (پلکانی ۲۵ تا ۳۰٪ بر اساس مانده)"
-    },
-    {
-      "id": "karafarin-deposit-pref-30",
-      "bank": "بانک کارآفرین",
-      "product": "سپرده با سود ترجیحی بانک کارآفرین (پلکانی ۲۷ تا ۲۹.۵٪ بر اساس مانده)"
-    },
-    {
-      "id": "keshavarzi-atiyeh-talayi",
-      "bank": "بانک کشاورزی",
-      "product": "سپرده آتیه طلایی (سپرده سرمایه‌گذاری کوتاه‌مدت)"
-    },
-    {
-      "id": "maskan-atiyeh-talayi-3",
-      "bank": "بانک مسکن",
-      "product": "سپرده آتیه طلایی ۳ (سرمایه‌گذاری کوتاه‌مدت عادی با قابلیت واریز و برداشت)"
-    },
-    {
-      "id": "maskan-sp-deposit-pref-28",
-      "bank": "بانک مسکن",
-      "product": "سپرده با سود ترجیحی بانک مسکن (سقف ۲۸٪ برای مبالغ بالا)"
-    },
-    {
-      "id": "mellal-deposit-pref-26",
-      "bank": "مؤسسه اعتباری ملل",
-      "product": "سپرده با سود ترجیحی مؤسسه اعتباری ملل (سقف ۳۰.۵٪ برای مبالغ بالا)"
-    },
-    {
-      "id": "mellal-vijehe",
-      "bank": "مؤسسه اعتباری ملل",
-      "product": "سپرده ویژه (بلندمدت)"
-    },
-    {
-      "id": "mellat-deposit-pref-30",
-      "bank": "بانک ملت",
-      "product": "سپرده با سود ترجیحی بانک ملت (پلکانی ۲۷ تا ۲۹.۹٪ بر اساس مانده)"
-    },
-    {
-      "id": "melli-deposit-pref-29",
-      "bank": "بانک ملی ایران",
-      "product": "سپرده با سود ترجیحی بانک ملی ایران (پلکانی ۲۲ تا ۲۹٪ بر اساس مانده)"
-    },
-    {
-      "id": "parsian-deposit-pref-27",
-      "bank": "بانک پارسیان",
-      "product": "سپرده با سود ترجیحی بانک پارسیان (پلکانی ۲۶.۵ تا ۲۷٪ بر اساس مانده)"
-    },
-    {
-      "id": "parsian-saba",
-      "bank": "بانک پارسیان",
-      "product": "سپرده سبا (سپرده سرمایه‌گذاری کوتاه‌مدت عادی)"
-    },
-    {
-      "id": "pasargad-bist-plus",
-      "bank": "بانک پاسارگاد",
-      "product": "طرح سرمایه‌گذاری بیست + ویپاد"
-    },
-    {
-      "id": "pasargad-danesh-amoozi",
-      "bank": "بانک پاسارگاد",
-      "product": "سپرده سرمایه‌گذاری دانش‌آموزی"
-    },
-    {
-      "id": "pasargad-deposit-pref-30",
-      "bank": "بانک پاسارگاد",
-      "product": "سپرده با سود ترجیحی بانک پاسارگاد (پلکانی ۲۷ تا ۳۰٪ بر اساس مانده)"
-    },
-    {
-      "id": "pasargad-rasta",
-      "bank": "بانک پاسارگاد",
-      "product": "طرح سرمایه‌گذاری رستا ویپاد"
-    },
-    {
-      "id": "pasargad-rooyesh",
-      "bank": "بانک پاسارگاد",
-      "product": "طرح سرمایه‌گذاری رویش ویپاد (بلندمدت یک ساله)"
-    },
-    {
-      "id": "refah-deposit-pref-28",
-      "bank": "بانک رفاه کارگران",
-      "product": "سپرده با سود ترجیحی بانک رفاه کارگران (سقف ۲۸٪ برای مبالغ بالا)"
-    },
-    {
-      "id": "refah-farda",
-      "bank": "بانک رفاه کارگران",
-      "product": "سپرده رفاه فردا (بلندمدت)"
-    },
-    {
-      "id": "saderat-saheem-1",
-      "bank": "بانک صادرات ایران",
-      "product": "طرح سهیم یک (بلندمدت)"
-    },
-    {
-      "id": "saderat-saheem-2",
-      "bank": "بانک صادرات ایران",
-      "product": "طرح سهیم ۲ (بلندمدت)"
-    },
-    {
-      "id": "saman-atiyeh-plus",
-      "bank": "بانک سامان",
-      "product": "سپرده آتیه پلاس"
-    },
-    {
-      "id": "saman-sp-deposit-30",
-      "bank": "بانک سامان",
-      "product": "سپرده با سود ترجیحی بانک سامان (پلکانی ۲۴.۵ تا ۲۷٪ بر اساس مانده)"
-    },
-    {
-      "id": "saman-win-card",
-      "bank": "بانک سامان",
-      "product": "سپرده وین کارت"
-    },
-    {
-      "id": "sepah-deposit-pref-27",
-      "bank": "بانک سپه",
-      "product": "سپرده با سود ترجیحی بانک سپه (پلکانی ۲۶ تا ۲۷٪ بر اساس مانده)"
-    },
-    {
-      "id": "shahr-deposit-pref-26",
-      "bank": "بانک شهر",
-      "product": "سپرده با سود ترجیحی بانک شهر (پلکانی ۲۵ تا ۳۰٪ بر اساس مانده)"
-    },
-    {
-      "id": "sina-sp-deposit-pref-27",
-      "bank": "بانک سینا",
-      "product": "سپرده با سود ترجیحی بانک سینا (پلکانی ۲۶ تا ۲۸٪ بر اساس مانده)"
-    },
-    {
-      "id": "tejarat-deposit-pref-29",
-      "bank": "بانک تجارت",
-      "product": "سپرده با سود ترجیحی بانک تجارت (پلکانی ۲۵.۵ تا ۲۹٪ بر اساس مانده)"
-    },
-    {
-      "id": "tosee-taavon-deposit-pref-26",
-      "bank": "بانک توسعه تعاون",
-      "product": "سپرده با سود ترجیحی بانک توسعه تعاون (پلکانی ۲۲.۵ تا ۲۶٪ بر اساس مانده)"
-    }
-  ],
+  "staleNow": [],
   "summary": {
-    "added": 3,
+    "added": 4,
     "removed": 0,
     "rateChanged": 0,
     "amountChanged": 0,
     "termChanged": 0,
     "confidenceChanged": 0,
     "revived": 0,
-    "staleNow": 31,
-    "totalChanges": 34
+    "staleNow": 0,
+    "totalChanges": 4
   }
 }

@@ -2,25 +2,25 @@
   "autoDiscovered": 699,
   "counts": {
     "credit": 165,
-    "deposits": 62,
+    "deposits": 66,
     "funds": 109,
     "loans": 432,
     "loyalty": 14,
-    "total": 782
+    "total": 786
   },
   "freshness": {
-    "d30": 39,
-    "d7": 438,
-    "d90": 167,
+    "d30": 40,
+    "d7": 440,
+    "d90": 168,
     "medianDays": 5,
     "older": 132,
-    "total": 782,
+    "total": 786,
     "unknown": 6
   },
   "lastRun": "2026-12-09T17:08:14.216Z",
   "lastRunDurationMs": 243546,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-09T17:04:10.670Z",
+  "productsGeneratedAt": "2026-12-09T22:18:30.905Z",
   "sources": [
     {
       "attempted": 150,
