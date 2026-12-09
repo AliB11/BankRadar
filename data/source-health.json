@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-08T14:45:22.135Z",
-  "lastRun": "2026-12-08T14:45:22.017Z",
+  "generatedAt": "2026-12-09T17:08:14.346Z",
+  "lastRun": "2026-12-09T17:08:14.216Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 165,
     "deposits": 62,
     "funds": 109,
-    "loans": 431,
+    "loans": 432,
     "loyalty": 14,
-    "total": 781
+    "total": 782
   },
   "freshness": {
-    "d7": 426,
-    "d30": 50,
+    "d7": 438,
+    "d30": 39,
     "d90": 167,
     "older": 132,
     "unknown": 6,
-    "total": 781,
+    "total": 782,
     "medianDays": 5
   },
   "categoryFreshness": {
@@ -30,16 +30,16 @@
     },
     "credit": {
       "total": 165,
-      "fresh": 99,
-      "recent": 1,
+      "fresh": 100,
+      "recent": 0,
       "aging": 44,
       "stale": 20,
       "unknown": 1
     },
     "loans": {
-      "total": 431,
-      "fresh": 233,
-      "recent": 44,
+      "total": 432,
+      "fresh": 244,
+      "recent": 34,
       "aging": 93,
       "stale": 61,
       "unknown": 0
@@ -224,13 +224,13 @@
     },
     {
       "name": "bank-sites",
-      "status": "degraded",
+      "status": "down",
       "ok": true,
-      "reached": 16,
+      "reached": 5,
       "targets": 24,
-      "trustworthy": 1,
-      "viaFallback": 1,
-      "empty": 14
+      "trustworthy": 0,
+      "viaFallback": 0,
+      "empty": 5
     },
     {
       "name": "macro-indicators",
@@ -240,19 +240,16 @@
     },
     {
       "name": "dgshahr.com",
-      "status": "degraded",
-      "ok": true,
-      "degraded": true,
-      "via": "wayback",
-      "observedAt": "2026-10-12",
-      "parsed": 31
+      "status": "down",
+      "ok": false,
+      "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for"
     },
     {
       "name": "finai.ir",
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-08",
+      "observedAt": "2026-12-09",
       "parsed": 0
     },
     {
@@ -274,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-08T14:45:21.899Z",
+    "generatedAt": "2026-12-09T17:08:14.103Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
