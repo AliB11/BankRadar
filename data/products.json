@@ -9,7 +9,7 @@
     "total": 786
   },
   "disclaimer": "هر رکورد دارای منبع و تاریخ کنترل است. نرخ‌های سود تابع مصوبات شورای پول و اعتبار و بخشنامه‌های بانک مرکزی است و بانک‌ها می‌توانند شرایط را تغییر دهند. پیش از اقدام، شرایط را از منبع رسمی بانک تأیید کنید.",
-  "generatedAt": "2026-12-10T18:37:28.960Z",
+  "generatedAt": "2026-12-11T19:53:26.464Z",
   "generator": "tools/collect.mjs",
   "products": [
     {
@@ -1689,7 +1689,7 @@
       },
       "friction": 85,
       "id": "rade-704361",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1707,7 +1707,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — سپرده وینگر بانک اقتصاد نوین",
         "url": "https://www.rade.ir/bank-account-checking-account/704361-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d9%88%db%8c%d9%86%da%af%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%86%d9%88%db%8c%d9%86/"
@@ -1748,7 +1748,7 @@
       },
       "friction": 85,
       "id": "rade-705203",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1767,7 +1767,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — سپرده رفاه فردا بانک رفاه کارگران",
         "url": "https://www.rade.ir/bank-account-special-deposit/705203-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%b1%d9%81%d8%a7%d9%87-%d9%81%d8%b1%d8%af%d8%a7-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -1808,7 +1808,7 @@
       },
       "friction": 85,
       "id": "rade-705678",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1827,7 +1827,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — سپرده بلندمدت دومینو بانک خاورمیانه",
         "url": "https://www.rade.ir/bank-account-time-deposit/705678-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%af%d9%88%d9%85%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%ae%d8%a7%d9%88%d8%b1%d9%85%db%8c%d8%a7%d9%86%d9%87/"
@@ -1868,7 +1868,7 @@
       },
       "friction": 85,
       "id": "rade-707739",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1887,7 +1887,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح سرمایه‌گذاری رستا ویپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/bank-account-special-deposit/707739-%d8%b7%d8%b1%d8%ad-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%b1%d8%b3%d8%aa%d8%a7-%d9%88%db%8c%d9%be%d8%a7%d8%af/"
@@ -1928,7 +1928,7 @@
       },
       "friction": 85,
       "id": "rade-707740",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1947,7 +1947,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح سرمایه‌گذاری بیست+ ویپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/bank-account-special-deposit/707740-%d8%b7%d8%b1%d8%ad-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a8%db%8c%d8%b3%d8%aa-%d9%88%db%8c%d9%be%d8%a7%d8%af/"
@@ -3982,7 +3982,7 @@
       },
       "friction": 50,
       "id": "rade-704658",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": 50000000,
@@ -3999,7 +3999,7 @@
         "قسط تقریبی: ۶,۰۶۰,۶۰۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح نصر حقیقی بانک مهر ایران",
         "url": "https://www.rade.ir/loan-instant-loan/704658-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d9%86%d8%b5%d8%b1-%d8%ad%d9%82%db%8c%d9%82%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -4203,7 +4203,7 @@
       },
       "friction": 50,
       "id": "rade-704674",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -4221,7 +4221,7 @@
         "قسط تقریبی: ۲۰,۱۹۲,۷۱۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام نیروگاه خورشیدی خانگی بانک مسکن",
         "url": "https://www.rade.ir/loan-instant-loan/704674-%d9%88%d8%a7%d9%85-%d9%86%db%8c%d8%b1%d9%88%da%af%d8%a7%d9%87-%d8%ae%d9%88%d8%b1%d8%b4%db%8c%d8%af%db%8c-%d8%ae%d8%a7%d9%86%da%af%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -5635,7 +5635,7 @@
       },
       "friction": 72,
       "id": "rade-704766",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-14",
       "lastVerified": "2026-10-16",
       "maxAmount": 40000000,
@@ -5653,7 +5653,7 @@
         "قسط تقریبی: ۳,۷۶۳,۰۵۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات «پشتوانه» ویپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704766-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d9%88%db%8c%d9%be%d8%a7%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7%d8%b1%da%af%d8%a7%d8%af/"
@@ -5856,7 +5856,7 @@
       },
       "friction": 50,
       "id": "rade-704784",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -5873,7 +5873,7 @@
         "قسط تقریبی: ۱۵,۷۱۱,۹۹۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام کالانو بانک تجارت",
         "url": "https://www.rade.ir/loan-goods-loan/704784-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d9%84%d8%a7%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -5966,7 +5966,7 @@
       },
       "friction": 72,
       "id": "rade-704788",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-21",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -5983,7 +5983,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام سفرکارت بانک مهر ایران",
         "url": "https://www.rade.ir/loan-goods-loan/704788-%d9%88%d8%a7%d9%85-%d8%b3%d9%81%d8%b1-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -6406,7 +6406,7 @@
       },
       "friction": 72,
       "id": "rade-704848",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6423,7 +6423,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن پست بانک",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704848-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d9%be%d8%b3%d8%aa-%d8%a8%d8%a7%d9%86%da%a9/"
@@ -6461,7 +6461,7 @@
       },
       "friction": 72,
       "id": "rade-704849",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6478,7 +6478,7 @@
         "قسط تقریبی: ۲,۲۷۲,۷۲۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک مهر ایران",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704849-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -6516,7 +6516,7 @@
       },
       "friction": 72,
       "id": "rade-704850",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6533,7 +6533,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک ملی",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704850-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -6571,7 +6571,7 @@
       },
       "friction": 72,
       "id": "rade-704851",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6588,7 +6588,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک ملت",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704851-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%d8%aa/"
@@ -6626,7 +6626,7 @@
       },
       "friction": 72,
       "id": "rade-704852",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6643,7 +6643,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک مسکن",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704852-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -6681,7 +6681,7 @@
       },
       "friction": 72,
       "id": "rade-704853",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6698,7 +6698,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک کشاورزی",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704853-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
@@ -6736,7 +6736,7 @@
       },
       "friction": 72,
       "id": "rade-704854",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6753,7 +6753,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک صادرات",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704854-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/"
@@ -6791,7 +6791,7 @@
       },
       "friction": 72,
       "id": "rade-704855",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": 3000000,
@@ -6808,7 +6808,7 @@
         "قسط تقریبی: ۱,۹۳۵,۴۸۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک شهر (تسهیلات با همراه شهر پلاس)",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704855-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%87%d9%85%d8%b1%d8%a7%d9%87/"
@@ -6846,7 +6846,7 @@
       },
       "friction": 72,
       "id": "rade-704856",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6863,7 +6863,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک سپه",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704856-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87/"
@@ -6901,7 +6901,7 @@
       },
       "friction": 72,
       "id": "rade-704857",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -6918,7 +6918,7 @@
         "قسط تقریبی: ۳,۲۰۵,۱۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بدون ضامن بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704857-%d9%88%d8%a7%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -10099,7 +10099,7 @@
       },
       "friction": 72,
       "id": "rade-706665",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 50000000,
@@ -10117,7 +10117,7 @@
         "قسط تقریبی: ۸,۹۰۱,۲۰۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام اعتباری کادر درمان بانک ملت",
         "url": "https://www.rade.ir/loan-goods-loan/706665-%d9%88%d8%a7%d9%85-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%da%a9%d8%a7%d8%af%d8%b1-%d8%af%d8%b1%d9%85%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%d8%aa/"
@@ -10440,7 +10440,7 @@
       },
       "friction": 72,
       "id": "rade-707105",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-21",
       "lastVerified": "2026-10-16",
       "maxAmount": 100000000,
@@ -10458,7 +10458,7 @@
         "قسط تقریبی: ۸,۵۱۴,۹۹۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام اعتباری دیباکارت بانک دی",
         "url": "https://www.rade.ir/loan-goods-loan/707105-%d9%88%d8%a7%d9%85-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%af%db%8c%d8%a8%d8%a7-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c/"
@@ -10664,7 +10664,7 @@
       },
       "friction": 50,
       "id": "rade-707693",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -10682,7 +10682,7 @@
         "قسط تقریبی: ۱۵,۷۱۱,۹۹۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — کارت اعتباری لِن‌کارت بانک ایران و ونزوئلا",
         "url": "https://www.rade.ir/loan-goods-loan/707693-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d9%84%d9%90%d9%86%da%a9%d8%a7%d8%b1%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%88-%d9%88%d9%86/"
@@ -10720,7 +10720,7 @@
       },
       "friction": 72,
       "id": "rade-707696",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-31",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -10738,7 +10738,7 @@
         "قسط تقریبی: ۱۸,۵۲۶,۹۰۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام به‌جا (بدون ضامن) بلوبانک",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/707696-%d9%88%d8%a7%d9%85-%d8%a8%d9%87%d8%ac%d8%a7-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d9%84%d9%88%d8%a8%d8%a7%d9%86%da%a9/"
@@ -10832,7 +10832,7 @@
       },
       "friction": 50,
       "id": "rade-707795",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -10850,7 +10850,7 @@
         "قسط تقریبی: ۱۵,۴۸۳,۸۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — گردش کارتِ اعتباری بانک گردشگری",
         "url": "https://www.rade.ir/loan-goods-loan/707795-%da%af%d8%b1%d8%af%d8%b4-%da%a9%d8%a7%d8%b1%d8%aa%d9%90-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -10888,7 +10888,7 @@
       },
       "friction": 72,
       "id": "rade-707839",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 50000000,
@@ -10906,7 +10906,7 @@
         "قسط تقریبی: ۱۲,۵۰۰,۰۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح روزنو بانک تجارت",
         "url": "https://www.rade.ir/loan-goods-loan/707839-%d8%b7%d8%b1%d8%ad-%d8%b1%d9%88%d8%b2%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -10944,7 +10944,7 @@
       },
       "friction": 72,
       "id": "rade-707896",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 3000000000,
@@ -10962,7 +10962,7 @@
         "قسط تقریبی: ۲۸۲,۲۲۸,۹۶۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام فوری کاریزما",
         "url": "https://www.rade.ir/loan-instant-loan/707896-%d9%88%d8%a7%d9%85-%d9%81%d9%88%d8%b1%db%8c-%da%a9%d8%a7%d8%b1%db%8c%d8%b2%d9%85%d8%a7/"
@@ -11112,7 +11112,7 @@
       },
       "friction": 50,
       "id": "rade-708468",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-26",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -11130,7 +11130,7 @@
         "قسط تقریبی: ۲۲,۶۷۰,۶۹۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — کارت اعتباری سفر سیمرغ بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-goods-loan/708468-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%b3%d9%81%d8%b1-%d8%b3%db%8c%d9%85%d8%b1%d8%ba-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1/"
@@ -11168,7 +11168,7 @@
       },
       "friction": 50,
       "id": "rade-708480",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-25",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -11186,7 +11186,7 @@
         "قسط تقریبی: ۲۶,۱۸۶,۶۵۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — کارت رفاهی اوراق گام بانک شهر",
         "url": "https://www.rade.ir/loan-goods-loan/708480-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b1%d9%81%d8%a7%d9%87%db%8c-%d8%a7%d9%88%d8%b1%d8%a7%d9%82-%da%af%d8%a7%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1/"
@@ -11224,7 +11224,7 @@
       },
       "friction": 72,
       "id": "rade-708613",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -11242,7 +11242,7 @@
         "قسط تقریبی: ۲۵,۷۵۰,۰۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام کارت رفاهی اوراق گام بانک تجارت",
         "url": "https://www.rade.ir/loan-goods-loan/708613-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b1%d9%81%d8%a7%d9%87%db%8c-%d9%85%d8%aa%d8%b5%d9%84-%d8%a8%d9%87-%d8%a7%d9%88%d8%b1%d8%a7%d9%82-%da%af%d8%a7%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac/"
@@ -11280,7 +11280,7 @@
       },
       "friction": 72,
       "id": "rade-708655",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 30000000,
@@ -11298,7 +11298,7 @@
         "قسط تقریبی: ۷,۵۰۰,۰۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بلوجونیور بانک سامان",
         "url": "https://www.rade.ir/loan-goods-loan/708655-%d9%88%d8%a7%d9%85-%d8%a8%d9%84%d9%88%d8%ac%d9%88%d9%86%db%8c%d9%88%d8%b1/"
@@ -11336,7 +11336,7 @@
       },
       "friction": 72,
       "id": "rade-708715",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-12",
       "lastVerified": "2026-10-16",
       "maxAmount": 10000000000,
@@ -11354,7 +11354,7 @@
         "قسط تقریبی: ۴۶۱,۴۴۹,۲۶۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح شمیم 75 بانک صادرات ایران",
         "url": "https://www.rade.ir/loan-instant-loan/708715-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%b4%d9%85%db%8c%d9%85-75-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -11392,7 +11392,7 @@
       },
       "friction": 72,
       "id": "rade-708732",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -11410,7 +11410,7 @@
         "قسط تقریبی: ۱۸,۸۱۵,۲۶۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام میکاکارت توبانک بانک گردشگری",
         "url": "https://www.rade.ir/loan-goods-loan/708732-%d9%88%d8%a7%d9%85-%d9%85%db%8c%da%a9%d8%a7%da%a9%d8%a7%d8%b1%d8%aa-%d8%aa%d9%88%d8%a8%d8%a7%d9%86%da%a9-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -11566,7 +11566,7 @@
       },
       "friction": 72,
       "id": "rade-708930",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -11584,7 +11584,7 @@
         "قسط تقریبی: ۳۶,۴۸۱,۹۰۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام سامانه بتا بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/708930-%d9%88%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d8%b3-%d8%b1%d9%81%d8%a7%d9%87-%d8%ae%d8%b1%db%8c%d8%af-%d8%a7%d9%82%d8%b3%d8%a7%d8%b7%db%8c-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8/"
@@ -11622,7 +11622,7 @@
       },
       "friction": 72,
       "id": "rade-708960",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 150000000,
@@ -11640,7 +11640,7 @@
         "قسط تقریبی: ۱۴,۱۱۱,۴۴۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طب نو بانک تجارت",
         "url": "https://www.rade.ir/loan-goods-loan/708960-%d9%88%d8%a7%d9%85-%d8%b7%d8%a8-%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -11678,7 +11678,7 @@
       },
       "friction": 50,
       "id": "rade-708961",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -11696,7 +11696,7 @@
         "قسط تقریبی: ۳,۵۹۳,۷۳۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام آسان‌خرید بانک تجارت",
         "url": "https://www.rade.ir/loan-goods-loan/708961-%d9%88%d8%a7%d9%85-%d8%a2%d8%b3%d8%a7%d9%86%d8%ae%d8%b1%db%8c%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -11734,7 +11734,7 @@
       },
       "friction": 72,
       "id": "rade-709373",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-26",
       "maxAmount": 200000000,
       "minAmount": null,
@@ -11751,7 +11751,7 @@
         "قسط تقریبی: ۱۰,۴۷۴,۶۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام گردشگری کارت پی‌ول Payval بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/709373-%d9%88%d8%a7%d9%85-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c-%d9%be%db%8c%d9%88%d9%84-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87/"
@@ -11789,7 +11789,7 @@
       },
       "friction": 72,
       "id": "rade-709413",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-28",
       "maxAmount": 500000000,
       "minAmount": null,
@@ -11806,7 +11806,7 @@
         "قسط تقریبی: ۲۱,۹۹۱,۷۱۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام کارت رفاهی اوراق گام بانک ملی",
         "url": "https://www.rade.ir/loan-goods-loan/709413-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b1%d9%81%d8%a7%d9%87%db%8c-%d8%a7%d9%88%d8%b1%d8%a7%d9%82-%da%af%d8%a7%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -11844,7 +11844,7 @@
       },
       "friction": 50,
       "id": "rade-709636",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -11861,7 +11861,7 @@
         "قسط تقریبی: ۲۹,۱۴۶,۲۰۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام کارت رفاهی اوراق گام بانک سپه",
         "url": "https://www.rade.ir/loan-goods-loan/709636-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b1%d9%81%d8%a7%d9%87%db%8c-%d8%a7%d9%88%d8%b1%d8%a7%d9%82-%da%af%d8%a7%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87/"
@@ -11899,7 +11899,7 @@
       },
       "friction": 72,
       "id": "rade-709694",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -11915,7 +11915,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح تأمین رفاه (کیف پول اعتباری بازنشستگان و مستمری‌بگیران) بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-goods-loan/709694-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%db%8c%d9%81-%d9%be%d9%88%d9%84-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b2%d9%86%d8%b4%d8%b3%d8%aa/"
@@ -11953,7 +11953,7 @@
       },
       "friction": 72,
       "id": "rade-709756",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": 50000000,
@@ -11970,7 +11970,7 @@
         "قسط تقریبی: ۲۴,۳۲۵,۵۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام فیروزه بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-goods-loan/709756-%d9%88%d8%a7%d9%85-%d9%81%db%8c%d8%b1%d9%88%d8%b2%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%b9%d8%a7%d9%88%d9%86/"
@@ -12008,7 +12008,7 @@
       },
       "friction": 50,
       "id": "rade-709760",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": null,
@@ -12025,7 +12025,7 @@
         "قسط تقریبی: ۲۴,۳۲۵,۵۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام زمرد بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-goods-loan/709760-%d9%88%d8%a7%d9%85-%d8%b2%d9%85%d8%b1%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%b9%d8%a7%d9%88%d9%86/"
@@ -12063,7 +12063,7 @@
       },
       "friction": 72,
       "id": "rade-709894",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": null,
@@ -12080,7 +12080,7 @@
         "قسط تقریبی: ۱۲,۸۲۰,۵۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام مدیکا کارت بانک کارآفرین",
         "url": "https://www.rade.ir/loan-goods-loan/709894-%d9%88%d8%a7%d9%85-%d9%85%d8%af%db%8c%da%a9%d8%a7-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86/"
@@ -13445,7 +13445,7 @@
       },
       "friction": 72,
       "id": "rade-704656",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 1000000000,
@@ -13463,7 +13463,7 @@
         "قسط تقریبی: ۱۸,۱۸۱,۸۱۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح رضوان بانک مهر ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/704656-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%b1%d8%b6%d9%88%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -13724,7 +13724,7 @@
       },
       "friction": 50,
       "id": "rade-704664",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 4500000000,
@@ -13742,7 +13742,7 @@
         "قسط تقریبی: ۸۱,۸۱۸,۱۸۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح الماس بانک مهر ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/704664-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%a7%d9%84%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -13780,7 +13780,7 @@
       },
       "friction": 50,
       "id": "rade-704665",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 2000000000,
       "minAmount": null,
@@ -13797,7 +13797,7 @@
         "قسط تقریبی: ۳۶,۳۶۳,۶۳۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح یاقوت بانک مهر ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/704665-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%db%8c%d8%a7%d9%82%d9%88%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -13890,7 +13890,7 @@
       },
       "friction": 72,
       "id": "rade-704670",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 2000000000,
       "minAmount": null,
@@ -13907,7 +13907,7 @@
         "قسط تقریبی: ۳۶,۳۶۳,۶۳۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام قرض‌الحسنه اشخاص حقوقی بانک رسالت",
         "url": "https://www.rade.ir/loan-interest-free-loan/704670-%d9%88%d8%a7%d9%85-%d9%82%d8%b1%d8%b6%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d8%a7%d8%b4%d8%ae%d8%a7%d8%b5-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d8%b3%d8%a7%d9%84%d8%aa/"
@@ -14275,7 +14275,7 @@
       },
       "friction": 72,
       "id": "rade-704685",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 2000000000,
       "minAmount": null,
@@ -14292,7 +14292,7 @@
         "قسط تقریبی: ۶۰,۶۰۶,۰۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح مهریار حقوقی (فیروزه) بانک مهر ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/704685-%d8%b7%d8%b1%d8%ad-%d9%85%d9%87%d8%b1%db%8c%d8%a7%d8%b1-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d9%81%db%8c%d8%b1%d9%88%d8%b2%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -14334,7 +14334,7 @@
       },
       "friction": 50,
       "id": "rade-704686",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 1100000000,
@@ -14356,7 +14356,7 @@
         "قسط تقریبی: ۶,۵۸۳,۹۴۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام مسکن روستایی",
         "url": "https://www.rade.ir/loan-mortgage/704686-%d9%88%d8%a7%d9%85-%d9%85%d8%b3%da%a9%d9%86-%d8%b1%d9%88%d8%b3%d8%aa%d8%a7%db%8c%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c/"
@@ -14505,7 +14505,7 @@
       },
       "friction": 72,
       "id": "rade-704696",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 2000000000,
@@ -14523,7 +14523,7 @@
         "قسط تقریبی: ۹۰,۹۰۹,۰۹۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح سرو بانک مهر ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/704696-%d8%b7%d8%b1%d8%ad-%d8%b3%d8%b1%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d9%82%d8%b1%d8%b6%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -14842,7 +14842,7 @@
       },
       "friction": 50,
       "id": "rade-704708",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-17",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -14860,7 +14860,7 @@
         "قسط تقریبی: ۸,۳۳۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح نورا بانک مهر ایران (وام قرض الحسنه)",
         "url": "https://www.rade.ir/loan-interest-free-loan/704708-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b7%d8%b1%d8%ad-%d9%86%d9%88%d8%b1%d8%a7-%d9%88%d8%a7%d9%85-%d9%82%d8%b1%d8%b6-%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87/"
@@ -14956,7 +14956,7 @@
       },
       "friction": 72,
       "id": "rade-704713",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-07-28",
       "lastVerified": "2026-10-16",
       "maxAmount": 5000000000,
@@ -14974,7 +14974,7 @@
         "قسط تقریبی: ۴۷۰,۳۸۱,۶۰۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام نوبان بانک صنعت و معدن",
         "url": "https://www.rade.ir/loan-cash-loan/704713-%d9%88%d8%a7%d9%85-%d9%86%d9%88%d8%a8%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d9%86%d8%b9%d8%aa-%d9%88-%d9%85%d8%b9%d8%af%d9%86/"
@@ -15397,7 +15397,7 @@
       },
       "friction": 50,
       "id": "rade-704734",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-14",
       "lastVerified": "2026-10-16",
       "maxAmount": 700000000,
@@ -15415,7 +15415,7 @@
         "قسط تقریبی: ۱۹,۷۳۳,۳۳۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام ممتاز طلائی بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704734-%d9%88%d8%a7%d9%85-%d9%85%d9%85%d8%aa%d8%a7%d8%b2-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -15783,7 +15783,7 @@
       },
       "friction": 50,
       "id": "rade-704748",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-13",
       "lastVerified": "2026-10-16",
       "maxAmount": 600000000,
@@ -15801,7 +15801,7 @@
         "قسط تقریبی: ۲۳,۲۲۵,۹۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام سپینو بانک صادرات ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/704748-%d9%88%d8%a7%d9%85-%d8%b3%d9%be%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -16768,7 +16768,7 @@
       },
       "friction": 50,
       "id": "rade-704786",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-01",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -16786,7 +16786,7 @@
         "قسط تقریبی: ۸,۴۵۷,۱۴۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام مهر بانک سرمایه",
         "url": "https://www.rade.ir/loan-cash-loan/704786-%d9%88%d8%a7%d9%85-%d9%85%d9%87%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87/"
@@ -16824,7 +16824,7 @@
       },
       "friction": 50,
       "id": "rade-704787",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-27",
       "lastVerified": "2026-10-16",
       "maxAmount": 750000000,
@@ -16842,7 +16842,7 @@
         "قسط تقریبی: ۱۳,۶۳۶,۳۶۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام افق بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-interest-free-loan/704787-%d9%88%d8%a7%d9%85-%d8%a7%d9%81%d9%82-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -17762,7 +17762,7 @@
       },
       "friction": 50,
       "id": "rade-704810",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-26",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -17780,7 +17780,7 @@
         "قسط تقریبی: ۵,۴۵۴,۵۴۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام مهربانی بانک ملی",
         "url": "https://www.rade.ir/loan-interest-free-loan/704810-%d9%88%d8%a7%d9%85-%d9%85%d9%87%d8%b1%d8%a8%d8%a7%d9%86%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -17874,7 +17874,7 @@
       "feeModel": "unknown",
       "friction": 72,
       "id": "rade-704812",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-07-14",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -17892,7 +17892,7 @@
         "قسط تقریبی: ۱۸,۱۸۱,۸۱۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح کارگشا بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-cash-loan/704812-%d8%b7%d8%b1%d8%ad-%da%a9%d8%a7%d8%b1%da%af%d8%b4%d8%a7-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -18259,7 +18259,7 @@
       },
       "friction": 50,
       "id": "rade-704820",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 950000000,
@@ -18277,7 +18277,7 @@
         "قسط تقریبی: ۳۶,۷۷۴,۲۳۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح کارنووام بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704820-%d8%b7%d8%b1%d8%ad-%da%a9%d8%a7%d8%b1%d9%86%d9%88%d9%88%d8%a7%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -20070,7 +20070,7 @@
       },
       "friction": 50,
       "id": "rade-704876",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-13",
       "lastVerified": "2026-10-16",
       "maxAmount": 600000000,
@@ -20088,7 +20088,7 @@
         "قسط تقریبی: ۲۳,۲۲۵,۸۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح سنا 2 بانک صادرات",
         "url": "https://www.rade.ir/loan-cash-loan/704876-%d8%b7%d8%b1%d8%ad-%d8%b3%d9%86%d8%a7-2-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/"
@@ -20291,7 +20291,7 @@
       },
       "friction": 50,
       "id": "rade-704882",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -20308,7 +20308,7 @@
         "قسط تقریبی: ۲۳۰,۷۲۴,۶۳۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با دستگاه کارتخوان بانک گردشگری",
         "url": "https://www.rade.ir/loan-cash-loan/704882-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%d8%aa%d8%ae%d9%88%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af/"
@@ -20402,7 +20402,7 @@
       },
       "friction": 72,
       "id": "rade-704891",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -20419,7 +20419,7 @@
         "قسط تقریبی: ۲۴,۸۵۲,۵۷۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح نگین اعتماد بانک سپه",
         "url": "https://www.rade.ir/loan-cash-loan/704891-%d8%b7%d8%b1%d8%ad-%d9%86%da%af%db%8c%d9%86-%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87/"
@@ -20457,7 +20457,7 @@
       },
       "friction": 72,
       "id": "rade-704892",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -20474,7 +20474,7 @@
         "قسط تقریبی: ۳۴,۶۶۵,۳۲۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح سروش ارزش آفرین بانک دی",
         "url": "https://www.rade.ir/loan-cash-loan/704892-%d8%b7%d8%b1%d8%ad-%d8%b3%d8%b1%d9%88%d8%b4-%d8%a7%d8%b1%d8%b2%d8%b4-%d8%a2%d9%81%d8%b1%db%8c%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c/"
@@ -20512,7 +20512,7 @@
       },
       "friction": 72,
       "id": "rade-704895",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -20529,7 +20529,7 @@
         "قسط تقریبی: ۱۲۴,۲۶۲,۸۷۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح آنی بانک ملی",
         "url": "https://www.rade.ir/loan-cash-loan/704895-%d8%b7%d8%b1%d8%ad-%d8%a2%d9%86%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -20567,7 +20567,7 @@
       },
       "friction": 50,
       "id": "rade-704897",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-07-27",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -20585,7 +20585,7 @@
         "قسط تقریبی: ۳۷,۶۳۰,۵۲۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات اعتباری سپرده‌گذاران بانک سامان",
         "url": "https://www.rade.ir/loan-cash-loan/704897-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%b3%d9%be%d8%b1%d8%af%d9%87%da%af%d8%b0%d8%a7%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%a7/"
@@ -20623,7 +20623,7 @@
       },
       "friction": 50,
       "id": "rade-704899",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": 1000000,
@@ -20640,7 +20640,7 @@
         "قسط تقریبی: ۱,۳۸۸,۸۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام قرض الحسنه بانک سپه",
         "url": "https://www.rade.ir/loan-cash-loan/704899-%d9%88%d8%a7%d9%85-%d9%82%d8%b1%d8%b6-%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87/"
@@ -20678,7 +20678,7 @@
       },
       "friction": 72,
       "id": "rade-704900",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1500000000,
       "minAmount": null,
@@ -20695,7 +20695,7 @@
         "قسط تقریبی: ۵۸,۰۶۴,۵۸۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام خرید مطب و دفتر کار بانک مسکن",
         "url": "https://www.rade.ir/loan-cash-loan/704900-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d9%85%d8%b7%d8%a8-%d9%88-%d8%af%d9%81%d8%aa%d8%b1-%da%a9%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -20733,7 +20733,7 @@
       },
       "friction": 72,
       "id": "rade-704902",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": null,
@@ -20749,7 +20749,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-01",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با وثیقه سیمکارت همراه اول بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704902-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%88%d8%ab%db%8c%d9%82%d9%87-%d8%b3%db%8c%d9%85%da%a9%d8%a7%d8%b1%d8%aa-%d9%87%d9%85%d8%b1%d8%a7%d9%87-%d8%a7%d9%88%d9%84-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7/"
@@ -21337,7 +21337,7 @@
       },
       "friction": 50,
       "id": "rade-704914",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -21355,7 +21355,7 @@
         "قسط تقریبی: ۹,۶۱۵,۴۴۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح کرامت بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-cash-loan/704914-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%da%a9%d8%b1%d8%a7%d9%85%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -22326,7 +22326,7 @@
       },
       "friction": 50,
       "id": "rade-704935",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 5000000000,
@@ -22344,7 +22344,7 @@
         "قسط تقریبی: ۱۹۰,۹۵۲,۲۶۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح حرکت بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-cash-loan/704935-%d8%b7%d8%b1%d8%ad-%d8%ad%d8%b1%da%a9%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -22382,7 +22382,7 @@
       },
       "friction": 50,
       "id": "rade-704939",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-07-27",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -22399,7 +22399,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات ویژه دارندگان دستگاه کارتخوان بانک سامان",
         "url": "https://www.rade.ir/loan-cash-loan/704939-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d9%88%db%8c%da%98%d9%87-%d8%af%d8%a7%d8%b1%d9%86%d8%af%da%af%d8%a7%d9%86-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%d8%aa%d8%ae%d9%88%d8%a7/"
@@ -23922,7 +23922,7 @@
       },
       "friction": 72,
       "id": "rade-704985",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -23939,7 +23939,7 @@
         "قسط تقریبی: ۲,۵۳۹,۳۴۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح 82 بانک مسکن",
         "url": "https://www.rade.ir/loan-mortgage/704985-%d8%b7%d8%b1%d8%ad-82-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -25791,7 +25791,7 @@
       },
       "friction": 50,
       "id": "rade-705044",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -25808,7 +25808,7 @@
         "قسط تقریبی: ۵,۶۳۸,۰۹۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام نقدی بانک شهر | طرح اساتید",
         "url": "https://www.rade.ir/loan-cash-loan/705044-%d9%88%d8%a7%d9%85-%d9%86%d9%82%d8%af%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1-%d8%b7%d8%b1%d8%ad-%d8%a7%d8%b3%d8%a7%d8%aa%db%8c%d8%af/"
@@ -25846,7 +25846,7 @@
       },
       "friction": 72,
       "id": "rade-705045",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -25863,7 +25863,7 @@
         "قسط تقریبی: ۳,۳۶۹,۳۹۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بانک‌ شهر (کارای شهر)",
         "url": "https://www.rade.ir/loan-cash-loan/705045-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1-%da%a9%d8%a7%d8%b1%d8%a7%db%8c-%d8%b4%d9%87%d8%b1/"
@@ -25901,7 +25901,7 @@
       },
       "friction": 72,
       "id": "rade-705046",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -25918,7 +25918,7 @@
         "قسط تقریبی: ۳,۴۱۸,۷۴۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلند‌مدت بانک مسکن (طرح 2و1)",
         "url": "https://www.rade.ir/loan-cash-loan/705046-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86-%d8%b7%d8%b1%d8%ad-2%d9%881/"
@@ -25956,7 +25956,7 @@
       },
       "friction": 72,
       "id": "rade-705047",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -25973,7 +25973,7 @@
         "قسط تقریبی: ۳,۳۳۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بانک صادرات (طرح تبسم)",
         "url": "https://www.rade.ir/loan-cash-loan/705047-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%a8%d8%b3%d9%85/"
@@ -26066,7 +26066,7 @@
       },
       "friction": 72,
       "id": "rade-705049",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -26082,7 +26082,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام پژواک بانک پارسیان",
         "url": "https://www.rade.ir/loan-cash-loan/705049-%d9%88%d8%a7%d9%85-%d9%be%da%98%d9%88%d8%a7%da%a9-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b1%d8%b3%db%8c%d8%a7%d9%86/"
@@ -26120,7 +26120,7 @@
       },
       "friction": 72,
       "id": "rade-705050",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": null,
@@ -26137,7 +26137,7 @@
         "قسط تقریبی: ۱,۴۳۲,۱۲۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-cash-loan/705050-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%b9%d8%a7%d9%88%d9%86/"
@@ -26175,7 +26175,7 @@
       },
       "friction": 50,
       "id": "rade-705051",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 2000000000,
       "minAmount": null,
@@ -26192,7 +26192,7 @@
         "قسط تقریبی: ۶۴,۱۰۲,۹۴۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب بانک شهر (طرح شهریار)",
         "url": "https://www.rade.ir/loan-cash-loan/705051-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1-%d8%b7%d8%b1%d8%ad-%d8%b4%d9%87%d8%b1%db%8c%d8%a7%d8%b1/"
@@ -26230,7 +26230,7 @@
       },
       "friction": 72,
       "id": "rade-705052",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -26247,7 +26247,7 @@
         "قسط تقریبی: ۳۸,۷۰۹,۷۲۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بلندمدت بانک سامان",
         "url": "https://www.rade.ir/loan-cash-loan/705052-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%a7%d9%85%d8%a7%d9%86/"
@@ -26285,7 +26285,7 @@
       },
       "friction": 50,
       "id": "rade-705056",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": null,
@@ -26302,7 +26302,7 @@
         "قسط تقریبی: ۱,۸۰۷,۶۲۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب بانک تجارت | طرح فرصت",
         "url": "https://www.rade.ir/loan-cash-loan/705056-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa-%d8%b7%d8%b1%d8%ad-%d9%81%d8%b1%d8%b5/"
@@ -26340,7 +26340,7 @@
       },
       "friction": 50,
       "id": "rade-705057",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -26357,7 +26357,7 @@
         "قسط تقریبی: ۳۸,۷۰۹,۷۲۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با سپرده موسسه اعتباری ملل (طرح نسیم2)",
         "url": "https://www.rade.ir/loan-cash-loan/705057-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d9%85%d9%84%d9%84-%d8%b7%d8%b1%d8%ad-%d9%86%d8%b3%db%8c%d9%852/"
@@ -26395,7 +26395,7 @@
       },
       "friction": 50,
       "id": "rade-705058",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": null,
@@ -26412,7 +26412,7 @@
         "قسط تقریبی: ۵,۰۹۲,۱۲۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب موسسه اعتباری ملل",
         "url": "https://www.rade.ir/loan-cash-loan/705058-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d9%85%d9%84%d9%84/"
@@ -26450,7 +26450,7 @@
       },
       "friction": 50,
       "id": "rade-705062",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 30000000,
       "minAmount": null,
@@ -26467,7 +26467,7 @@
         "قسط تقریبی: ۱,۰۲۵,۳۲۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-08",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با سپرده بانک دی",
         "url": "https://www.rade.ir/loan-cash-loan/705062-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c/"
@@ -26505,7 +26505,7 @@
       },
       "friction": 72,
       "id": "rade-705064",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -26521,7 +26521,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با پشتوانه اعتبار اسنادی داخلی ریالی LC بانک صادرات",
         "url": "https://www.rade.ir/loan-cash-loan/705064-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a7%d8%b3%d9%86%d8%a7%d8%af%db%8c-%d8%af%d8%a7%d8%ae%d9%84%db%8c-%d8%b1%db%8c%d8%a7/"
@@ -26615,7 +26615,7 @@
       },
       "friction": 50,
       "id": "rade-705069",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": null,
@@ -26632,7 +26632,7 @@
         "قسط تقریبی: ۲,۳۰۷,۲۴۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه میانگین حساب بانک شهر",
         "url": "https://www.rade.ir/loan-cash-loan/705069-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4/"
@@ -26670,7 +26670,7 @@
       },
       "friction": 50,
       "id": "rade-705072",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -26687,7 +26687,7 @@
         "قسط تقریبی: ۱۴,۷۶۱,۹۹۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه میانگین حساب بانک اقتصاد نوین (طرح صبا)",
         "url": "https://www.rade.ir/loan-cash-loan/705072-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7/"
@@ -26725,7 +26725,7 @@
       },
       "friction": 50,
       "id": "rade-705073",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -26742,7 +26742,7 @@
         "قسط تقریبی: ۴,۷۰۷,۳۴۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه میانگین حساب بانک کشاورزی (طرح باران)",
         "url": "https://www.rade.ir/loan-cash-loan/705073-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%da%a9/"
@@ -26780,7 +26780,7 @@
       },
       "friction": 72,
       "id": "rade-705075",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -26797,7 +26797,7 @@
         "قسط تقریبی: ۵,۹۹۴,۱۷۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه سپرده ویژه بانوان بانک سینا",
         "url": "https://www.rade.ir/loan-cash-loan/705075-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%a7%d9%86%d9%88%d8%a7%d9%86-%d8%a8/"
@@ -26835,7 +26835,7 @@
       },
       "friction": 72,
       "id": "rade-705078",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -26852,7 +26852,7 @@
         "قسط تقریبی: ۹,۲۰۸,۲۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه سپرده بانک گردشگری (طرح 6و4)",
         "url": "https://www.rade.ir/loan-cash-loan/705078-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -26890,7 +26890,7 @@
       },
       "friction": 72,
       "id": "rade-705079",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": 10000000,
@@ -26907,7 +26907,7 @@
         "قسط تقریبی: ۱۱,۸۰۹,۵۹۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه حساب بلند مدت بانک کارآفرین (طرح تندیس)",
         "url": "https://www.rade.ir/loan-cash-loan/705079-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d9%84%d9%86%d8%af-%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%da%a9/"
@@ -26945,7 +26945,7 @@
       },
       "friction": 50,
       "id": "rade-705080",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": 5000000,
@@ -26962,7 +26962,7 @@
         "قسط تقریبی: ۱۸,۴۱۶,۵۲۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه میانگین حساب بانک دی (طرح شکوه ارزش آفرین)",
         "url": "https://www.rade.ir/loan-cash-loan/705080-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%af/"
@@ -27000,7 +27000,7 @@
       },
       "friction": 72,
       "id": "rade-705082",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": null,
@@ -27017,7 +27017,7 @@
         "قسط تقریبی: ۱,۴۳۲,۱۲۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه حساب بلند مدت بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-cash-loan/705082-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d9%84%d9%86%d8%af-%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1/"
@@ -27055,7 +27055,7 @@
       },
       "friction": 72,
       "id": "rade-705084",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -27072,7 +27072,7 @@
         "قسط تقریبی: ۲۹,۵۲۳,۹۸۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه سپرده بانک اقتصاد نوین | طرح کوشان",
         "url": "https://www.rade.ir/loan-cash-loan/705084-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%86/"
@@ -27164,7 +27164,7 @@
       },
       "friction": 72,
       "id": "rade-705088",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": 5000000,
@@ -27181,7 +27181,7 @@
         "قسط تقریبی: ۶,۰۸۴,۳۸۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — تسهیلات با پشتوانه حساب کوتاه مدت بانک صادرات (طرح67)",
         "url": "https://www.rade.ir/loan-cash-loan/705088-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%ad%d8%b3%d8%a7%d8%a8-%da%a9%d9%88%d8%aa%d8%a7%d9%87-%d9%85%d8%af%d8%aa-%d8%a8%d8%a7%d9%86%da%a9/"
@@ -27274,7 +27274,7 @@
       },
       "friction": 50,
       "id": "rade-705092",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -27291,7 +27291,7 @@
         "قسط تقریبی: ۲۹,۵۲۳,۹۸۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با میانگین گردش حساب بانک دی | طرح صدرا ارزش آفرین",
         "url": "https://www.rade.ir/loan-cash-loan/705092-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%da%af%d8%b1%d8%af%d8%b4-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c-%d8%b7%d8%b1%d8%ad-%d8%b5%d8%af/"
@@ -27329,7 +27329,7 @@
       },
       "friction": 50,
       "id": "rade-705093",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -27345,7 +27345,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با میانگین گردش حساب پست بانک",
         "url": "https://www.rade.ir/loan-cash-loan/705093-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%da%af%d8%b1%d8%af%d8%b4-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%be%d8%b3%d8%aa-%d8%a8%d8%a7%d9%86%da%a9/"
@@ -27383,7 +27383,7 @@
       },
       "friction": 50,
       "id": "rade-705094",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 30000000,
       "minAmount": null,
@@ -27400,7 +27400,7 @@
         "قسط تقریبی: ۸۵۹,۲۷۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با میانگین حساب بانک سپه (طرح باران2)",
         "url": "https://www.rade.ir/loan-cash-loan/705094-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%db%8c%d8%a7%d9%86%da%af%db%8c%d9%86-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87-%d8%b7%d8%b1%d8%ad-%d8%a8%d8%a7%d8%b1%d8%a7%d9%862/"
@@ -27710,7 +27710,7 @@
       },
       "friction": 72,
       "id": "rade-705105",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2025-11-12",
       "maxAmount": 160000000,
       "minAmount": null,
@@ -27727,7 +27727,7 @@
         "قسط تقریبی: ۸۶۵,۹۶۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام مسکن یکم بانک مسکن",
         "url": "https://www.rade.ir/loan-mortgage/705105-%d9%88%d8%a7%d9%85-%d9%85%d8%b3%da%a9%d9%86-%db%8c%da%a9%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -30382,7 +30382,7 @@
       },
       "friction": 50,
       "id": "rade-705216",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-14",
       "lastVerified": "2026-10-16",
       "maxAmount": 365000000,
@@ -30400,7 +30400,7 @@
         "قسط تقریبی: ۱۰,۲۸۹,۵۲۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام ودیعه مسکن",
         "url": "https://www.rade.ir/loan-cash-loan/705216-%d9%88%d8%a7%d9%85-%d9%88%d8%af%db%8c%d8%b9%d9%87-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c/"
@@ -31543,7 +31543,7 @@
       },
       "friction": 50,
       "id": "rade-705319",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 700000000,
@@ -31561,7 +31561,7 @@
         "قسط تقریبی: ۱۴,۷۱۲,۴۸۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام خودرو فرهنگیان بانک ملی",
         "url": "https://www.rade.ir/loan-car-loan/705319-%d9%88%d8%a7%d9%85-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%81%d8%b1%d9%87%d9%86%da%af%db%8c%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -31599,7 +31599,7 @@
       },
       "friction": 50,
       "id": "rade-705418",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-07-11",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -31617,7 +31617,7 @@
         "قسط تقریبی: ۱۲,۸۲۰,۵۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح وصال بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-cash-loan/705418-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d9%88%d8%b5%d8%a7%d9%84-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%b9%d8%a7%d9%88%d9%86/"
@@ -31711,7 +31711,7 @@
       },
       "friction": 72,
       "id": "rade-705503",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 700000000,
@@ -31729,7 +31729,7 @@
         "قسط تقریبی: ۴۶,۳۵۰,۰۶۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام اصناف موسسه اعتباری ملل",
         "url": "https://www.rade.ir/loan-cash-loan/705503-%d9%88%d8%a7%d9%85-%d9%88%db%8c%da%98%d9%87-%d8%a7%d8%b5%d9%86%d8%a7%d9%81-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d9%85%d9%84%d9%84/"
@@ -31879,7 +31879,7 @@
       },
       "friction": 72,
       "id": "rade-705537",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 6000000000,
@@ -31897,7 +31897,7 @@
         "قسط تقریبی: ۱۹۲,۳۰۸,۸۲۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام جهش مهر سلامت بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-cash-loan/705537-%d9%88%d8%a7%d9%85-%d8%ac%d9%87%d8%b4-%d9%85%d9%87%d8%b1-%d8%b3%d9%84%d8%a7%d9%85%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -31935,7 +31935,7 @@
       },
       "friction": 72,
       "id": "rade-705554",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -31953,7 +31953,7 @@
         "قسط تقریبی: ۱۶,۹۶۷,۶۴۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام جایگزینی موتورسیکلت‌های فرسوده",
         "url": "https://www.rade.ir/loan-car-loan/705554-%d9%88%d8%a7%d9%85-%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c/"
@@ -32049,7 +32049,7 @@
       "feeModel": "unknown",
       "friction": 72,
       "id": "rade-705624",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-24",
       "maxAmount": 50000000,
       "minAmount": 25000000,
@@ -32066,7 +32066,7 @@
         "قسط تقریبی: ۱,۵۱۵,۱۵۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام حمپاد بانک صادرات ایران",
         "url": "https://www.rade.ir/loan-student-loan/705624-%d9%88%d8%a7%d9%85-%d8%ad%d9%85%d9%be%d8%a7%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -32384,7 +32384,7 @@
       },
       "friction": 50,
       "id": "rade-705775",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-07-21",
       "lastVerified": "2026-10-16",
       "maxAmount": 2000000000,
@@ -32402,7 +32402,7 @@
         "قسط تقریبی: ۶۴,۱۰۲,۹۴۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام الماس ویژه اشخاص حقوقی و صاحبان کسب و کار موسسه اعتباری ملل",
         "url": "https://www.rade.ir/loan-cash-loan/705775-%d9%88%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d8%b3-%d9%88%db%8c%da%98%d9%87-%d8%b5%d8%a7%d8%ad%d8%a8%d8%a7%d9%86-%da%a9%d8%b3%d8%a8-%d9%88-%da%a9%d8%a7%d8%b1-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d8%a7%d8%b9/"
@@ -32832,7 +32832,7 @@
       },
       "friction": 50,
       "id": "rade-706317",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 220000000,
@@ -32850,7 +32850,7 @@
         "قسط تقریبی: ۱,۳۳۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام فرزندآوری",
         "url": "https://www.rade.ir/loan-interest-free-loan/706317-%d9%88%d8%a7%d9%85-%d9%81%d8%b1%d8%b2%d9%86%d8%af%d8%a2%d9%88%d8%b1%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c/"
@@ -33335,7 +33335,7 @@
       },
       "friction": 72,
       "id": "rade-706845",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-06-15",
       "lastVerified": "2026-10-16",
       "maxAmount": 60000000,
@@ -33353,7 +33353,7 @@
         "قسط تقریبی: ۲,۷۲۷,۲۷۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام بازنشستگان تامین اجتماعی بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-interest-free-loan/706845-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7%d8%b2%d9%86%d8%b4%d8%b3%d8%aa%da%af%d8%a7%d9%86-%d8%aa%d8%a7%d9%85%db%8c%d9%86-%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7/"
@@ -33559,7 +33559,7 @@
       },
       "friction": 50,
       "id": "rade-706908",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -33577,7 +33577,7 @@
         "قسط تقریبی: ۳۷,۰۵۳,۸۰۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام به‌جا (با ضامن) بلوبانک",
         "url": "https://www.rade.ir/loan-cash-loan/706908-%d9%88%d8%a7%d9%85-%d8%a8%d9%87%d8%ac%d8%a7-%d8%a8%d9%84%d9%88%d8%a8%d8%a7%d9%86%da%a9/"
@@ -33785,7 +33785,7 @@
       "feeModel": "unknown",
       "friction": 72,
       "id": "rade-707006",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-14",
       "maxAmount": 20000000,
       "minAmount": 10000000,
@@ -33801,7 +33801,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام تحصیلی دانشجویی صندوق رفاه دانشجویی",
         "url": "https://www.rade.ir/loan-student-loan/707006-%d9%88%d8%a7%d9%85-%d8%aa%d8%ad%d8%b5%db%8c%d9%84%db%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%b5%d9%86%d8%af%d9%88%d9%82-%d8%b1%d9%81%d8%a7%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88/"
@@ -33841,7 +33841,7 @@
       "feeModel": "unknown",
       "friction": 72,
       "id": "rade-707008",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "maxAmount": 10000000,
       "minAmount": 5000000,
@@ -33857,7 +33857,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام شهریه دانشجویی صندوق رفاه دانشجویی",
         "url": "https://www.rade.ir/loan-student-loan/707008-%d9%88%d8%a7%d9%85-%d8%b4%d9%87%d8%b1%db%8c%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%b5%d9%86%d8%af%d9%88%d9%82-%d8%b1%d9%81%d8%a7%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c/"
@@ -33895,7 +33895,7 @@
       },
       "friction": 72,
       "id": "rade-707010",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-14",
       "maxAmount": 20000000,
       "minAmount": null,
@@ -33911,7 +33911,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام ضروری دانشجویی صندوق رفاه دانشجویی",
         "url": "https://www.rade.ir/loan-student-loan/707010-%d9%88%d8%a7%d9%85-%d8%b6%d8%b1%d9%88%d8%b1%db%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%b5%d9%86%d8%af%d9%88%d9%82-%d8%b1%d9%81%d8%a7%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c/"
@@ -34342,7 +34342,7 @@
       },
       "friction": 50,
       "id": "rade-707580",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-29",
       "maxAmount": 850000000,
       "minAmount": null,
@@ -34359,7 +34359,7 @@
         "قسط تقریبی: ۱۳,۱۱۸,۱۴۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام نهضت ملی مسکن",
         "url": "https://www.rade.ir/loan-mortgage/707580-%d9%88%d8%a7%d9%85-%d9%86%d9%87%d8%b6%d8%aa-%d9%85%d9%84%db%8c-%d9%85%d8%b3%da%a9%d9%86/"
@@ -34397,7 +34397,7 @@
       },
       "friction": 72,
       "id": "rade-708112",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-17",
       "lastVerified": "2026-10-16",
       "maxAmount": 1200000000,
@@ -34415,7 +34415,7 @@
         "قسط تقریبی: ۲۲,۰۹۹,۸۲۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام نوسازی خودروهای فرسوده",
         "url": "https://www.rade.ir/loan-car-loan/708112-%d9%88%d8%a7%d9%85-%d9%86%d9%88%d8%b3%d8%a7%d8%b2%db%8c-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d9%81%d8%b1%d8%b3%d9%88%d8%af%d9%87/"
@@ -34453,7 +34453,7 @@
       },
       "friction": 50,
       "id": "rade-708122",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -34470,7 +34470,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام خرید خودرو کارنامه",
         "url": "https://www.rade.ir/loan-car-loan/708122-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%da%a9%d8%a7%d8%b1%d9%86%d8%a7%d9%85%d9%87/"
@@ -34508,7 +34508,7 @@
       },
       "friction": 50,
       "id": "rade-708190",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-15",
       "lastVerified": "2026-10-16",
       "maxAmount": 100000000,
@@ -34526,7 +34526,7 @@
         "قسط تقریبی: ۱,۸۱۸,۱۸۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام زنان دهک‌های یک تا 5",
         "url": "https://www.rade.ir/loan-interest-free-loan/708190-%d9%88%d8%a7%d9%85-%d8%b2%d9%86%d8%a7%d9%86-%d8%af%d9%87%da%a9%d9%87%d8%a7%db%8c-%db%8c%da%a9-%d8%aa%d8%a7-5/"
@@ -34567,7 +34567,7 @@
       },
       "friction": 72,
       "id": "rade-708495",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": 100000000,
@@ -34589,7 +34589,7 @@
         "قسط تقریبی: ۳,۰۳۰,۳۰۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام ازدواج فرزندان بازنشستگان کشوری بانک صادرات",
         "url": "https://www.rade.ir/loan-marriage-loan/708495-%d9%88%d8%a7%d9%85-%d8%a7%d8%b2%d8%af%d9%88%d8%a7%d8%ac-%d9%81%d8%b1%d8%b2%d9%86%d8%af%d8%a7%d9%86-%d8%a8%d8%a7%d8%b2%d9%86%d8%b4%d8%b3%d8%aa%da%af%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7/"
@@ -34633,7 +34633,7 @@
       "feeModel": "unknown",
       "friction": 72,
       "id": "rade-708514",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-30",
       "lastVerified": "2026-10-16",
       "maxAmount": 150000000,
@@ -34654,7 +34654,7 @@
         "قسط تقریبی: ۱,۹۴۸,۰۵۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام 150 میلیونی خوداشتغالی سربازی",
         "url": "https://www.rade.ir/loan-self-employment-loan/708514-%d9%88%d8%a7%d9%85-150-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86%db%8c-%d8%ae%d9%88%d8%af%d8%a7%d8%b4%d8%aa%d8%ba%d8%a7%d9%84%db%8c-%d8%b3%d8%b1%d8%a8%d8%a7%d8%b2%db%8c/"
@@ -34692,7 +34692,7 @@
       },
       "friction": 72,
       "id": "rade-708528",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-02",
       "lastVerified": "2026-10-16",
       "maxAmount": 20000000000,
@@ -34710,7 +34710,7 @@
         "قسط تقریبی: ۲۰,۳۸۳,۳۳۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام هم‌پی بانک اقتصاد نوین",
         "url": "https://www.rade.ir/loan-cash-loan/708528-%d9%88%d8%a7%d9%85-%d9%87%d9%85%d9%be%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%86%d9%88%db%8c%d9%86/"
@@ -34751,7 +34751,7 @@
       },
       "friction": 50,
       "id": "rade-708649",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 2000000000,
@@ -34773,7 +34773,7 @@
         "قسط تقریبی: ۶۹,۳۳۰,۶۵۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام اشتغال‌زایی جوانان در صندوق کارآفرینی امید",
         "url": "https://www.rade.ir/loan-self-employment-loan/708649-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a7%d8%b4%d8%aa%d8%ba%d8%a7%d9%84%d8%b2%d8%a7%db%8c%db%8c-%d8%ac%d9%88%d8%a7%d9%86%d8%a7%d9%86-%d8%af%d8%b1-%d8%b5%d9%86%d8%af%d9%88%d9%82-%da%a9/"
@@ -34811,7 +34811,7 @@
       },
       "friction": 72,
       "id": "rade-708652",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 1400000000,
@@ -34829,7 +34829,7 @@
         "قسط تقریبی: ۱۳۱,۷۰۶,۸۵۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام با وثیقه بلوبانک",
         "url": "https://www.rade.ir/loan-cash-loan/708652-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%88%d8%ab%db%8c%d9%82%d9%87-%d8%a8%d9%84%d9%88%d8%a8%d8%a7%d9%86%da%a9/"
@@ -34867,7 +34867,7 @@
       },
       "friction": 50,
       "id": "rade-708864",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -34885,7 +34885,7 @@
         "قسط تقریبی: ۲۰,۹۴۹,۳۲۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح سکو بانک صادرات ایران",
         "url": "https://www.rade.ir/loan-cash-loan/708864-%d9%88%d8%a7%d9%85-%d8%b3%da%a9%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -34923,7 +34923,7 @@
       },
       "friction": 72,
       "id": "rade-708871",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -34940,7 +34940,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح زرین پست بانک",
         "url": "https://www.rade.ir/loan-cash-loan/708871-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%b2%d8%b1%db%8c%d9%86-%d9%be%d8%b3%d8%aa-%d8%a8%d8%a7%d9%86%da%a9/"
@@ -34982,7 +34982,7 @@
       },
       "friction": 50,
       "id": "rade-708994",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 450000000,
@@ -35004,7 +35004,7 @@
         "قسط تقریبی: ۲,۰۴۵,۴۵۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام قرض الحسنه مسکن فرزند سوم بانک مسکن",
         "url": "https://www.rade.ir/loan-mortgage/708994-%d9%88%d8%a7%d9%85-%d9%82%d8%b1%d8%b6-%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d9%88%d8%af%d9%8a%d8%b9%d9%87-%d9%8a%d8%a7-%d8%b3%d8%a7%d8%ae%d8%aa-%d9%8a%d8%a7-%d8%ae%d8%b1%d9%8a%d8%af-%d9%85%d8%b3%d9%83/"
@@ -35042,7 +35042,7 @@
       },
       "friction": 50,
       "id": "rade-709111",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-18",
       "lastVerified": "2026-10-16",
       "maxAmount": 2000000000,
@@ -35060,7 +35060,7 @@
         "قسط تقریبی: ۶۴,۱۰۲,۹۴۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام خرید خودرو ویکی",
         "url": "https://www.rade.ir/loan-car-loan/709111-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%88%db%8c%da%a9%db%8c/"
@@ -35098,7 +35098,7 @@
       },
       "friction": 72,
       "id": "rade-709375",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-26",
       "maxAmount": 3000000000,
       "minAmount": 500000000,
@@ -35115,7 +35115,7 @@
         "قسط تقریبی: ۴۸,۰۰۰,۰۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام خرید خودرو دات‌وان تریپ",
         "url": "https://www.rade.ir/loan-car-loan/709375-%d8%b7%d8%b1%d8%ad-%d9%85%d8%b4%d8%a7%d8%b1%da%a9%d8%aa-%d8%af%d8%a7%d8%aa%d9%88%d8%a7%d9%86-%d8%aa%d8%b1%db%8c%d9%be/"
@@ -35153,7 +35153,7 @@
       },
       "friction": 50,
       "id": "rade-709526",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 450000000,
       "minAmount": null,
@@ -35169,7 +35169,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام ساخت مسکن واحدهای نیمه‌تمام بانک مرکزی",
         "url": "https://www.rade.ir/loan-home-repair-loans/709526-%d9%88%d8%a7%d9%85-%d8%b3%d8%a7%d8%ae%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d9%88%d8%a7%d8%ad%d8%af%d9%87%d8%a7%db%8c-%d9%86%db%8c%d9%85%d9%87%d8%aa%d9%85%d8%a7%d9%85/"
@@ -35207,7 +35207,7 @@
       },
       "friction": 72,
       "id": "rade-709530",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 15000000000,
       "minAmount": 100000000,
@@ -35224,7 +35224,7 @@
         "قسط تقریبی: ۴۱۳,۳۱۰,۰۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام خرید خودرو مبین خودرو",
         "url": "https://www.rade.ir/loan-car-loan/709530-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%85%d8%a8%db%8c%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88/"
@@ -35262,7 +35262,7 @@
       },
       "friction": 72,
       "id": "rade-709696",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -35279,7 +35279,7 @@
         "قسط تقریبی: ۹,۰۹۰,۹۰۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام قرض‌الحسنه نهضت ملی مسکن بانک مسکن",
         "url": "https://www.rade.ir/loan-interest-free-loan/709696-%d9%88%d8%a7%d9%85-%d9%82%d8%b1%d8%b6%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d9%86%d9%87%d8%b6%d8%aa-%d9%85%d9%84%db%8c-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9/"
@@ -35317,7 +35317,7 @@
       },
       "friction": 72,
       "id": "rade-709731",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": 10000000,
@@ -35334,7 +35334,7 @@
         "قسط تقریبی: ۹,۰۹۰,۹۰۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام امتیازی کاریزما بانک مهر ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/709731-%d9%88%d8%a7%d9%85-%d8%a7%d9%85%d8%aa%db%8c%d8%a7%d8%b2%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -35372,7 +35372,7 @@
       },
       "friction": 50,
       "id": "rade-709784",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 2500000000,
       "minAmount": null,
@@ -35389,7 +35389,7 @@
         "قسط تقریبی: ۷۰,۴۷۶,۱۷۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح دماوند بانک ملی ایران",
         "url": "https://www.rade.ir/loan-cash-loan/709784-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%af%d9%85%d8%a7%d9%88%d9%86%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -35427,7 +35427,7 @@
       },
       "friction": 72,
       "id": "rade-709792",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 600000000,
       "minAmount": null,
@@ -35444,7 +35444,7 @@
         "قسط تقریبی: ۱۶,۹۱۴,۲۸۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح رستا بانک صنعت و معدن",
         "url": "https://www.rade.ir/loan-cash-loan/709792-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%b1%d8%b3%d8%aa%d8%a7-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d9%86%d8%b9%d8%aa-%d9%88-%d9%85%d8%b9%d8%af%d9%86/"
@@ -35482,7 +35482,7 @@
       },
       "friction": 72,
       "id": "rade-709798",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -35498,7 +35498,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام اوراق تعاون بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-mortgage/709798-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d9%88-%d8%aa%d8%b9%d9%85%db%8c%d8%b1-%d9%88%d8%a7%d8%ad%d8%af-%d9%85%d8%b3%da%a9%d9%88%d9%86%db%8c-%d8%a8%d8%a7-%d8%a7%d9%88%d8%b1%d8%a7%d9%82-%d8%aa%d8%b9/"
@@ -35536,7 +35536,7 @@
       },
       "friction": 50,
       "id": "rade-709860",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -35553,7 +35553,7 @@
         "قسط تقریبی: ۶,۵۸۳,۹۴۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام طرح خانه امید",
         "url": "https://www.rade.ir/loan-mortgage/709860-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%ae%d8%a7%d9%86%d9%87-%d8%a7%d9%85%db%8c%d8%af/"
@@ -35591,7 +35591,7 @@
       },
       "friction": 72,
       "id": "rade-709986",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -35608,7 +35608,7 @@
         "قسط تقریبی: ۴,۵۴۵,۴۵۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — طرح تسهیلاتی \"مه‌بانک\" بانک ملی ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/709986-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa%db%8c-%d9%85%d9%87%d8%a8%d8%a7%d9%86%da%a9-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -35646,7 +35646,7 @@
       },
       "friction": 50,
       "id": "rade-710183",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 7000000000,
       "minAmount": null,
@@ -35663,7 +35663,7 @@
         "قسط تقریبی: ۲۷۰,۹۶۸,۰۵۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام خرید کامیون کمپرسی جفت‌محور فاو 460 بانک سینا",
         "url": "https://www.rade.ir/loan-car-loan/710183-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%da%a9%d8%a7%d9%85%db%8c%d9%88%d9%86-%da%a9%d9%85%d9%be%d8%b1%d8%b3%db%8c-%d8%ac%d9%81%d8%aa%d9%85%d8%ad%d9%88%d8%b1-%d9%81%d8%a7%d9%88-460-%d8%a8/"
@@ -35701,7 +35701,7 @@
       },
       "friction": 50,
       "id": "rade-710205",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": 200000000,
@@ -35718,7 +35718,7 @@
         "قسط تقریبی: ۹۰,۹۰۹,۰۹۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام اشتغال کسب و کارهای فرهنگی",
         "url": "https://www.rade.ir/loan-self-employment-loan/710205-%d9%88%d8%a7%d9%85-%d8%a7%d8%b4%d8%aa%d8%ba%d8%a7%d9%84-%da%a9%d8%b3%d8%a8-%d9%88-%da%a9%d8%a7%d8%b1%d9%87%d8%a7%db%8c-%d9%81%d8%b1%d9%87%d9%86%da%af%db%8c/"
@@ -35756,7 +35756,7 @@
       },
       "friction": 72,
       "id": "rade-710220",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -35772,7 +35772,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "رده — وام ارزآفرین بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-cash-loan/710220-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%a7%d8%b1%d8%b2%d8%a2%d9%81%d8%b1%db%8c%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -36572,9 +36572,9 @@
       },
       "friction": 94,
       "id": "fund-accord-arman-ati",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 13425,
       "product": "صندوق درآمد ثابت آرمان آتی کوثر (ETF - آکورد)",
@@ -36587,7 +36587,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آکورد",
         "url": "https://isignal.ir/fund/%D8%A2%DA%A9%D9%88%D8%B1%D8%AF/"
@@ -36642,9 +36642,9 @@
       },
       "friction": 94,
       "id": "fund-afaagh-arman-ati",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1279,
       "product": "صندوق درآمد ثابت آفاق (ETF)",
@@ -36657,7 +36657,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آفاق",
         "url": "https://isignal.ir/fund/%D8%A2%D9%81%D8%A7%D9%82/"
@@ -36713,9 +36713,9 @@
       },
       "friction": 95,
       "id": "fund-afran-toranj",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100000,
       "product": "صندوق درآمد ثابت افرا نماد پایدار (ETF - افران)",
@@ -36751,52 +36751,52 @@
       "autoDiscovered": true,
       "bank": "سبدگردان ویستا",
       "bankId": "vista",
-      "benefit": 74,
+      "benefit": 73,
       "category": "funds",
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «ثابت آکام» با مدیریت سبدگردان ویستا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۲۹.۳۶٪ بوده است (شش‌ماهه ۱۵.۰۲٪، سه‌ماهه ۷.۲۷٪، یک‌ماهه ۲.۵۲٪). واحدها با نماد «آکام» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «ثابت آکام» با مدیریت سبدگردان ویستا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۲۹.۲۷٪ بوده است (شش‌ماهه ۱۴.۹۴٪، سه‌ماهه ۷.۴۴٪، یک‌ماهه ۲.۴۸٪). واحدها با نماد «آکام» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": "ثابت آکام",
         "guarantor": null,
         "inception": null,
         "isignalId": 5237,
-        "issuePrice": 10242,
+        "issuePrice": 10249,
         "manager": "سبدگردان ویستا",
         "navBillionRial": null,
         "payout": "monthly",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.52,
-          "oneWeek": 0.52,
-          "oneYear": 29.36,
-          "sixMonth": 15.02,
-          "threeMonth": 7.27
+          "oneMonth": 2.48,
+          "oneWeek": 0.59,
+          "oneYear": 29.27,
+          "sixMonth": 14.94,
+          "threeMonth": 7.44
         },
         "site": null,
         "symbol": "آکام"
       },
       "friction": 94,
       "id": "fund-akam-vista",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 1024,
+      "minAmount": 1025,
       "product": "صندوق درآمد ثابت آکام (ETF - آکام)",
-      "rate": 29.36,
+      "rate": 29.27,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۲۹.۳۶٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۲۹.۲۷٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آکام",
         "url": "https://isignal.ir/fund/%D8%A2%DA%A9%D8%A7%D9%85/"
@@ -36850,9 +36850,9 @@
       },
       "friction": 88,
       "id": "fund-amin-ansar",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100349,
       "product": "صندوق سرمایه‌گذاری امین انصار (صدور و ابطالی)",
@@ -36865,7 +36865,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق امین انصار",
         "url": "https://isignal.ir/fund/%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%D9%86%D8%B5%D8%A7%D8%B1/"
@@ -36920,9 +36920,9 @@
       },
       "friction": 91,
       "id": "fund-amin-ashna",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100000,
       "product": "صندوق درآمد ثابت امین آشنا ایرانیان (صدور و ابطالی)",
@@ -36988,9 +36988,9 @@
       },
       "friction": 94,
       "id": "fund-amin-yekom-farda",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1023,
       "product": "صندوق درآمد ثابت امین یکم فردا (ETF - امین یکم)",
@@ -37003,7 +37003,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق امین یکم",
         "url": "https://isignal.ir/fund/%D8%A7%D9%85%DB%8C%D9%86-%DB%8C%DA%A9%D9%85/"
@@ -37032,47 +37032,47 @@
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «اندوخته داریوش» با مدیریت سبدگردان داریوش. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۰.۲۹٪ بوده است (شش‌ماهه ۱۵.۱۱٪، سه‌ماهه ۷.۲۲٪، یک‌ماهه ۲.۸۵٪). واحدها با نماد «اندوخته داریوش» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «اندوخته داریوش» با مدیریت سبدگردان داریوش. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۰.۲۷٪ بوده است (شش‌ماهه ۱۵.۲۵٪، سه‌ماهه ۷.۲۳٪، یک‌ماهه ۲.۷۸٪). واحدها با نماد «اندوخته داریوش» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": null,
         "guarantor": null,
         "inception": null,
         "isignalId": 5350,
-        "issuePrice": 10188,
+        "issuePrice": 10196,
         "manager": "سبدگردان داریوش",
         "navBillionRial": null,
         "payout": "monthly",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.85,
-          "oneWeek": 0.59,
-          "oneYear": 30.29,
-          "sixMonth": 15.11,
-          "threeMonth": 7.22
+          "oneMonth": 2.78,
+          "oneWeek": 0.63,
+          "oneYear": 30.27,
+          "sixMonth": 15.25,
+          "threeMonth": 7.23
         },
         "site": null,
         "symbol": "اندوخته داریوش"
       },
       "friction": 94,
       "id": "fund-andookhteh-dariush",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 1019,
+      "minAmount": 1020,
       "product": "صندوق درآمد ثابت اندوخته داریوش (ETF)",
-      "rate": 30.29,
+      "rate": 30.27,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۰.۲۹٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۰.۲۷٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اندوخته داریوش",
         "url": "https://isignal.ir/fund/%D8%A7%D9%86%D8%AF%D9%88%D8%AE%D8%AA%D9%87-%D8%AF%D8%A7%D8%B1%DB%8C%D9%88%D8%B4/"
@@ -37195,9 +37195,9 @@
       },
       "friction": 88,
       "id": "fund-andookhteh-sepehr",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 102063,
       "product": "صندوق سرمایه‌گذاری اندوخته پایدار سپهر (صدور و ابطالی)",
@@ -37210,7 +37210,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اندوخته پایدار سپهر",
         "url": "https://isignal.ir/fund/%D8%A7%D9%86%D8%AF%D9%88%D8%AE%D8%AA%D9%87-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1-%D8%B3%D9%BE%D9%87%D8%B1/"
@@ -37264,9 +37264,9 @@
       },
       "friction": 88,
       "id": "fund-andookhteh-tosee-saderat",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-22",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101248,
       "product": "صندوق سرمایه‌گذاری اندوخته توسعه صادرات آرمانی (صدور و ابطالی)",
@@ -37279,7 +37279,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اندوخته توسعه صادرات آرمانی",
         "url": "https://isignal.ir/fund/%D8%A7%D9%86%D8%AF%D9%88%D8%AE%D8%AA%D9%87-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A2%D8%B1%D9%85%D8%A7%D9%86%DB%8C/"
@@ -37333,9 +37333,9 @@
       },
       "friction": 94,
       "id": "fund-armaghan-iranian",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1005,
       "product": "صندوق درآمد ثابت ارمغان ایرانیان (ETF - ارمغان)",
@@ -37348,7 +37348,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ارمغان",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B1%D9%85%D8%BA%D8%A7%D9%86/"
@@ -37402,9 +37402,9 @@
       },
       "friction": 88,
       "id": "fund-arzesh-afrinan-day",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100390,
       "product": "صندوق سرمایه‌گذاری ارزش آفرینان دی (صدور و ابطالی)",
@@ -37417,7 +37417,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ارزش آفرینان دی",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B1%D8%B2%D8%B4-%D8%A2%D9%81%D8%B1%DB%8C%D9%86%D8%A7%D9%86-%D8%AF%DB%8C/"
@@ -37471,9 +37471,9 @@
       },
       "friction": 94,
       "id": "fund-asa-karafarin",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1208,
       "product": "صندوق درآمد ثابت آسا (ETF)",
@@ -37486,7 +37486,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آسا",
         "url": "https://isignal.ir/fund/%D8%A2%D8%B3%D8%A7/"
@@ -37540,9 +37540,9 @@
       },
       "friction": 94,
       "id": "fund-asamid",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-07-17",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 5031,
       "product": "صندوق درآمد ثابت آسامید (ETF)",
@@ -37555,7 +37555,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آسامید",
         "url": "https://isignal.ir/fund/%D8%A2%D8%B3%D8%A7%D9%85%DB%8C%D8%AF/"
@@ -37609,9 +37609,9 @@
       },
       "friction": 94,
       "id": "fund-asan-ganjineh-mehr",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1365,
       "product": "صندوق درآمد ثابت مشترک گنجینه مهر (ETF - آسان)",
@@ -37624,7 +37624,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آسان",
         "url": "https://isignal.ir/fund/%D8%A2%D8%B3%D8%A7%D9%86/"
@@ -37678,9 +37678,9 @@
       },
       "friction": 88,
       "id": "fund-asayesh-hummers",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1374,
       "product": "صندوق درآمد ثابت آسایش هامرز (صدور و ابطالی)",
@@ -37693,7 +37693,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آسایش هامرز",
         "url": "https://isignal.ir/fund/%D8%AF%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%A8%D9%87%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D9%87%D8%A7%D9%85%D8%B1%D8%B2/"
@@ -37747,9 +37747,9 @@
       },
       "friction": 88,
       "id": "fund-aseman-sahand",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1018,
       "product": "صندوق سرمایه‌گذاری مشترک آسمان سهند (صدور و ابطالی)",
@@ -37762,7 +37762,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مشترک آسمان سهند",
         "url": "https://isignal.ir/fund/%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%B3%D9%87%D9%86%D8%AF/"
@@ -37791,47 +37791,47 @@
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «آسود» با مدیریت سبدگردان آرمان اقتصاد. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۳.۷۶٪ بوده است (شش‌ماهه ۱۶.۰۸٪، سه‌ماهه ۸.۴۵٪، یک‌ماهه ۲.۴۱٪). واحدها با نماد «آسود» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۱.۸ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «آسود» با مدیریت سبدگردان آرمان اقتصاد. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۳.۷۶٪ بوده است (شش‌ماهه ۱۶.۱٪، سه‌ماهه ۸.۴۳٪، یک‌ماهه ۲.۳۶٪). واحدها با نماد «آسود» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۱.۸ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": null,
         "guarantor": null,
         "inception": null,
         "isignalId": 5328,
-        "issuePrice": 17726,
+        "issuePrice": 17738,
         "manager": "سبدگردان آرمان اقتصاد",
         "navBillionRial": null,
         "payout": "none",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.41,
+          "oneMonth": 2.36,
           "oneWeek": 0.62,
           "oneYear": 33.76,
-          "sixMonth": 16.08,
-          "threeMonth": 8.45
+          "sixMonth": 16.1,
+          "threeMonth": 8.43
         },
         "site": null,
         "symbol": "آسود"
       },
       "friction": 94,
       "id": "fund-asood-arman-eghtesad",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 1773,
+      "minAmount": 1774,
       "product": "صندوق درآمد ثابت آسود (ETF)",
       "rate": 33.76,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۳.۷۶٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۳.۷۶٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آسود",
         "url": "https://isignal.ir/fund/%D8%A2%D8%B3%D9%88%D8%AF/"
@@ -37885,9 +37885,9 @@
       },
       "friction": 94,
       "id": "fund-atiyeh-mellat",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2121,
       "product": "صندوق درآمد ثابت آتیه ملت (ETF)",
@@ -37900,7 +37900,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق آتیه ملت",
         "url": "https://isignal.ir/fund/%D8%A2%D8%AA%DB%8C%D9%87-%D9%85%D9%84%D8%AA/"
@@ -38023,9 +38023,9 @@
       },
       "friction": 88,
       "id": "fund-charisma-fixed",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1021,
       "product": "صندوق درآمد ثابت کاریزما (صدور و ابطالی)",
@@ -38038,7 +38038,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق کاریزما",
         "url": "https://isignal.ir/fund/%D8%AF%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%A8%D9%87%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA-%DA%A9%D8%A7%D8%B1%DB%8C%D8%B2%D9%85%D8%A7/"
@@ -38091,9 +38091,9 @@
       },
       "friction": 94,
       "id": "fund-damoon-aseman",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2349,
       "product": "صندوق درآمد ثابت دامون (ETF)",
@@ -38106,7 +38106,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق دامون",
         "url": "https://isignal.ir/fund/%D8%AF%D8%A7%D9%85%D9%88%D9%86/"
@@ -38161,9 +38161,9 @@
       },
       "friction": 94,
       "id": "fund-dara-algorithm",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2773,
       "product": "صندوق درآمد ثابت دارا (ETF)",
@@ -38176,7 +38176,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق دارا",
         "url": "https://isignal.ir/fund/%D8%AF%D8%A7%D8%B1%D8%A7/"
@@ -38231,9 +38231,9 @@
       },
       "friction": 88,
       "id": "fund-etebar-afarin",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-07",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 10149,
       "product": "صندوق سرمایه‌گذاری اعتبار آفرین ایرانیان (صدور و ابطالی)",
@@ -38246,7 +38246,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اعتبار آفرین ایرانیان",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A2%D9%81%D8%B1%DB%8C%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86/"
@@ -38300,9 +38300,9 @@
       },
       "friction": 94,
       "id": "fund-etebar-etf",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3170,
       "product": "صندوق درآمد ثابت اعتبار (ETF)",
@@ -38315,7 +38315,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اعتبار",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1/"
@@ -38369,9 +38369,9 @@
       },
       "friction": 88,
       "id": "fund-etemad-melal",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101738,
       "product": "صندوق سرمایه‌گذاری اعتماد ملل (صدور و ابطالی)",
@@ -38384,7 +38384,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اعتماد ملل",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%85%D9%84%D9%84/"
@@ -38438,9 +38438,9 @@
       },
       "friction": 88,
       "id": "fund-etemad-melli",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1003,
       "product": "صندوق سرمایه‌گذاری اعتماد کارگزاری بانک ملی ایران (صدور و ابطالی)",
@@ -38453,7 +38453,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اعتماد کارگزاری بانک ملی ایران",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/"
@@ -38507,9 +38507,9 @@
       },
       "friction": 94,
       "id": "fund-etemad-parsian",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 15093,
       "product": "صندوق درآمد ثابت اعتماد آفرین پارسیان (ETF - اعتماد)",
@@ -38522,7 +38522,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اعتماد",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF/"
@@ -38577,9 +38577,9 @@
       },
       "friction": 94,
       "id": "fund-etminan-hiwa",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2004,
       "product": "صندوق درآمد ثابت اطمینان (ETF)",
@@ -38592,7 +38592,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اطمینان",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B7%D9%85%DB%8C%D9%86%D8%A7%D9%86/"
@@ -38647,9 +38647,9 @@
       },
       "friction": 88,
       "id": "fund-ettehad-arman-eghtesad",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101907,
       "product": "صندوق سرمایه‌گذاری اتحاد آرمان اقتصاد (صدور و ابطالی)",
@@ -38662,7 +38662,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اتحاد آرمان اقتصاد",
         "url": "https://isignal.ir/fund/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A2%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/"
@@ -38716,9 +38716,9 @@
       },
       "friction": 94,
       "id": "fund-firouza",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 9836,
       "product": "صندوق درآمد ثابت فیروزه آسیا (ETF - فیروزا)",
@@ -38731,7 +38731,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق فیروزا",
         "url": "https://isignal.ir/fund/%D9%81%DB%8C%D8%B1%D9%88%D8%B2%D8%A7/"
@@ -38786,9 +38786,9 @@
       },
       "friction": 94,
       "id": "fund-ganjin-avid",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 4606,
       "product": "صندوق درآمد ثابت گنجینه یکم آوید (ETF - گنجین)",
@@ -38801,7 +38801,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق گنجین",
         "url": "https://isignal.ir/fund/%DA%AF%D9%86%D8%AC%DB%8C%D9%86/"
@@ -38831,47 +38831,47 @@
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «گنجینه» با مدیریت سبدگردان داریوش. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۵.۲۴٪ بوده است (شش‌ماهه ۱۶.۸۶٪، سه‌ماهه ۸٪، یک‌ماهه ۲.۸۲٪). واحدها با نماد «گنجینه» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۲.۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «گنجینه» با مدیریت سبدگردان داریوش. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۵.۲۱٪ بوده است (شش‌ماهه ۱۶.۹۵٪، سه‌ماهه ۷.۹۹٪، یک‌ماهه ۲.۷۸٪). واحدها با نماد «گنجینه» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۲.۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": null,
         "guarantor": null,
         "inception": null,
         "isignalId": 5056,
-        "issuePrice": 23236,
+        "issuePrice": 23255,
         "manager": "سبدگردان داریوش",
         "navBillionRial": null,
         "payout": "none",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.82,
-          "oneWeek": 0.63,
-          "oneYear": 35.24,
-          "sixMonth": 16.86,
-          "threeMonth": 8
+          "oneMonth": 2.78,
+          "oneWeek": 0.62,
+          "oneYear": 35.21,
+          "sixMonth": 16.95,
+          "threeMonth": 7.99
         },
         "site": null,
         "symbol": "گنجینه"
       },
       "friction": 94,
       "id": "fund-ganjin-dariush",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 2324,
+      "minAmount": 2326,
       "product": "صندوق درآمد ثابت گنجینه (ETF)",
-      "rate": 35.24,
+      "rate": 35.21,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۵.۲۴٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۵.۲۱٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق گنجینه",
         "url": "https://isignal.ir/fund/%DA%AF%D9%86%D8%AC%DB%8C%D9%86%D9%87/"
@@ -38927,9 +38927,9 @@
       },
       "friction": 92,
       "id": "fund-ganjineh-zarrin-shahr",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100000,
       "product": "صندوق سرمایه‌گذاری گنجینه زرین شهر (صدور و ابطال / آی‌بی‌شاپ)",
@@ -38996,9 +38996,9 @@
       },
       "friction": 88,
       "id": "fund-gardeshgari",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101357,
       "product": "صندوق سرمایه‌گذاری بانک گردشگری (صدور و ابطالی)",
@@ -39011,7 +39011,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق بانک گردشگری",
         "url": "https://isignal.ir/fund/%D8%A8%D8%A7%D9%86%DA%A9-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C/"
@@ -39065,9 +39065,9 @@
       },
       "friction": 88,
       "id": "fund-golbarg-arman-ati",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1023,
       "product": "صندوق سرمایه‌گذاری ارزش آفرین گلبرگ (صدور و ابطالی)",
@@ -39080,7 +39080,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ارزش آفرین گلبرگ",
         "url": "https://isignal.ir/fund/%D8%A7%D8%B1%D8%B2%D8%B4-%D8%A2%D9%81%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D8%A8%D8%B1%DA%AF/"
@@ -39134,9 +39134,9 @@
       },
       "friction": 88,
       "id": "fund-gostaresh-farday-iranian",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1004,
       "product": "صندوق سرمایه‌گذاری گسترش فردای ایرانیان (صدور و ابطالی)",
@@ -39149,7 +39149,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق گسترش فردای ایرانیان",
         "url": "https://isignal.ir/fund/%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D9%81%D8%B1%D8%AF%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86/"
@@ -39178,47 +39178,47 @@
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «همگام آشنا ایرانیان» با مدیریت سبدگردان آشنا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۶.۸۳٪ بوده است (شش‌ماهه ۱۷.۷۴٪، سه‌ماهه ۸.۶۳٪، یک‌ماهه ۲.۷۶٪). واحدها با نماد «همگام» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱.۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «همگام آشنا ایرانیان» با مدیریت سبدگردان آشنا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۶.۸٪ بوده است (شش‌ماهه ۱۷.۷۱٪، سه‌ماهه ۸.۶۹٪، یک‌ماهه ۲.۶۸٪). واحدها با نماد «همگام» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱.۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": "همگام آشنا ایرانیان",
         "guarantor": null,
         "inception": null,
         "isignalId": 5298,
-        "issuePrice": 13399,
+        "issuePrice": 13407,
         "manager": "سبدگردان آشنا",
         "navBillionRial": null,
         "payout": "monthly",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.76,
-          "oneWeek": 0.56,
-          "oneYear": 36.83,
-          "sixMonth": 17.74,
-          "threeMonth": 8.63
+          "oneMonth": 2.68,
+          "oneWeek": 0.62,
+          "oneYear": 36.8,
+          "sixMonth": 17.71,
+          "threeMonth": 8.69
         },
         "site": null,
         "symbol": "همگام"
       },
       "friction": 94,
       "id": "fund-hamgam-ashna",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 1340,
+      "minAmount": 1341,
       "product": "صندوق درآمد ثابت همگام آشنا ایرانیان (ETF - همگام)",
-      "rate": 36.83,
+      "rate": 36.8,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۶.۸۳٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۶.۸٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق همگام",
         "url": "https://isignal.ir/fund/%D9%87%D9%85%DA%AF%D8%A7%D9%85/"
@@ -39273,9 +39273,9 @@
       },
       "friction": 88,
       "id": "fund-hami-1-mofid",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 14635,
       "product": "صندوق درآمد ثابت حامی یکم مفید (صدور و ابطالی)",
@@ -39288,7 +39288,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق حامی یکم مفید",
         "url": "https://isignal.ir/fund/%D8%AB%D8%A7%D8%A8%D8%AA-%D8%AD%D8%A7%D9%85%DB%8C-%DB%8C%DA%A9%D9%85-%D9%85%D9%81%DB%8C%D8%AF/"
@@ -39343,9 +39343,9 @@
       },
       "friction": 88,
       "id": "fund-hami-2-mofid",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1942,
       "product": "صندوق درآمد ثابت حامی دوم مفید (صدور و ابطالی)",
@@ -39358,7 +39358,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق حامی دوم مفید",
         "url": "https://isignal.ir/fund/%D8%AB%D8%A7%D8%A8%D8%AA-%D8%AD%D8%A7%D9%85%DB%8C-%D8%AF%D9%88%D9%85-%D9%85%D9%81%DB%8C%D8%AF/"
@@ -39396,7 +39396,7 @@
         "guarantor": null,
         "inception": null,
         "isignalId": 231,
-        "issuePrice": 1002395,
+        "issuePrice": 1002394,
         "manager": "مشاور سرمایه‌گذاری ساتراپ پاسارگاد",
         "navBillionRial": null,
         "payout": "monthly",
@@ -39413,11 +39413,11 @@
       },
       "friction": 88,
       "id": "fund-hazare-sevom-pad",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 100240,
+      "minAmount": 100239,
       "product": "صندوق سرمایه‌گذاری مشترک هزاره سوم پاد (صدور و ابطالی)",
       "rate": 30.06,
       "rateKind": "profit",
@@ -39428,7 +39428,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مشترک هزاره سوم پاد",
         "url": "https://isignal.ir/fund/%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D9%87%D8%B2%D8%A7%D8%B1%D9%87-%D8%B3%D9%88%D9%85-%D9%BE%D8%A7%D8%AF/"
@@ -39482,9 +39482,9 @@
       },
       "friction": 88,
       "id": "fund-hedayeh-farabi",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1004,
       "product": "صندوق سرمایه‌گذاری هدیه فارابی (صدور و ابطالی)",
@@ -39497,7 +39497,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق هدیه فارابی",
         "url": "https://isignal.ir/fund/%D9%87%D8%AF%DB%8C%D9%87-%D9%81%D8%A7%D8%B1%D8%A7%D8%A8%DB%8C/"
@@ -39551,9 +39551,9 @@
       },
       "friction": 88,
       "id": "fund-hekmat-ashna",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100423,
       "product": "صندوق سرمایه‌گذاری حکمت آشنا ایرانیان (صدور و ابطالی)",
@@ -39566,7 +39566,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق حکمت آشنا ایرانیان",
         "url": "https://isignal.ir/fund/%D8%AD%DA%A9%D9%85%D8%AA-%D8%A2%D8%B4%D9%86%D8%A7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86/"
@@ -39620,9 +39620,9 @@
       },
       "friction": 94,
       "id": "fund-homay-agah",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1020,
       "product": "صندوق درآمد ثابت همای آگاه (ETF - همای)",
@@ -39635,7 +39635,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق همای",
         "url": "https://isignal.ir/fund/%D9%87%D9%85%D8%A7%DB%8C/"
@@ -39689,9 +39689,9 @@
       },
       "friction": 94,
       "id": "fund-hummers-etemad",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1003,
       "product": "صندوق درآمد ثابت اعتماد هامرز (ETF - هامرز)",
@@ -39704,7 +39704,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق هامرز",
         "url": "https://isignal.ir/fund/%D9%87%D8%A7%D9%85%D8%B1%D8%B2/"
@@ -39757,9 +39757,9 @@
       },
       "friction": 88,
       "id": "fund-iran-zamin",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101719,
       "product": "صندوق سرمایه‌گذاری بانک ایران زمین (صدور و ابطالی)",
@@ -39772,7 +39772,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق بانک ایران زمین",
         "url": "https://isignal.ir/fund/%D8%A8%D8%A7%D9%86%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B2%D9%85%DB%8C%D9%86/"
@@ -39894,9 +39894,9 @@
       },
       "friction": 94,
       "id": "fund-kamand-charisma",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1003,
       "product": "صندوق درآمد ثابت کمند (ETF - کمند)",
@@ -39909,7 +39909,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق کمند",
         "url": "https://isignal.ir/fund/%DA%A9%D9%85%D9%86%D8%AF/"
@@ -39938,47 +39938,47 @@
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «کامیاب آشنا» با مدیریت سبدگردان آشنا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۸.۷۶٪ بوده است (شش‌ماهه ۱۷.۸۳٪، سه‌ماهه ۸.۹٪، یک‌ماهه ۲.۹۶٪). واحدها با نماد «کامیاب» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۴.۲ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «کامیاب آشنا» با مدیریت سبدگردان آشنا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۸.۷٪ بوده است (شش‌ماهه ۱۷.۷۹٪، سه‌ماهه ۸.۹۵٪، یک‌ماهه ۲.۸۸٪). واحدها با نماد «کامیاب» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۴.۲ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": "کامیاب آشنا",
         "guarantor": null,
         "inception": null,
         "isignalId": 5111,
-        "issuePrice": 41921,
+        "issuePrice": 41941,
         "manager": "سبدگردان آشنا",
         "navBillionRial": null,
         "payout": "none",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.96,
-          "oneWeek": 0.69,
-          "oneYear": 38.76,
-          "sixMonth": 17.83,
-          "threeMonth": 8.9
+          "oneMonth": 2.88,
+          "oneWeek": 0.74,
+          "oneYear": 38.7,
+          "sixMonth": 17.79,
+          "threeMonth": 8.95
         },
         "site": null,
         "symbol": "کامیاب"
       },
       "friction": 94,
       "id": "fund-kamyab-ashna",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 4192,
+      "minAmount": 4194,
       "product": "صندوق درآمد ثابت کامیاب آشنا (ETF - کامیاب)",
-      "rate": 38.76,
+      "rate": 38.7,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۸.۷۶٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۸.۷٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق کامیاب",
         "url": "https://isignal.ir/fund/%DA%A9%D8%A7%D9%85%DB%8C%D8%A7%D8%A8/"
@@ -40034,9 +40034,9 @@
       },
       "friction": 95,
       "id": "fund-kara-charisma",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100000,
       "product": "صندوق درآمد ثابت نوع دوم کارا (ETF - کارا)",
@@ -40103,9 +40103,9 @@
       },
       "friction": 94,
       "id": "fund-karamad",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1983,
       "product": "صندوق درآمد ثابت کارآمد (ETF)",
@@ -40118,7 +40118,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق کارآمد",
         "url": "https://isignal.ir/fund/%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D8%AF/"
@@ -40172,9 +40172,9 @@
       },
       "friction": 88,
       "id": "fund-kardan-tejarat",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 102379,
       "product": "صندوق درآمد ثابت کاردان (صدور و ابطالی)",
@@ -40187,7 +40187,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق کاردان",
         "url": "https://isignal.ir/fund/%D8%AF%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%A8%D9%87%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA-%DA%A9%D8%A7%D8%B1%D8%AF%D8%A7%D9%86/"
@@ -40240,9 +40240,9 @@
       },
       "friction": 88,
       "id": "fund-keshavarzi-1",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101627,
       "product": "صندوق سرمایه‌گذاری یکم کارگزاری بانک کشاورزی (صدور و ابطالی)",
@@ -40255,7 +40255,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق یکم کارگزاری بانک کشاورزی",
         "url": "https://isignal.ir/fund/%DB%8C%DA%A9%D9%85-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/"
@@ -40279,52 +40279,52 @@
       "autoDiscovered": true,
       "bank": "سبدگردان ایساتیس پویا کیش",
       "bankId": "isatis",
-      "benefit": 86,
+      "benefit": 87,
       "category": "funds",
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «خاتم ایساتیس پویا» با مدیریت سبدگردان ایساتیس پویا کیش. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۷.۹۸٪ بوده است (شش‌ماهه ۱۷.۷۸٪، سه‌ماهه ۸.۶۶٪، یک‌ماهه ۲.۸۹٪). واحدها با نماد «خاتم» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۴.۵ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «خاتم ایساتیس پویا» با مدیریت سبدگردان ایساتیس پویا کیش. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۸.۰۲٪ بوده است (شش‌ماهه ۱۷.۹۷٪، سه‌ماهه ۸.۶۵٪، یک‌ماهه ۲.۹۳٪). واحدها با نماد «خاتم» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۴.۵ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": "خاتم ایساتیس پویا",
         "guarantor": null,
         "inception": null,
         "isignalId": 5089,
-        "issuePrice": 45102,
+        "issuePrice": 45129,
         "manager": "سبدگردان ایساتیس پویا کیش",
         "navBillionRial": null,
         "payout": "none",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.89,
-          "oneWeek": 0.8,
-          "oneYear": 37.98,
-          "sixMonth": 17.78,
-          "threeMonth": 8.66
+          "oneMonth": 2.93,
+          "oneWeek": 0.77,
+          "oneYear": 38.02,
+          "sixMonth": 17.97,
+          "threeMonth": 8.65
         },
         "site": null,
         "symbol": "خاتم"
       },
       "friction": 94,
       "id": "fund-khatam-isatis",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 4510,
+      "minAmount": 4513,
       "product": "صندوق درآمد ثابت خاتم ایساتیس پویا (ETF - خاتم)",
-      "rate": 37.98,
+      "rate": 38.02,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۷.۹۸٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۸.۰۲٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق خاتم",
         "url": "https://isignal.ir/fund/%D8%AE%D8%A7%D8%AA%D9%85/"
@@ -40379,9 +40379,9 @@
       },
       "friction": 88,
       "id": "fund-khazane-dariush",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1004,
       "product": "صندوق سرمایه‌گذاری خزانه داریوش (صدور و ابطالی)",
@@ -40394,7 +40394,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق خزانه داریوش",
         "url": "https://isignal.ir/fund/%D8%AE%D8%B2%D8%A7%D9%86%D9%87-%D8%AF%D8%A7%D8%B1%DB%8C%D9%88%D8%B4/"
@@ -40448,9 +40448,9 @@
       },
       "friction": 94,
       "id": "fund-khazane-mellat",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1951,
       "product": "صندوق درآمد ثابت خزانه ملت (ETF)",
@@ -40463,7 +40463,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق خزانه ملت",
         "url": "https://isignal.ir/fund/%D8%AE%D8%B2%D8%A7%D9%86%D9%87-%D9%85%D9%84%D8%AA/"
@@ -40518,9 +40518,9 @@
       },
       "friction": 94,
       "id": "fund-kian",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 12083,
       "product": "صندوق درآمد ثابت کیان (ETF - کیان)",
@@ -40533,7 +40533,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق کیان",
         "url": "https://isignal.ir/fund/%DA%A9%DB%8C%D8%A7%D9%86/"
@@ -40588,9 +40588,9 @@
       },
       "friction": 88,
       "id": "fund-kosar-1-aban",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 102966,
       "product": "صندوق درآمد ثابت کوثر یکم (صدور و ابطالی)",
@@ -40603,7 +40603,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق کوثر یکم",
         "url": "https://isignal.ir/fund/%D8%AF%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%A8%D9%87%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA-%DA%A9%D9%88%D8%AB%D8%B1-%DB%8C%DA%A9%D9%85/"
@@ -40658,9 +40658,9 @@
       },
       "friction": 94,
       "id": "fund-labkhand-farabi",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100000,
       "product": "صندوق درآمد ثابت لبخند فارابی (ETF - لبخند)",
@@ -40728,9 +40728,9 @@
       },
       "friction": 90,
       "id": "fund-lotus-parsian",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 110000,
       "product": "صندوق سرمایه‌گذاری لوتوس پارسیان (صدور و ابطالی)",
@@ -40796,9 +40796,9 @@
       },
       "friction": 94,
       "id": "fund-mahoor-meyar",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2512,
       "product": "صندوق درآمد ثابت ماهور (ETF)",
@@ -40811,7 +40811,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ماهور",
         "url": "https://isignal.ir/fund/%D9%85%D8%A7%D9%87%D9%88%D8%B1/"
@@ -40866,9 +40866,9 @@
       },
       "friction": 94,
       "id": "fund-mani",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3665,
       "product": "صندوق درآمد ثابت مانی (ETF)",
@@ -40881,7 +40881,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مانی",
         "url": "https://isignal.ir/fund/%D9%85%D8%A7%D9%86%DB%8C/"
@@ -40935,9 +40935,9 @@
       },
       "friction": 94,
       "id": "fund-mava-maskan",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-07",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 9235,
       "product": "صندوق درآمد ثابت ماوا (ETF)",
@@ -40950,7 +40950,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ماوا",
         "url": "https://isignal.ir/fund/%D9%85%D8%A7%D9%88%D8%A7/"
@@ -41005,9 +41005,9 @@
       },
       "friction": 88,
       "id": "fund-moravarid-agah",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3175,
       "product": "صندوق سرمایه‌گذاری مروارید آگاه (صدور و ابطالی)",
@@ -41020,7 +41020,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مروارید آگاه",
         "url": "https://isignal.ir/fund/%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF-%D8%A2%DA%AF%D8%A7%D9%87/"
@@ -41075,9 +41075,9 @@
       },
       "friction": 88,
       "id": "fund-moshtarek-karafarin",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 102244,
       "product": "صندوق سرمایه‌گذاری مشترک کارگزاری کارآفرین (صدور و ابطالی)",
@@ -41090,7 +41090,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مشترک کارگزاری کارآفرین",
         "url": "https://isignal.ir/fund/%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A2%D9%81%D8%B1%DB%8C%D9%86/"
@@ -41144,9 +41144,9 @@
       },
       "friction": 88,
       "id": "fund-moshtarek-sanat-madan",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-10-22",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 126528,
       "product": "صندوق سرمایه‌گذاری مشترک صنعت و معدن (صدور و ابطالی)",
@@ -41159,7 +41159,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مشترک صنعت و معدن",
         "url": "https://isignal.ir/fund/%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%B5%D9%86%D8%B9%D8%AA-%D9%88-%D9%85%D8%B9%D8%AF%D9%86/"
@@ -41214,9 +41214,9 @@
       },
       "friction": 88,
       "id": "fund-nedaye-mandegar-damavand",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101999,
       "product": "صندوق سرمایه‌گذاری ندای ماندگار دماوند (صدور و ابطالی)",
@@ -41229,7 +41229,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ندای ماندگار دماوند",
         "url": "https://isignal.ir/fund/%D9%86%D8%AF%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF/"
@@ -41283,9 +41283,9 @@
       },
       "friction": 88,
       "id": "fund-nedaye-sabet-kian",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1003,
       "product": "صندوق سرمایه‌گذاری ندای ثابت کیان (صدور و ابطالی)",
@@ -41298,7 +41298,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ندای ثابت کیان",
         "url": "https://isignal.ir/fund/%D9%86%D8%AF%D8%A7%DB%8C-%D8%AB%D8%A7%D8%A8%D8%AA-%DA%A9%DB%8C%D8%A7%D9%86/"
@@ -41352,9 +41352,9 @@
       },
       "friction": 88,
       "id": "fund-negin-refah",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 121761,
       "product": "صندوق سرمایه‌گذاری نگین رفاه (صدور و ابطالی)",
@@ -41367,7 +41367,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق نگین رفاه",
         "url": "https://isignal.ir/fund/%D9%86%DA%AF%DB%8C%D9%86-%D8%B1%D9%81%D8%A7%D9%87/"
@@ -41490,9 +41490,9 @@
       },
       "friction": 94,
       "id": "fund-neshan-hummers",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-30",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3129,
       "product": "صندوق درآمد ثابت نشان (ETF)",
@@ -41505,7 +41505,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق نشان",
         "url": "https://isignal.ir/fund/%D9%86%D8%B4%D8%A7%D9%86/"
@@ -41560,9 +41560,9 @@
       },
       "friction": 88,
       "id": "fund-nikukari-alzahra",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-07",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101450,
       "product": "صندوق سرمایه‌گذاری نیکوکاری دانشگاه الزهرا (صدور و ابطالی)",
@@ -41575,7 +41575,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق نیکوکاری دانشگاه الزهرا",
         "url": "https://isignal.ir/fund/%D9%86%DB%8C%DA%A9%D9%88%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7/"
@@ -41629,9 +41629,9 @@
       },
       "friction": 88,
       "id": "fund-nikukari-farday-roshan",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1016,
       "product": "صندوق سرمایه‌گذاری نیکوکاری فردای روشن (صدور و ابطالی)",
@@ -41644,7 +41644,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق نیکوکاری فردای روشن",
         "url": "https://isignal.ir/fund/%D9%86%DB%8C%DA%A9%D9%88%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7%DB%8C-%D8%B1%D9%88%D8%B4%D9%86/"
@@ -41698,9 +41698,9 @@
       },
       "friction": 88,
       "id": "fund-nikukari-rahnegar",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-11-07",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101388,
       "product": "صندوق سرمایه‌گذاری نیکوکاری ره نگار (صدور و ابطالی)",
@@ -41713,7 +41713,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق نیکوکاری ره نگار",
         "url": "https://isignal.ir/fund/%D9%86%DB%8C%DA%A9%D9%88%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B1%D9%87-%D9%86%DA%AF%D8%A7%D8%B1/"
@@ -41767,9 +41767,9 @@
       },
       "friction": 94,
       "id": "fund-nili-damavand",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1004,
       "product": "صندوق درآمد ثابت نیلی دماوند (ETF - نیلی)",
@@ -41782,7 +41782,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق نیلی",
         "url": "https://isignal.ir/fund/%D9%86%DB%8C%D9%84%DB%8C/"
@@ -41804,14 +41804,14 @@
       "amountLabel": "هر واحد حدود ۱۰۲ هزار تومان — حداقل صدور طبق امیدنامه",
       "audience": "سرمایه‌گذاران کم‌ریسک متقاضی واریز سود ماهانه بدون نیاز به معاملات برخط",
       "autoDiscovered": true,
-      "bank": "مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک",
+      "bank": "مشاور سرمایه‌گذاری فراز ایده نوآفرین تک",
       "bankId": "fintech-noafarin",
       "benefit": 74,
       "category": "funds",
       "collateral": "ندارد — ابطال واحدها از طریق مدیر صندوق",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت صدور و ابطالی «پیشگامان سرمایه نوآفرین» با مدیریت مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۲۹.۹۶٪ بوده است (شش‌ماهه ۱۳.۸۱٪، سه‌ماهه ۶.۹۱٪، یک‌ماهه ۲.۳۹٪). صدور و ابطال واحدها از طریق مدیر صندوق انجام می‌شود و سود به‌صورت دوره‌ای (ماهانه) به حساب سرمایه‌گذار واریز می‌گردد. قیمت هر واحد حدود ۱۰۲ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت صدور و ابطالی «پیشگامان سرمایه نوآفرین» با مدیریت مشاور سرمایه‌گذاری فراز ایده نوآفرین تک. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۲۹.۹۶٪ بوده است (شش‌ماهه ۱۳.۸۱٪، سه‌ماهه ۶.۹۱٪، یک‌ماهه ۲.۳۹٪). صدور و ابطال واحدها از طریق مدیر صندوق انجام می‌شود و سود به‌صورت دوره‌ای (ماهانه) به حساب سرمایه‌گذار واریز می‌گردد. قیمت هر واحد حدود ۱۰۲ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 85,
       "extra": {
         "dataDate": "1405/09/18",
@@ -41820,7 +41820,7 @@
         "inception": null,
         "isignalId": 5043,
         "issuePrice": 1020475,
-        "manager": "مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک",
+        "manager": "مشاور سرمایه‌گذاری فراز ایده نوآفرین تک",
         "navBillionRial": null,
         "payout": "monthly",
         "redeemPrice": null,
@@ -41836,9 +41836,9 @@
       },
       "friction": 88,
       "id": "fund-noafarin-fintech",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 102048,
       "product": "صندوق سرمایه‌گذاری پیشگامان سرمایه نوآفرین (صدور و ابطالی)",
@@ -41851,7 +41851,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق پیشگامان سرمایه نوآفرین",
         "url": "https://isignal.ir/fund/%D9%BE%DB%8C%D8%B4%DA%AF%D8%A7%D9%85%D8%A7%D9%86-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D9%86%D9%88%D8%A2%D9%81%D8%B1%DB%8C%D9%86/"
@@ -41864,7 +41864,7 @@
         "صدور و ابطالی",
         "پیشگامان سرمایه نوآفرین",
         "تقسیم سود ماهانه",
-        "مشاورسرمایه‌گذاری فراز ایده نوآفرین تک فاینتک"
+        "فراز ایده نوآفرین تک"
       ],
       "termLabel": "روزشمار — واریز سود ماهانه؛ ابطال از طریق مدیر صندوق (چند روز کاری)",
       "termMonths": null
@@ -41905,9 +41905,9 @@
       },
       "friction": 88,
       "id": "fund-ofogh-middle-east",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 102086,
       "product": "صندوق سرمایه‌گذاری مشترک افق کارگزاری بانک خاورمیانه (صدور و ابطالی)",
@@ -41920,7 +41920,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مشترک افق کارگزاری بانک خاورمیانه",
         "url": "https://isignal.ir/fund/%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A7%D9%81%D9%82-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%AE%D8%A7%D9%88%D8%B1%D9%85%DB%8C%D8%A7%D9%86%D9%87/"
@@ -41974,9 +41974,9 @@
       },
       "friction": 88,
       "id": "fund-omid-ansar",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 103076,
       "product": "صندوق درآمد ثابت امید انصار (صدور و ابطالی)",
@@ -41989,7 +41989,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق امید انصار",
         "url": "https://isignal.ir/fund/%D8%AF%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%A8%D9%87%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A7%D9%86%D8%B5%D8%A7%D8%B1/"
@@ -42044,9 +42044,9 @@
       },
       "friction": 88,
       "id": "fund-omid-sepah",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100000,
       "product": "صندوق سرمایه‌گذاری گنجینه امید ایرانیان (صدور و ابطالی بانک سپه)",
@@ -42111,9 +42111,9 @@
       },
       "friction": 88,
       "id": "fund-ooj-mellat",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101578,
       "product": "صندوق سرمایه‌گذاری اوج ملت (صدور و ابطالی)",
@@ -42126,7 +42126,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق اوج ملت",
         "url": "https://isignal.ir/fund/%D8%A7%D9%88%D8%AC-%D9%85%D9%84%D8%AA/"
@@ -42180,9 +42180,9 @@
       },
       "friction": 88,
       "id": "fund-oragh-dolati-charisma",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3016,
       "product": "صندوق سرمایه‌گذاری مختص اوراق دولتی کاریزما (صدور و ابطالی)",
@@ -42195,7 +42195,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مختص اوراق دولتی کاریزما",
         "url": "https://isignal.ir/fund/%D9%85%D8%AE%D8%AA%D8%B5-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%AF%D9%88%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D8%B1%DB%8C%D8%B2%D9%85%D8%A7/"
@@ -42250,9 +42250,9 @@
       },
       "friction": 88,
       "id": "fund-padash-etemad-tamadon",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2495,
       "product": "صندوق سرمایه‌گذاری پاداش اعتماد تمدن (صدور و ابطالی)",
@@ -42265,7 +42265,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق پاداش اعتماد تمدن",
         "url": "https://isignal.ir/fund/%D9%BE%D8%A7%D8%AF%D8%A7%D8%B4-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%AA%D9%85%D8%AF%D9%86/"
@@ -42295,47 +42295,47 @@
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «پارند پایدار سپهر» با مدیریت تأمین سرمایه سپهر. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۱.۱۴٪ بوده است (شش‌ماهه ۱۵.۳۶٪، سه‌ماهه ۷.۷۸٪، یک‌ماهه ۲.۶۸٪). واحدها با نماد «پارند» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «پارند پایدار سپهر» با مدیریت تأمین سرمایه سپهر. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۰.۹۱٪ بوده است (شش‌ماهه ۱۵.۴۳٪، سه‌ماهه ۷.۷۷٪، یک‌ماهه ۲.۶۱٪). واحدها با نماد «پارند» در بورس معامله می‌شوند و سود به‌صورت دوره‌ای (ماهانه) تقسیم می‌شود. قیمت هر واحد حدود ۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": "پارند پایدار سپهر",
         "guarantor": null,
         "inception": null,
         "isignalId": 536,
-        "issuePrice": 10056,
+        "issuePrice": 10062,
         "manager": "تأمین سرمایه سپهر",
         "navBillionRial": null,
         "payout": "monthly",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.68,
-          "oneWeek": 0.42,
-          "oneYear": 31.14,
-          "sixMonth": 15.36,
-          "threeMonth": 7.78
+          "oneMonth": 2.61,
+          "oneWeek": 0.41,
+          "oneYear": 30.91,
+          "sixMonth": 15.43,
+          "threeMonth": 7.77
         },
         "site": null,
         "symbol": "پارند"
       },
       "friction": 94,
       "id": "fund-parand-sepehr",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1006,
       "product": "صندوق درآمد ثابت پارند پایدار سپهر (ETF - پارند)",
-      "rate": 31.14,
+      "rate": 30.91,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۱.۱۴٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۰.۹۱٪ (ETF بورسی، تقسیم سود ماهانه) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق پارند",
         "url": "https://isignal.ir/fund/%D9%BE%D8%A7%D8%B1%D9%86%D8%AF/"
@@ -42456,9 +42456,9 @@
       },
       "friction": 88,
       "id": "fund-piroozan-parsian",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101431,
       "product": "صندوق سرمایه‌گذاری مشترک پیروزان پارسیان (صدور و ابطالی)",
@@ -42471,7 +42471,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق مشترک پیروزان پارسیان",
         "url": "https://isignal.ir/fund/%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%D8%A7%D9%86-%D9%BE%D8%A7%D8%B1%D8%B3%DB%8C%D8%A7%D9%86/"
@@ -42493,14 +42493,14 @@
       "amountLabel": "هر واحد حدود ۳ هزار تومان — خرید در سامانهٔ معاملات برخط کارگزاری",
       "audience": "دارندگان کد بورسی که نقدشوندگی روزانه و سود بالاتر از سپرده می‌خواهند",
       "autoDiscovered": true,
-      "bank": "سبدگردان هوشمند رابین",
+      "bank": "سبدگران هوشمند رابین",
       "bankId": "rabin",
       "benefit": 86,
       "category": "funds",
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «رابین» با مدیریت سبدگردان هوشمند رابین. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۷) ۳۷.۳۴٪ بوده است (شش‌ماهه ۱۷.۳۵٪، سه‌ماهه ۸.۴۱٪، یک‌ماهه ۲.۸۷٪). واحدها با نماد «رابین» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «رابین» با مدیریت سبدگران هوشمند رابین. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۷) ۳۷.۳۴٪ بوده است (شش‌ماهه ۱۷.۳۵٪، سه‌ماهه ۸.۴۱٪، یک‌ماهه ۲.۸۷٪). واحدها با نماد «رابین» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۳ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
         "dataDate": "1405/09/17",
@@ -42509,7 +42509,7 @@
         "inception": null,
         "isignalId": 5214,
         "issuePrice": 30024,
-        "manager": "سبدگردان هوشمند رابین",
+        "manager": "سبدگران هوشمند رابین",
         "navBillionRial": null,
         "payout": "none",
         "redeemPrice": null,
@@ -42525,9 +42525,9 @@
       },
       "friction": 94,
       "id": "fund-rabin",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3002,
       "product": "صندوق درآمد ثابت رابین (ETF)",
@@ -42540,7 +42540,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق رابین",
         "url": "https://isignal.ir/fund/%D8%B1%D8%A7%D8%A8%DB%8C%D9%86/"
@@ -42554,7 +42554,7 @@
         "رابین",
         "بدون تقسیم سود",
         "بازدهی بالا",
-        "هوشمند رابین"
+        "سبدگران هوشمند رابین"
       ],
       "termLabel": "روزشمار — سود در NAV انباشته می‌شود؛ نقدشوندگی در ساعات معاملات بورس",
       "termMonths": null
@@ -42595,9 +42595,9 @@
       },
       "friction": 88,
       "id": "fund-rahavard-maskan",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100332,
       "product": "صندوق سرمایه‌گذاری ره آورد آباد مسکن (صدور و ابطالی)",
@@ -42610,7 +42610,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ره آورد آباد مسکن",
         "url": "https://isignal.ir/fund/%D8%B1%D9%87-%D8%A2%D9%88%D8%B1%D8%AF-%D8%A2%D8%A8%D8%A7%D8%AF-%D9%85%D8%B3%DA%A9%D9%86/"
@@ -42664,9 +42664,9 @@
       },
       "friction": 88,
       "id": "fund-rasa-algorithm",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1018,
       "product": "صندوق سرمایه‌گذاری راسا الگوریتم (صدور و ابطالی)",
@@ -42679,7 +42679,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق راسا الگوریتم",
         "url": "https://isignal.ir/fund/%D8%B1%D8%A7%D8%B3%D8%A7-%D8%A7%D9%84%DA%AF%D9%88%D8%B1%DB%8C%D8%AA%D9%85/"
@@ -42733,9 +42733,9 @@
       },
       "friction": 88,
       "id": "fund-ravand-aban",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 10223,
       "product": "صندوق سرمایه‌گذاری روند پایدار آبان (صدور و ابطالی)",
@@ -42748,7 +42748,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق روند پایدار آبان",
         "url": "https://isignal.ir/fund/%D8%B1%D9%88%D9%86%D8%AF-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A2%D8%A8%D8%A7%D9%86/"
@@ -42802,9 +42802,9 @@
       },
       "friction": 88,
       "id": "fund-rooyesh-sina",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1024,
       "product": "صندوق سرمایه‌گذاری رویش ثروت سینا (صدور و ابطالی)",
@@ -42817,7 +42817,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق رویش ثروت سینا",
         "url": "https://isignal.ir/fund/%D8%B1%D9%88%DB%8C%D8%B4-%D8%AB%D8%B1%D9%88%D8%AA-%D8%B3%DB%8C%D9%86%D8%A7/"
@@ -42871,9 +42871,9 @@
       },
       "friction": 94,
       "id": "fund-roshd-aban",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2370,
       "product": "صندوق درآمد ثابت رشد (ETF)",
@@ -42886,7 +42886,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق رشد",
         "url": "https://isignal.ir/fund/%D8%B1%D8%B4%D8%AF/"
@@ -42941,9 +42941,9 @@
       },
       "friction": 88,
       "id": "fund-sahel-aram-firouzeh",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1003,
       "product": "صندوق سرمایه‌گذاری ساحل آرام فیروزه (صدور و ابطالی)",
@@ -42956,7 +42956,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ساحل آرام فیروزه",
         "url": "https://isignal.ir/fund/%D8%B3%D8%A7%D8%AD%D9%84-%D8%A2%D8%B1%D8%A7%D9%85-%D9%81%DB%8C%D8%B1%D9%88%D8%B2%D9%87/"
@@ -43010,9 +43010,9 @@
       },
       "friction": 88,
       "id": "fund-saramad-bazar",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-09-01",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101218,
       "product": "صندوق سرمایه‌گذاری سرآمد بازار (صدور و ابطالی)",
@@ -43025,7 +43025,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق سرآمد بازار",
         "url": "https://isignal.ir/fund/%D8%B3%D8%B1%D8%A2%D9%85%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1/"
@@ -43079,9 +43079,9 @@
       },
       "friction": 94,
       "id": "fund-sayand-ayandeh",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3319,
       "product": "صندوق درآمد ثابت گنجینه آینده روشن (ETF - صایند)",
@@ -43094,7 +43094,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق صایند",
         "url": "https://isignal.ir/fund/%D8%B5%D8%A7%DB%8C%D9%86%D8%AF/"
@@ -43149,9 +43149,9 @@
       },
       "friction": 94,
       "id": "fund-separ-eghtesad-bidar",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 5054,
       "product": "صندوق درآمد ثابت سپر سرمایه بیدار (ETF - سپر)",
@@ -43164,7 +43164,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق سپر",
         "url": "https://isignal.ir/fund/%D8%B3%D9%BE%D8%B1/"
@@ -43219,9 +43219,9 @@
       },
       "friction": 94,
       "id": "fund-sepas-tamadon",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2850,
       "product": "صندوق درآمد ثابت تداوم (ETF)",
@@ -43234,7 +43234,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق تداوم",
         "url": "https://isignal.ir/fund/%D8%AA%D8%AF%D8%A7%D9%88%D9%85/"
@@ -43289,9 +43289,9 @@
       },
       "friction": 94,
       "id": "fund-sepidma-damavand",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3836,
       "product": "صندوق درآمد ثابت سپید دماوند (ETF - سپیدما)",
@@ -43304,7 +43304,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق سپیدما",
         "url": "https://isignal.ir/fund/%D8%B3%D9%BE%DB%8C%D8%AF%D9%85%D8%A7/"
@@ -43359,9 +43359,9 @@
       },
       "friction": 88,
       "id": "fund-seporde-mandegar-bidar",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2811,
       "product": "صندوق درآمد ثابت سپرده ماندگار بیدار (صدور و ابطالی)",
@@ -43374,7 +43374,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق سپرده ماندگار بیدار",
         "url": "https://isignal.ir/fund/%D8%AF%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%A8%D9%87%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF-%D8%AB%D8%A7%D8%A8%D8%AA-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%A8%DB%8C%D8%AF%D8%A7%D8%B1/"
@@ -43429,9 +43429,9 @@
       },
       "friction": 88,
       "id": "fund-shokouh-ooj-damavand",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1024,
       "product": "صندوق سرمایه‌گذاری شکوه اوج دماوند (صدور و ابطالی)",
@@ -43444,7 +43444,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق شکوه اوج دماوند",
         "url": "https://isignal.ir/fund/%D8%B4%DA%A9%D9%88%D9%87-%D8%A7%D9%88%D8%AC-%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF/"
@@ -43498,9 +43498,9 @@
       },
       "friction": 94,
       "id": "fund-sinad-sina",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 2920,
       "product": "صندوق درآمد ثابت سیناد (ETF)",
@@ -43513,7 +43513,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق سیناد",
         "url": "https://isignal.ir/fund/%D8%B3%DB%8C%D9%86%D8%A7%D8%AF/"
@@ -43568,9 +43568,9 @@
       },
       "friction": 88,
       "id": "fund-sobat-navid",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100261,
       "product": "صندوق سرمایه‌گذاری ثبات نوید (صدور و ابطالی)",
@@ -43583,7 +43583,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ثبات نوید",
         "url": "https://isignal.ir/fund/%D8%AB%D8%A8%D8%A7%D8%AA-%D9%86%D9%88%DB%8C%D8%AF/"
@@ -43607,52 +43607,52 @@
       "autoDiscovered": true,
       "bank": "سبدگردان ویستا",
       "bankId": "vista",
-      "benefit": 89,
+      "benefit": 88,
       "category": "funds",
       "collateral": "ندارد — نقدشوندگی از طریق بازار سرمایه",
       "collateralKind": "none",
       "confidence": "medium",
-      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «ثبات ویستا» با مدیریت سبدگردان ویستا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۸) ۳۹.۳۶٪ بوده است (شش‌ماهه ۱۸.۲۱٪، سه‌ماهه ۸.۳۹٪، یک‌ماهه ۲.۹۳٪). واحدها با نماد «ثبات» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۴.۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
+      "desc": "صندوق درآمد ثابت قابل معامله در بورس (ETF) «ثبات ویستا» با مدیریت سبدگردان ویستا. بازدهی محقق‌شدهٔ یک‌سالهٔ آن طبق داده‌های آی‌سیگنال (به‌روزرسانی ۱۴۰۵/۰۹/۱۹) ۳۹.۲۶٪ بوده است (شش‌ماهه ۱۸.۱۳٪، سه‌ماهه ۸.۸۵٪، یک‌ماهه ۲.۸۶٪). واحدها با نماد «ثبات» در بورس معامله می‌شوند و سود در قیمت واحد (NAV) انباشته می‌شود؛ تقسیم سود دوره‌ای ندارد. قیمت هر واحد حدود ۴.۱ هزار تومان است. بازدهی گذشته تضمین‌کنندهٔ بازدهی آینده نیست.",
       "digital": 95,
       "extra": {
-        "dataDate": "1405/09/18",
+        "dataDate": "1405/09/19",
         "fullName": "ثبات ویستا",
         "guarantor": null,
         "inception": null,
         "isignalId": 5119,
-        "issuePrice": 40552,
+        "issuePrice": 40577,
         "manager": "سبدگردان ویستا",
         "navBillionRial": null,
         "payout": "none",
         "redeemPrice": null,
         "returns": {
-          "oneMonth": 2.93,
-          "oneWeek": 0.99,
-          "oneYear": 39.36,
-          "sixMonth": 18.21,
-          "threeMonth": 8.39
+          "oneMonth": 2.86,
+          "oneWeek": 0.98,
+          "oneYear": 39.26,
+          "sixMonth": 18.13,
+          "threeMonth": 8.85
         },
         "site": null,
         "symbol": "ثبات"
       },
       "friction": 94,
       "id": "fund-sobat-vista",
-      "lastSeen": "2026-12-10",
-      "lastUpdated": "2026-12-09",
-      "lastVerified": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "lastUpdated": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
-      "minAmount": 4055,
+      "minAmount": 4058,
       "product": "صندوق درآمد ثابت ثبات ویستا (ETF - ثبات)",
-      "rate": 39.36,
+      "rate": 39.26,
       "rateKind": "profit",
-      "rateLabel": "بازدهی یک‌ساله ۳۹.۳۶٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۸",
+      "rateLabel": "بازدهی یک‌ساله ۳۹.۲۶٪ (ETF بورسی، سود انباشته در NAV) — آی‌سیگنال ۱۴۰۵/۰۹/۱۹",
       "regulatory": true,
       "requirements": [
         "کد بورسی (سجام)",
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ثبات",
         "url": "https://isignal.ir/fund/%D8%AB%D8%A8%D8%A7%D8%AA/"
@@ -43707,9 +43707,9 @@
       },
       "friction": 94,
       "id": "fund-sokhand-khobregan",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-08-22",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1181,
       "product": "صندوق درآمد ثابت سپهر خبرگان نفت (ETF - سخند)",
@@ -43722,7 +43722,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق سخند",
         "url": "https://isignal.ir/fund/%D8%B3%D8%AE%D9%86%D8%AF/"
@@ -43844,9 +43844,9 @@
       },
       "friction": 94,
       "id": "fund-toranj-sabet",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 1018,
       "product": "صندوق درآمد ثابت ترنج ثابت (ETF)",
@@ -43859,7 +43859,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق ترنج ثابت",
         "url": "https://isignal.ir/fund/%D8%AA%D8%B1%D9%86%D8%AC-%D8%AB%D8%A7%D8%A8%D8%AA/"
@@ -43913,9 +43913,9 @@
       },
       "friction": 88,
       "id": "fund-tosee-taavon-saba",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 101408,
       "product": "صندوق سرمایه‌گذاری توسعه تعاون صبا (صدور و ابطالی)",
@@ -43928,7 +43928,7 @@
         "صدور و ابطال از طریق مدیر صندوق"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق توسعه تعاون صبا",
         "url": "https://isignal.ir/fund/%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%B5%D8%A8%D8%A7/"
@@ -43983,9 +43983,9 @@
       },
       "friction": 94,
       "id": "fund-yaghoot-agah",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 100000,
       "product": "صندوق درآمد ثابت یاقوت آگاه (ETF - یاقوت)",
@@ -44051,9 +44051,9 @@
       },
       "friction": 94,
       "id": "fund-yara-aria",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "lastUpdated": "2026-12-08",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "maxAmount": null,
       "minAmount": 3972,
       "product": "صندوق درآمد ثابت یارا (ETF)",
@@ -44066,7 +44066,7 @@
         "حساب معاملاتی نزد کارگزاری"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "kind": "aggregator",
         "title": "آی‌سیگنال — صندوق یارا",
         "url": "https://isignal.ir/fund/%DB%8C%D8%A7%D8%B1%D8%A7/"

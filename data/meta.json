@@ -9,29 +9,29 @@
     "total": 786
   },
   "freshness": {
-    "d30": 18,
-    "d7": 462,
+    "d30": 22,
+    "d7": 458,
     "d90": 156,
     "medianDays": 6,
     "older": 144,
     "total": 786,
     "unknown": 6
   },
-  "lastRun": "2026-12-10T18:40:45.484Z",
-  "lastRunDurationMs": 196524,
+  "lastRun": "2026-12-11T19:56:29.814Z",
+  "lastRunDurationMs": 183350,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-10T18:37:28.960Z",
+  "productsGeneratedAt": "2026-12-11T19:53:26.464Z",
   "sources": [
     {
-      "attempted": 150,
+      "attempted": 144,
       "discovered": 631,
       "failures": 1,
       "fresh": 120,
-      "ms": 39047,
+      "ms": 23860,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 149,
-      "rotated": 30
+      "parsed": 139,
+      "rotated": 24
     },
     {
       "detail": [
@@ -105,7 +105,7 @@
           "url": "https://www.refah-bank.ir/"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.bank-maskan.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.bank-maskan.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 429) ",
+          "error": "همهٔ مسیرهای «https://www.bank-maskan.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.bank-maskan.ir/ | wayback: snapshot یافت نشد",
           "id": "maskan",
           "ok": false,
           "url": "https://www.bank-maskan.ir/"
@@ -186,7 +186,7 @@
         }
       ],
       "empty": 5,
-      "ms": 123490,
+      "ms": 131641,
       "name": "bank-sites",
       "ok": true,
       "reachable": 0,
@@ -203,7 +203,7 @@
           "url": "https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index"
         }
       ],
-      "ms": 13410,
+      "ms": 11901,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -219,7 +219,7 @@
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 1932,
+      "ms": 2261,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -227,9 +227,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 2290,
+      "ms": 1792,
       "name": "finai.ir",
-      "observedAt": "2026-12-10",
+      "observedAt": "2026-12-11",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -238,25 +238,25 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 4498,
+      "ms": 3644,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 372199,
+        "bytes": 372195,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
       "parsed": 103,
       "refreshed": 8,
-      "rows": 606,
-      "skipped": 17,
+      "rows": 604,
+      "skipped": 15,
       "unmapped": 57
     },
     {
       "matched": 6,
       "mismatched": 0,
-      "ms": 11497,
+      "ms": 8132,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -264,7 +264,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-10T18:40:33.900Z",
+          "observedAt": "2026-12-11T19:56:21.598Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -273,7 +273,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-10T18:40:35.563Z",
+          "observedAt": "2026-12-11T19:56:22.433Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -282,7 +282,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-10T18:40:42.644Z",
+          "observedAt": "2026-12-11T19:56:27.080Z",
           "ok": true,
           "values": 6,
           "via": "direct"

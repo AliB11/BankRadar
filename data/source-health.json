@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T18:40:45.582Z",
-  "lastRun": "2026-12-10T18:40:45.484Z",
+  "generatedAt": "2026-12-11T19:56:29.906Z",
+  "lastRun": "2026-12-11T19:56:29.814Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 165,
@@ -11,8 +11,8 @@
     "total": 786
   },
   "freshness": {
-    "d7": 462,
-    "d30": 18,
+    "d7": 458,
+    "d30": 22,
     "d90": 156,
     "older": 144,
     "unknown": 6,
@@ -38,8 +38,8 @@
     },
     "loans": {
       "total": 432,
-      "fresh": 266,
-      "recent": 12,
+      "fresh": 262,
+      "recent": 16,
       "aging": 87,
       "stale": 67,
       "unknown": 0
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositShort3m",
@@ -180,7 +180,7 @@
       "value": 33.79,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "loanRateCeiling",
@@ -212,7 +212,7 @@
       "value": 32,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     }
   ],
   "sources": [
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 149
+      "parsed": 139
     },
     {
       "name": "bank-sites",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-10",
+      "observedAt": "2026-12-11",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-10T18:40:45.397Z",
+    "generatedAt": "2026-12-11T19:56:29.730Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
