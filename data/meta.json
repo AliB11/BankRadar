@@ -1,37 +1,37 @@
 {
-  "autoDiscovered": 699,
+  "autoDiscovered": 700,
   "counts": {
-    "credit": 165,
+    "credit": 166,
     "deposits": 66,
     "funds": 109,
     "loans": 432,
     "loyalty": 14,
-    "total": 786
+    "total": 787
   },
   "freshness": {
-    "d30": 22,
-    "d7": 458,
-    "d90": 156,
+    "d30": 33,
+    "d7": 448,
+    "d90": 149,
     "medianDays": 6,
-    "older": 144,
-    "total": 786,
+    "older": 151,
+    "total": 787,
     "unknown": 6
   },
-  "lastRun": "2026-12-11T19:56:29.814Z",
-  "lastRunDurationMs": 183350,
+  "lastRun": "2026-12-12T18:40:31.507Z",
+  "lastRunDurationMs": 186756,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-11T19:53:26.464Z",
+  "productsGeneratedAt": "2026-12-12T18:37:24.751Z",
   "sources": [
     {
-      "attempted": 144,
-      "discovered": 631,
+      "attempted": 150,
+      "discovered": 632,
       "failures": 1,
       "fresh": 120,
-      "ms": 23860,
+      "ms": 24654,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 139,
-      "rotated": 24
+      "parsed": 149,
+      "rotated": 30
     },
     {
       "detail": [
@@ -105,7 +105,7 @@
           "url": "https://www.refah-bank.ir/"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.bank-maskan.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.bank-maskan.ir/ | wayback: snapshot یافت نشد",
+          "error": "همهٔ مسیرهای «https://www.bank-maskan.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.bank-maskan.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 429) ",
           "id": "maskan",
           "ok": false,
           "url": "https://www.bank-maskan.ir/"
@@ -186,7 +186,7 @@
         }
       ],
       "empty": 5,
-      "ms": 131641,
+      "ms": 115213,
       "name": "bank-sites",
       "ok": true,
       "reachable": 0,
@@ -203,7 +203,7 @@
           "url": "https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index"
         }
       ],
-      "ms": 11901,
+      "ms": 12826,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -219,7 +219,7 @@
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 2261,
+      "ms": 5075,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -227,9 +227,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1792,
+      "ms": 1344,
       "name": "finai.ir",
-      "observedAt": "2026-12-11",
+      "observedAt": "2026-12-12",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -238,12 +238,12 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 3644,
+      "ms": 20250,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 372195,
+        "bytes": 372217,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -256,7 +256,7 @@
     {
       "matched": 6,
       "mismatched": 0,
-      "ms": 8132,
+      "ms": 7184,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -264,7 +264,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-11T19:56:21.598Z",
+          "observedAt": "2026-12-12T18:40:24.258Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -273,7 +273,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-11T19:56:22.433Z",
+          "observedAt": "2026-12-12T18:40:25.506Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -282,7 +282,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-11T19:56:27.080Z",
+          "observedAt": "2026-12-12T18:40:29.181Z",
           "ok": true,
           "values": 6,
           "via": "direct"

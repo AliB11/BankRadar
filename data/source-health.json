@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T19:56:29.906Z",
-  "lastRun": "2026-12-11T19:56:29.814Z",
+  "generatedAt": "2026-12-12T18:40:31.583Z",
+  "lastRun": "2026-12-12T18:40:31.507Z",
   "lastRunMode": "full",
   "counts": {
-    "credit": 165,
+    "credit": 166,
     "deposits": 66,
     "funds": 109,
     "loans": 432,
     "loyalty": 14,
-    "total": 786
+    "total": 787
   },
   "freshness": {
-    "d7": 458,
-    "d30": 22,
-    "d90": 156,
-    "older": 144,
+    "d7": 448,
+    "d30": 33,
+    "d90": 149,
+    "older": 151,
     "unknown": 6,
-    "total": 786,
+    "total": 787,
     "medianDays": 6
   },
   "categoryFreshness": {
@@ -24,32 +24,32 @@
       "total": 66,
       "fresh": 2,
       "recent": 6,
-      "aging": 10,
-      "stale": 43,
+      "aging": 9,
+      "stale": 44,
       "unknown": 5
     },
     "credit": {
-      "total": 165,
-      "fresh": 100,
-      "recent": 0,
-      "aging": 44,
-      "stale": 20,
+      "total": 166,
+      "fresh": 80,
+      "recent": 21,
+      "aging": 41,
+      "stale": 23,
       "unknown": 1
     },
     "loans": {
       "total": 432,
-      "fresh": 262,
-      "recent": 16,
-      "aging": 87,
-      "stale": 67,
+      "fresh": 272,
+      "recent": 6,
+      "aging": 85,
+      "stale": 69,
       "unknown": 0
     },
     "loyalty": {
       "total": 14,
       "fresh": 0,
       "recent": 0,
-      "aging": 5,
-      "stale": 9,
+      "aging": 4,
+      "stale": 10,
       "unknown": 0
     },
     "funds": {
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 139
+      "parsed": 149
     },
     {
       "name": "bank-sites",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-11",
+      "observedAt": "2026-12-12",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-11T19:56:29.730Z",
+    "generatedAt": "2026-12-12T18:40:31.442Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
