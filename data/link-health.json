@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T12:57:53.730Z",
-  "total": 24,
-  "ok": 13,
-  "dead": 11,
-  "healthPercent": 54,
+  "generatedAt": "2026-12-12T19:17:59.790Z",
+  "total": 28,
+  "ok": 18,
+  "dead": 10,
+  "healthPercent": 64,
   "deadLinks": [
     {
       "productId": "sepah-negin-club",
@@ -13,7 +13,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:44.687Z"
+      "checkedAt": "2026-12-12T19:17:50.203Z"
     },
     {
       "productId": "blu-loan-beja",
@@ -23,16 +23,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-12-05T12:57:48.847Z"
-    },
-    {
-      "productId": "keshavarzi-atiyeh-talayi",
-      "bank": "بانک کشاورزی",
-      "product": "سپرده آتیه طلایی (سپرده سرمایه‌گذاری کوتاه‌مدت)",
-      "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/",
-      "ok": false,
-      "status": 403,
-      "checkedAt": "2026-12-05T12:57:43.601Z"
+      "checkedAt": "2026-12-12T19:17:57.175Z"
     },
     {
       "productId": "fund-amin-ashna",
@@ -42,7 +33,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-12-05T12:57:13.624Z"
+      "checkedAt": "2026-12-12T19:17:19.244Z"
     },
     {
       "productId": "fund-yaghoot-agah",
@@ -52,7 +43,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:27.515Z"
+      "checkedAt": "2026-12-12T19:17:33.371Z"
     },
     {
       "productId": "fund-ganjineh-zarrin-shahr",
@@ -62,7 +53,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:27.538Z"
+      "checkedAt": "2026-12-12T19:17:33.396Z"
     },
     {
       "productId": "fund-lotus-parsian",
@@ -72,7 +63,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:27.540Z"
+      "checkedAt": "2026-12-12T19:17:33.397Z"
     },
     {
       "productId": "fund-omid-sepah",
@@ -82,7 +73,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-12-05T12:57:13.744Z"
+      "checkedAt": "2026-12-12T19:17:19.331Z"
     },
     {
       "productId": "refah-special-certificate-farmad",
@@ -92,7 +83,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:42.288Z"
+      "checkedAt": "2026-12-12T19:17:46.814Z"
     },
     {
       "productId": "tobank-club",
@@ -101,7 +92,7 @@
       "url": "https://tobank.ir",
       "ok": false,
       "status": 403,
-      "checkedAt": "2026-12-05T12:57:28.687Z"
+      "checkedAt": "2026-12-12T19:17:34.200Z"
     },
     {
       "productId": "tejarat-special-certificate-choopan",
@@ -111,7 +102,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:53.730Z"
+      "checkedAt": "2026-12-12T19:17:59.789Z"
     }
   ],
   "all": [
@@ -122,7 +113,7 @@
       "url": "https://aloghesti.com/mag/best-loans-for-purchasing-goods/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:33.027Z"
+      "checkedAt": "2026-12-12T19:17:37.445Z"
     },
     {
       "productId": "farzandavari-44",
@@ -131,7 +122,7 @@
       "url": "https://andishemoaser.ir/%D8%AB%D8%A8%D8%AA%D9%86%D8%A7%D9%85-%D9%88%D8%A7%D9%85-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A2%D9%88%D8%B1%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF-%D9%85%D8%A8/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:35.960Z"
+      "checkedAt": "2026-12-12T19:17:42.207Z"
     },
     {
       "productId": "murabaha-khord-23",
@@ -140,7 +131,7 @@
       "url": "https://andishemoaser.ir/%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87-%D9%88%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C%D8%9B-%D9%81%D8%B1%D9%85%D9%88%D9%84-%D8%AF%D9%82%DB%8C%D9%82-%D8%A7%D9%82%D8%B3%D8%A7%D8%B7-%D9%85%D8%A7%D9%87/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:32.230Z"
+      "checkedAt": "2026-12-12T19:17:37.202Z"
     },
     {
       "productId": "saderat-ghasta",
@@ -149,7 +140,7 @@
       "url": "https://andishemoaser.ir/%D9%88%D8%A7%D9%85-%D9%82%D8%B3%D8%B7%D8%A7-%DB%B1%DB%B4%DB%B0%DB%B5-%D9%85%D8%A8%D9%84%D8%BA%D8%8C-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA%D8%8C-%D9%82%D8%B3%D8%B7%D8%A7/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:37.071Z"
+      "checkedAt": "2026-12-12T19:17:43.282Z"
     },
     {
       "productId": "bankino-vamino-club",
@@ -158,7 +149,7 @@
       "url": "https://bankino.digital",
       "ok": true,
       "status": 206,
-      "checkedAt": "2026-12-05T12:57:31.160Z"
+      "checkedAt": "2026-12-12T19:17:36.472Z"
     },
     {
       "productId": "sepah-negin-club",
@@ -168,7 +159,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:44.687Z"
+      "checkedAt": "2026-12-12T19:17:50.203Z"
     },
     {
       "productId": "blu-loan-beja",
@@ -178,16 +169,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-12-05T12:57:48.847Z"
-    },
-    {
-      "productId": "keshavarzi-atiyeh-talayi",
-      "bank": "بانک کشاورزی",
-      "product": "سپرده آتیه طلایی (سپرده سرمایه‌گذاری کوتاه‌مدت)",
-      "url": "https://dgshahr.com/blog/best-banks-for-deposit-rates/",
-      "ok": false,
-      "status": 403,
-      "checkedAt": "2026-12-05T12:57:43.601Z"
+      "checkedAt": "2026-12-12T19:17:57.175Z"
     },
     {
       "productId": "mehr-iran-mehryar",
@@ -196,7 +178,16 @@
       "url": "https://digivam.app/mehriran-bank/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:37.729Z"
+      "checkedAt": "2026-12-12T19:17:44.147Z"
+    },
+    {
+      "productId": "doctorpay-6-installment",
+      "bank": "دکترپی",
+      "product": "اعتبار ۶ قسطه دکترپی — تا ۵۰ میلیون تومان",
+      "url": "https://doctorpay.ir/",
+      "ok": true,
+      "status": 200,
+      "checkedAt": "2026-12-12T19:17:20.601Z"
     },
     {
       "productId": "fund-amin-ashna",
@@ -206,7 +197,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-12-05T12:57:13.624Z"
+      "checkedAt": "2026-12-12T19:17:19.244Z"
     },
     {
       "productId": "fund-yaghoot-agah",
@@ -216,7 +207,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:27.515Z"
+      "checkedAt": "2026-12-12T19:17:33.371Z"
     },
     {
       "productId": "fund-ganjineh-zarrin-shahr",
@@ -226,7 +217,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:27.538Z"
+      "checkedAt": "2026-12-12T19:17:33.396Z"
     },
     {
       "productId": "fund-lotus-parsian",
@@ -236,7 +227,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:27.540Z"
+      "checkedAt": "2026-12-12T19:17:33.397Z"
     },
     {
       "productId": "ezdevaj-350",
@@ -245,7 +236,7 @@
       "url": "https://nabzgheymat.ir/%D9%88%D8%A7%D9%85-%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC-%D9%88-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A2%D9%88%D8%B1%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%DB%B6%DB%B0%DB%B0-%D8%AA%D8%A7-%DB%B7%DB%B0%DB%B0/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:34.825Z"
+      "checkedAt": "2026-12-12T19:17:41.208Z"
     },
     {
       "productId": "ezdevaj-300",
@@ -254,7 +245,7 @@
       "url": "https://nabzgheymat.ir/%D9%88%D8%A7%D9%85-%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%D9%85%D8%A8%D9%84%D8%BA-%DB%B3%DB%B0%DB%B0-%D8%AA%D8%A7-%DB%B3%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:34.276Z"
+      "checkedAt": "2026-12-12T19:17:39.634Z"
     },
     {
       "productId": "farzandavari-220",
@@ -263,7 +254,7 @@
       "url": "https://nabzgheymat.ir/%D9%88%D8%A7%D9%85-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%A2%D9%88%D8%B1%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5%D8%9B-%D8%A7%D8%B2-%DB%B4%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D8%A7-%DB%B2%DB%B2%DB%B0/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:35.525Z"
+      "checkedAt": "2026-12-12T19:17:41.153Z"
     },
     {
       "productId": "fund-omid-sepah",
@@ -273,7 +264,7 @@
       "ok": false,
       "status": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-12-05T12:57:13.744Z"
+      "checkedAt": "2026-12-12T19:17:19.331Z"
     },
     {
       "productId": "refah-special-certificate-farmad",
@@ -283,7 +274,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:42.288Z"
+      "checkedAt": "2026-12-12T19:17:46.814Z"
     },
     {
       "productId": "tobank-club",
@@ -292,7 +283,7 @@
       "url": "https://tobank.ir",
       "ok": false,
       "status": 403,
-      "checkedAt": "2026-12-05T12:57:28.687Z"
+      "checkedAt": "2026-12-12T19:17:34.200Z"
     },
     {
       "productId": "vadiye-farzand-svom-450",
@@ -301,7 +292,7 @@
       "url": "https://way2pay.ir/%db%b4-%d9%88%d8%a7%d9%85-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%a8%d9%84%d8%a7%d8%ba-%d8%b4%d8%af",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:26.287Z"
+      "checkedAt": "2026-12-12T19:17:30.813Z"
     },
     {
       "productId": "vipad-weclub",
@@ -310,7 +301,7 @@
       "url": "https://wepod.ir/blog/club/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:28.986Z"
+      "checkedAt": "2026-12-12T19:17:34.619Z"
     },
     {
       "productId": "deposit-kootah-moddate-adi",
@@ -319,7 +310,43 @@
       "url": "https://www.cbi.ir",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:33.555Z"
+      "checkedAt": "2026-12-12T19:17:35.922Z"
+    },
+    {
+      "productId": "refah-special-certificate-akobattery",
+      "bank": "بانک رفاه کارگران",
+      "product": "اوراق گواهی سپرده خاص — آکو باتری ایرانیان (۲۵٪ علی‌الحساب)",
+      "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1873283-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86",
+      "ok": true,
+      "status": 200,
+      "checkedAt": "2026-12-12T19:17:25.707Z"
+    },
+    {
+      "productId": "refah-special-certificate-abidi-medtech",
+      "bank": "بانک رفاه کارگران",
+      "product": "اوراق گواهی سپرده خاص — مدی‌تکسیس و داروسازی دکتر عبیدی (۲۵٪ علی‌الحساب)",
+      "url": "https://www.ilna.ir/%D8%A8%D8%AE%D8%B4-%DA%A9%D9%84%D8%A7%D9%86-%D9%BE%D9%88%D9%84%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-149/1876143-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%DA%AF%D9%88%D8%A7%D9%87%DB%8C-%D8%B3%D9%BE%D8%B1%D8%AF%D9%87-%D8%AE%D8%A7%D8%B5-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B1%D9%81%D8%A7%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "ok": true,
+      "status": 200,
+      "checkedAt": "2026-12-12T19:17:24.316Z"
+    },
+    {
+      "productId": "doctorpay-treatment-credit",
+      "bank": "دکترپی",
+      "product": "اعتبار درمانی اقساطی دکترپی (پزشکی، دندان‌پزشکی و زیبایی)",
+      "url": "https://www.rade.ir/installment/709933-%D8%AF%DA%A9%D8%AA%D8%B1%D9%BE%DB%8C/",
+      "ok": true,
+      "status": 200,
+      "checkedAt": "2026-12-12T19:17:22.046Z"
+    },
+    {
+      "productId": "rade-704658",
+      "bank": "بانک قرض‌الحسنه مهر ایران",
+      "product": "وام طرح نصر حقیقی بانک مهر ایران",
+      "url": "https://www.rade.ir/loan-instant-loan/704658-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d9%86%d8%b5%d8%b1-%d8%ad%d9%82%db%8c%d9%82%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%87%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/",
+      "ok": true,
+      "status": 200,
+      "checkedAt": "2026-12-12T19:17:47.845Z"
     },
     {
       "productId": "blu-loan-instant",
@@ -328,7 +355,7 @@
       "url": "https://www.rade.ir/service/694259-%D9%88%D8%A7%D9%85-%D8%A8%D9%84%D9%88%D8%A8%D8%A7%D9%86%DA%A9/",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-05T12:57:37.939Z"
+      "checkedAt": "2026-12-12T19:17:43.788Z"
     },
     {
       "productId": "tejarat-special-certificate-choopan",
@@ -338,7 +365,7 @@
       "ok": false,
       "status": 0,
       "error": "The operation was aborted due to timeout",
-      "checkedAt": "2026-12-05T12:57:53.730Z"
+      "checkedAt": "2026-12-12T19:17:59.789Z"
     }
   ]
 }

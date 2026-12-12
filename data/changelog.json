@@ -1,54 +1,21 @@
 {
-  "added": [
-    {
-      "id": "cbi-fx-special-certificate",
-      "bank": "بانک مرکزی جمهوری اسلامی ایران",
-      "product": "گواهی سپرده مدت‌دار ارزی ویژه سرمایه‌گذاری (خاص) — تسویه ارزی",
-      "category": "deposits",
-      "rate": 0,
-      "maxAmount": null
-    },
-    {
-      "id": "refah-special-certificate-abidi-medtech",
-      "bank": "بانک رفاه کارگران",
-      "product": "اوراق گواهی سپرده خاص — مدی‌تکسیس و داروسازی دکتر عبیدی (۲۵٪ علی‌الحساب)",
-      "category": "deposits",
-      "rate": 25,
-      "maxAmount": null
-    },
-    {
-      "id": "refah-special-certificate-akobattery",
-      "bank": "بانک رفاه کارگران",
-      "product": "اوراق گواهی سپرده خاص — آکو باتری ایرانیان (۲۵٪ علی‌الحساب)",
-      "category": "deposits",
-      "rate": 25,
-      "maxAmount": null
-    },
-    {
-      "id": "saman-deposit-clan-30",
-      "bank": "بانک سامان",
-      "product": "سپرده طرح کلان سامان — تا ۳۰٪ با حداقل ۱ میلیارد تومان",
-      "category": "deposits",
-      "rate": 30,
-      "maxAmount": null
-    }
-  ],
-  "removed": [],
-  "rateChanged": [],
+  "added": [],
   "amountChanged": [],
-  "termChanged": [],
   "confidenceChanged": [],
+  "rateChanged": [],
+  "removed": [],
   "revived": [],
   "staleNow": [],
   "summary": {
-    "added": 4,
-    "removed": 0,
-    "rateChanged": 0,
+    "added": 0,
     "amountChanged": 0,
-    "termChanged": 0,
     "confidenceChanged": 0,
+    "rateChanged": 0,
+    "removed": 0,
     "revived": 0,
     "staleNow": 0,
-    "totalChanges": 4
-  }
+    "termChanged": 0,
+    "totalChanges": 0
+  },
+  "termChanged": []
 }

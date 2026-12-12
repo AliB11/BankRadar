@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "diffSummary": {
     "added": 0,
     "amountChanged": 0,
@@ -206,6 +206,15 @@
         },
         {
           "bank": "بانک سامان",
+          "detail": "محصول «سپرده طرح کلان سامان — تا ۳۰٪ با حداقل ۱ میلیارد تومان» (بانک سامان — saman-deposit-clan-30): نرخ 30٪ از مرجع یک‌ساله 20.5٪ بیشتر است؛ نوع قرارداد و استثناها نیازمند بررسی‌اند.",
+          "id": "cbi-deposit-cap-exceeded",
+          "productId": "saman-deposit-clan-30",
+          "rate": 30,
+          "severity": "warn",
+          "title": "سپرده یک‌ساله بالاتر از نرخ مرجع گزارش‌شده"
+        },
+        {
+          "bank": "بانک سامان",
           "detail": "محصول «سپرده ممتاز ۲۳٪ (حداقل ۵۰۰ میلیون تومان)» (بانک سامان — saman-sp-deposit-23): نرخ 23٪ از مرجع یک‌ساله 20.5٪ بیشتر است؛ نوع قرارداد و استثناها نیازمند بررسی‌اند.",
           "id": "cbi-deposit-cap-exceeded",
           "productId": "saman-sp-deposit-23",
@@ -305,7 +314,7 @@
         },
         {
           "bank": "بانک ایران زمین",
-          "detail": "محصول «طرح تسهیلات ایران‌یار بانک ایران زمین» (بانک ایران زمین — rade-704680): صفحه منبع 353 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «طرح تسهیلات ایران‌یار بانک ایران زمین» (بانک ایران زمین — rade-704680): صفحه منبع 360 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704680",
           "severity": "info",
@@ -313,7 +322,7 @@
         },
         {
           "bank": "بانک سرمایه",
-          "detail": "محصول «وام نسیم خرید بانک سرمایه» (بانک سرمایه — rade-704689): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام نسیم خرید بانک سرمایه» (بانک سرمایه — rade-704689): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704689",
           "severity": "info",
@@ -321,7 +330,7 @@
         },
         {
           "bank": "بانک گردشگری",
-          "detail": "محصول «طرح بای کارت بانک گردشگری» (بانک گردشگری — rade-705742): صفحه منبع 341 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «طرح بای کارت بانک گردشگری» (بانک گردشگری — rade-705742): صفحه منبع 348 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705742",
           "severity": "info",
@@ -329,7 +338,7 @@
         },
         {
           "bank": "بانک ملت",
-          "detail": "محصول «وام طرح فرهنگ‌کارت بانک ملت» (بانک ملت — rade-706733): صفحه منبع 216 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام طرح فرهنگ‌کارت بانک ملت» (بانک ملت — rade-706733): صفحه منبع 223 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-706733",
           "severity": "info",
@@ -337,7 +346,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام همپا موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704651): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام همپا موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704651): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704651",
           "severity": "info",
@@ -345,7 +354,7 @@
         },
         {
           "bank": "بانک توسعه صادرات",
-          "detail": "محصول «وام واحدهای تولیدی و طرح های سرمایه گذاری بانک توسعه صادرات ایران» (بانک توسعه صادرات — rade-704659): صفحه منبع 388 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام واحدهای تولیدی و طرح های سرمایه گذاری بانک توسعه صادرات ایران» (بانک توسعه صادرات — rade-704659): صفحه منبع 395 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704659",
           "severity": "info",
@@ -353,7 +362,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام قرض‌الحسنه نوید ملل موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704693): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام قرض‌الحسنه نوید ملل موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704693): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704693",
           "severity": "info",
@@ -361,7 +370,7 @@
         },
         {
           "bank": "بانک شهر",
-          "detail": "محصول «وام خرید تاکسی‌های برقی بانک شهر» (بانک شهر — rade-704697): صفحه منبع 388 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام خرید تاکسی‌های برقی بانک شهر» (بانک شهر — rade-704697): صفحه منبع 395 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704697",
           "severity": "info",
@@ -369,7 +378,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام ملل‌یار موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704714): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام ملل‌یار موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704714): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704714",
           "severity": "info",
@@ -377,7 +386,7 @@
         },
         {
           "bank": "بانک شهر",
-          "detail": "محصول «وام وزین شهر بانک شهر» (بانک شهر — rade-704744): صفحه منبع 362 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام وزین شهر بانک شهر» (بانک شهر — rade-704744): صفحه منبع 369 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704744",
           "severity": "info",
@@ -385,7 +394,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام یاقوت نوین موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704789): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام یاقوت نوین موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704789): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704789",
           "severity": "info",
@@ -393,7 +402,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام نیکان نوین موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704796): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام نیکان نوین موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704796): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704796",
           "severity": "info",
@@ -401,7 +410,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام نیکان ملل حقوقی موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704797): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام نیکان ملل حقوقی موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-704797): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-704797",
           "severity": "info",
@@ -409,7 +418,7 @@
         },
         {
           "bank": "بانک ملی",
-          "detail": "محصول «وام مسکن بانک ملی (تملی)» (بانک ملی — rade-705091): صفحه منبع 354 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام مسکن بانک ملی (تملی)» (بانک ملی — rade-705091): صفحه منبع 361 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705091",
           "severity": "info",
@@ -417,7 +426,7 @@
         },
         {
           "bank": "بانک مسکن",
-          "detail": "محصول «وام مسکن یکم بانک مسکن» (بانک مسکن — rade-705105): صفحه منبع 388 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام مسکن یکم بانک مسکن» (بانک مسکن — rade-705105): صفحه منبع 395 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705105",
           "severity": "info",
@@ -425,7 +434,7 @@
         },
         {
           "bank": "بانک سرمایه",
-          "detail": "محصول «وام ازدواج بانک سرمایه» (بانک سرمایه — rade-705229): صفحه منبع 388 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام ازدواج بانک سرمایه» (بانک سرمایه — rade-705229): صفحه منبع 395 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705229",
           "severity": "info",
@@ -433,7 +442,7 @@
         },
         {
           "bank": "بانک خاورمیانه",
-          "detail": "محصول «وام ازدواج بانک خاورمیانه» (بانک خاورمیانه — rade-705230): صفحه منبع 388 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام ازدواج بانک خاورمیانه» (بانک خاورمیانه — rade-705230): صفحه منبع 395 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705230",
           "severity": "info",
@@ -441,7 +450,7 @@
         },
         {
           "bank": "بانک ایران و ونزوئلا",
-          "detail": "محصول «وام ازدواج بانک ایران و ونزوئلا» (بانک ایران و ونزوئلا — rade-705231): صفحه منبع 388 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام ازدواج بانک ایران و ونزوئلا» (بانک ایران و ونزوئلا — rade-705231): صفحه منبع 395 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705231",
           "severity": "info",
@@ -449,7 +458,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام یاری‌رسان ملل موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-705753): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام یاری‌رسان ملل موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-705753): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705753",
           "severity": "info",
@@ -457,7 +466,7 @@
         },
         {
           "bank": "موسسه اعتباری ملل",
-          "detail": "محصول «وام همگام موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-705756): صفحه منبع 199 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «وام همگام موسسه اعتباری ملل» (موسسه اعتباری ملل — rade-705756): صفحه منبع 206 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-705756",
           "severity": "info",
@@ -465,7 +474,7 @@
         },
         {
           "bank": "بانک رفاه کارگران",
-          "detail": "محصول «طرح افق ۲ بانک رفاه کارگران» (بانک رفاه کارگران — rade-706193): صفحه منبع 186 روز است که به‌روزرسانی نشده است.",
+          "detail": "محصول «طرح افق ۲ بانک رفاه کارگران» (بانک رفاه کارگران — rade-706193): صفحه منبع 193 روز است که به‌روزرسانی نشده است.",
           "id": "stale-source-risk",
           "productId": "rade-706193",
           "severity": "info",
@@ -482,8 +491,8 @@
         }
       ],
       "notices": 22,
-      "total": 54,
-      "warnings": 32
+      "total": 55,
+      "warnings": 33
     },
     "changelog": {
       "added": [],
@@ -502,15 +511,15 @@
       }
     },
     "counts": {
-      "credit": 163,
-      "deposits": 62,
+      "credit": 166,
+      "deposits": 66,
       "funds": 109,
-      "loans": 428,
+      "loans": 432,
       "loyalty": 14,
-      "total": 776
+      "total": 787
     },
-    "durationMs": 193971,
-    "generatedAt": "2026-12-05T12:57:11.367Z",
+    "durationMs": 162827,
+    "generatedAt": "2026-12-12T19:17:17.190Z",
     "macro": {
       "depositCap1y": 20.5,
       "inflationAnnual": 76.8,
@@ -520,55 +529,55 @@
     },
     "merge": {
       "added": 0,
-      "baseline": 776,
-      "incoming": 332,
-      "thinSkipped": 8,
-      "unchanged": 130,
-      "updated": 202
+      "baseline": 787,
+      "incoming": 295,
+      "thinSkipped": 0,
+      "unchanged": 91,
+      "updated": 204
     },
     "mode": "weekly-sync",
-    "period": "هفته منتهی به ۱۴ آذر ۱۴۰۵",
-    "signature": "95598ff0282c7413",
+    "period": "هفته منتهی به ۲۱ آذر ۱۴۰۵",
+    "signature": "214ed9bf5c5898a2",
     "sources": [
       {
-        "attempted": 200,
-        "discovered": 628,
-        "ms": 32232,
+        "attempted": 195,
+        "discovered": 632,
+        "ms": 26797,
         "name": "rade.ir (weekly-audit)",
         "ok": true,
-        "parsed": 198
+        "parsed": 192
       },
       {
-        "ms": 7209,
+        "ms": 10981,
         "name": "macro-indicators",
         "ok": true,
         "touched": []
       },
       {
-        "ms": 141362,
+        "empty": 5,
+        "ms": 117817,
         "name": "bank-sites",
         "ok": true,
-        "reachable": 1,
+        "reachable": 0,
+        "reached": 5,
         "targets": 24
       },
       {
-        "ms": 4554,
-        "name": "dgshahr.com (weekly-audit)",
-        "ok": true,
-        "parsed": 31,
-        "schemes": 13,
-        "tiers": 51
+        "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
+        "ms": 1988,
+        "name": "dgshahr.com",
+        "ok": false
       },
       {
-        "etf": 48,
-        "issuance": 55,
+        "etf": 49,
+        "issuance": 54,
         "live": true,
-        "ms": 8514,
+        "ms": 5126,
         "name": "isignal.ir (weekly-audit)",
         "ok": true,
         "origin": "api:signalpardazgroup.com",
         "page": {
-          "bytes": 372120,
+          "bytes": 372232,
           "ok": true,
           "url": "https://isignal.ir/fund/"
         },
@@ -578,18 +587,30 @@
       }
     ],
     "stats": {
-      "autoProducts": 696,
-      "curatedProducts": 80,
-      "freshnessPercent": 63,
-      "healthScore": 81,
+      "autoProducts": 700,
+      "curatedProducts": 87,
+      "freshnessPercent": 62,
+      "healthScore": 80,
       "snapshotProducts": 6,
-      "staleProducts": 6,
-      "totalProducts": 776,
-      "verifiedIn7Days": 486
+      "staleProducts": 37,
+      "totalProducts": 787,
+      "verifiedIn7Days": 490
     },
     "transparency": {
       "avgScore": 66,
       "banks": [
+        {
+          "avgDigital": 94,
+          "avgFreshness": 100,
+          "bank": "دکترپی",
+          "bankId": "doctorpay",
+          "highConfidence": 3,
+          "regulatory": 0,
+          "stale": 0,
+          "tone": "good",
+          "total": 3,
+          "transparencyScore": 99
+        },
         {
           "avgDigital": 95,
           "avgFreshness": 100,
@@ -640,20 +661,8 @@
         },
         {
           "avgDigital": 48,
-          "avgFreshness": 100,
+          "avgFreshness": 91,
           "bank": "شبکه بانکی عامل (مسکن، تجارت، صادرات، ملت، پست‌بانک)",
-          "bankId": "cbi",
-          "highConfidence": 1,
-          "regulatory": 1,
-          "stale": 0,
-          "tone": "good",
-          "total": 1,
-          "transparencyScore": 90
-        },
-        {
-          "avgDigital": 35,
-          "avgFreshness": 100,
-          "bank": "کمیته امداد امام خمینی (از طریق شبکه بانکی)",
           "bankId": "cbi",
           "highConfidence": 1,
           "regulatory": 1,
@@ -663,20 +672,8 @@
           "transparencyScore": 87
         },
         {
-          "avgDigital": 32,
-          "avgFreshness": 100,
-          "bank": "شبکه بانکی عامل (ملی، سپه، کشاورزی، صادرات، تجارت، ملت، رفاه، پارسیان)",
-          "bankId": "cbi",
-          "highConfidence": 1,
-          "regulatory": 1,
-          "stale": 0,
-          "tone": "good",
-          "total": 1,
-          "transparencyScore": 86
-        },
-        {
           "avgDigital": 99,
-          "avgFreshness": 55,
+          "avgFreshness": 51,
           "bank": "ویپاد",
           "bankId": "vipad",
           "highConfidence": 1,
@@ -684,7 +681,7 @@
           "stale": 0,
           "tone": "good",
           "total": 1,
-          "transparencyScore": 86
+          "transparencyScore": 85
         },
         {
           "avgDigital": 96,
@@ -696,6 +693,30 @@
           "stale": 0,
           "tone": "good",
           "total": 2,
+          "transparencyScore": 84
+        },
+        {
+          "avgDigital": 35,
+          "avgFreshness": 91,
+          "bank": "کمیته امداد امام خمینی (از طریق شبکه بانکی)",
+          "bankId": "cbi",
+          "highConfidence": 1,
+          "regulatory": 1,
+          "stale": 0,
+          "tone": "good",
+          "total": 1,
+          "transparencyScore": 84
+        },
+        {
+          "avgDigital": 32,
+          "avgFreshness": 91,
+          "bank": "شبکه بانکی عامل (ملی، سپه، کشاورزی، صادرات، تجارت، ملت، رفاه، پارسیان)",
+          "bankId": "cbi",
+          "highConfidence": 1,
+          "regulatory": 1,
+          "stale": 0,
+          "tone": "good",
+          "total": 1,
           "transparencyScore": 84
         },
         {
@@ -712,7 +733,7 @@
         },
         {
           "avgDigital": 97,
-          "avgFreshness": 46,
+          "avgFreshness": 43,
           "bank": "ازکی‌وام",
           "bankId": "azkivam",
           "highConfidence": 1,
@@ -720,7 +741,7 @@
           "stale": 0,
           "tone": "good",
           "total": 1,
-          "transparencyScore": 83
+          "transparencyScore": 82
         },
         {
           "avgDigital": 92,
@@ -735,18 +756,6 @@
           "transparencyScore": 78
         },
         {
-          "avgDigital": 68,
-          "avgFreshness": 57,
-          "bank": "شبکه بانکی (ثبت‌نام: بانک مرکزی)",
-          "bankId": "cbi",
-          "highConfidence": 4,
-          "regulatory": 5,
-          "stale": 0,
-          "tone": "warn",
-          "total": 5,
-          "transparencyScore": 75
-        },
-        {
           "avgDigital": 88,
           "avgFreshness": 100,
           "bank": "بانک پارسیان / تأمین سرمایه لوتوس پارسیان",
@@ -759,8 +768,20 @@
           "transparencyScore": 75
         },
         {
+          "avgDigital": 68,
+          "avgFreshness": 52,
+          "bank": "شبکه بانکی (ثبت‌نام: بانک مرکزی)",
+          "bankId": "cbi",
+          "highConfidence": 4,
+          "regulatory": 5,
+          "stale": 0,
+          "tone": "warn",
+          "total": 5,
+          "transparencyScore": 73
+        },
+        {
           "avgDigital": 83,
-          "avgFreshness": 46,
+          "avgFreshness": 43,
           "bank": "شبکه بانکی",
           "bankId": "cbi",
           "highConfidence": 3,
@@ -768,7 +789,7 @@
           "stale": 0,
           "tone": "warn",
           "total": 4,
-          "transparencyScore": 73
+          "transparencyScore": 72
         },
         {
           "avgDigital": 95,
@@ -780,18 +801,6 @@
           "stale": 0,
           "tone": "warn",
           "total": 1,
-          "transparencyScore": 69
-        },
-        {
-          "avgDigital": 95,
-          "avgFreshness": 100,
-          "bank": "سبدگردان آرمان آتی",
-          "bankId": "arman-ati",
-          "highConfidence": 0,
-          "regulatory": 2,
-          "stale": 0,
-          "tone": "warn",
-          "total": 2,
           "transparencyScore": 69
         },
         {
@@ -831,7 +840,7 @@
           "transparencyScore": 69
         }
       ],
-      "totalBanks": 117
+      "totalBanks": 115
     },
     "version": 2
   }
