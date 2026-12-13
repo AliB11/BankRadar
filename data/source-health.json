@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-12T19:18:01.271Z",
-  "lastRun": "2026-12-12T19:17:17.190Z",
-  "lastRunMode": "weekly-sync",
+  "generatedAt": "2026-12-13T18:07:37.994Z",
+  "lastRun": "2026-12-13T18:07:37.882Z",
+  "lastRunMode": "full",
   "counts": {
     "credit": 166,
     "deposits": 66,
     "funds": 109,
-    "loans": 432,
+    "loans": 433,
     "loyalty": 14,
-    "total": 787
+    "total": 788
   },
   "freshness": {
-    "d7": 470,
-    "d30": 11,
+    "d7": 450,
+    "d30": 32,
     "d90": 149,
     "older": 151,
     "unknown": 6,
-    "total": 787,
-    "medianDays": 5
+    "total": 788,
+    "medianDays": 6
   },
   "categoryFreshness": {
     "deposits": {
@@ -37,9 +37,9 @@
       "unknown": 1
     },
     "loans": {
-      "total": 432,
-      "fresh": 273,
-      "recent": 5,
+      "total": 433,
+      "fresh": 253,
+      "recent": 26,
       "aging": 85,
       "stale": 69,
       "unknown": 0
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositShort3m",
@@ -177,10 +177,10 @@
     {
       "key": "interbankRate",
       "label": "نرخ سود بازار بین‌بانکی",
-      "value": 33.79,
+      "value": 33.91,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "loanRateCeiling",
@@ -212,7 +212,7 @@
       "value": 32,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     }
   ],
   "sources": [
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 192
+      "parsed": 148
     },
     {
       "name": "bank-sites",
@@ -229,12 +229,14 @@
       "reached": 5,
       "targets": 24,
       "trustworthy": 0,
+      "viaFallback": 0,
       "empty": 5
     },
     {
       "name": "macro-indicators",
       "status": "ok",
-      "ok": true
+      "ok": true,
+      "sourcesOk": 3
     },
     {
       "name": "dgshahr.com",
@@ -247,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-12",
+      "observedAt": "2026-12-13",
       "parsed": 0
     },
     {
@@ -269,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-12T18:40:31.442Z",
+    "generatedAt": "2026-12-13T18:07:37.773Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
