@@ -9,28 +9,28 @@
     "total": 788
   },
   "freshness": {
-    "d30": 32,
-    "d7": 450,
-    "d90": 149,
-    "medianDays": 6,
-    "older": 151,
+    "d30": 51,
+    "d7": 431,
+    "d90": 132,
+    "medianDays": 7,
+    "older": 168,
     "total": 788,
     "unknown": 6
   },
-  "lastRun": "2026-12-13T18:07:37.882Z",
-  "lastRunDurationMs": 180429,
+  "lastRun": "2026-12-14T19:47:21.315Z",
+  "lastRunDurationMs": 163375,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-13T18:04:37.453Z",
+  "productsGeneratedAt": "2026-12-14T19:44:37.940Z",
   "sources": [
     {
       "attempted": 150,
       "discovered": 633,
       "failures": 1,
       "fresh": 120,
-      "ms": 22671,
+      "ms": 23916,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 148,
+      "parsed": 149,
       "rotated": 30
     },
     {
@@ -186,7 +186,7 @@
         }
       ],
       "empty": 5,
-      "ms": 118588,
+      "ms": 118059,
       "name": "bank-sites",
       "ok": true,
       "reachable": 0,
@@ -203,7 +203,7 @@
           "url": "https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index"
         }
       ],
-      "ms": 24551,
+      "ms": 6906,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -215,16 +215,11 @@
         "rows": 38
       },
       "sourcesOk": 3,
-      "touched": [
-        "interbankRate: 33.79 → 33.91 (1405/09/19)",
-        "repoFloorRate: 32 → 32 (1405/09/19)",
-        "corridorCeilingRate: 34 → 34 (1405/09/19)",
-        "depositFacilityRate: 26 → 26 (1405/09/19)"
-      ]
+      "touched": []
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 2889,
+      "ms": 2517,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -232,9 +227,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1840,
+      "ms": 1510,
       "name": "finai.ir",
-      "observedAt": "2026-12-13",
+      "observedAt": "2026-12-14",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -243,12 +238,12 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 3357,
+      "ms": 3279,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 372190,
+        "bytes": 372336,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -261,7 +256,7 @@
     {
       "matched": 6,
       "mismatched": 0,
-      "ms": 6383,
+      "ms": 7068,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -269,7 +264,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-13T18:07:31.390Z",
+          "observedAt": "2026-12-14T19:47:14.158Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -278,7 +273,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-13T18:07:32.263Z",
+          "observedAt": "2026-12-14T19:47:15.214Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -287,7 +282,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-13T18:07:36.145Z",
+          "observedAt": "2026-12-14T19:47:19.521Z",
           "ok": true,
           "values": 6,
           "via": "direct"
