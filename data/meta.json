@@ -9,38 +9,37 @@
     "total": 788
   },
   "freshness": {
-    "d30": 51,
-    "d7": 431,
-    "d90": 132,
-    "medianDays": 7,
-    "older": 168,
+    "d30": 94,
+    "d7": 388,
+    "d90": 123,
+    "medianDays": 8,
+    "older": 177,
     "total": 788,
     "unknown": 6
   },
-  "lastRun": "2026-12-14T19:47:21.315Z",
-  "lastRunDurationMs": 163375,
+  "lastRun": "2026-12-15T23:33:30.177Z",
+  "lastRunDurationMs": 177223,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-14T19:44:37.940Z",
+  "productsGeneratedAt": "2026-12-15T23:30:32.954Z",
   "sources": [
     {
       "attempted": 150,
       "discovered": 633,
       "failures": 1,
       "fresh": 120,
-      "ms": 23916,
+      "ms": 39326,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 149,
+      "parsed": 147,
       "rotated": 30
     },
     {
       "detail": [
         {
-          "empty": true,
+          "error": "همهٔ مسیرهای «https://www.cbi.ir/PolicyRates/policyrates_fa.aspx» بسته بود — direct: شبکه در دسترس نبود — https://www.cbi.ir/PolicyRates/policyrates_fa.aspx | w",
           "id": "cbi-policy-rates",
           "ok": false,
-          "url": "https://www.cbi.ir/PolicyRates/policyrates_fa.aspx",
-          "via": "direct"
+          "url": "https://www.cbi.ir/PolicyRates/policyrates_fa.aspx"
         },
         {
           "error": "همهٔ مسیرهای «https://bmi.ir/fa/deposit» بسته بود — direct: شبکه در دسترس نبود — https://bmi.ir/fa/deposit | mirror: شبکه در دسترس نبود — https://bank-melli.ir/",
@@ -185,12 +184,12 @@
           "url": "https://tobank.ir/"
         }
       ],
-      "empty": 5,
-      "ms": 118059,
+      "empty": 4,
+      "ms": 115159,
       "name": "bank-sites",
       "ok": true,
       "reachable": 0,
-      "reached": 5,
+      "reached": 4,
       "targets": 24,
       "viaFallback": 0
     },
@@ -203,7 +202,7 @@
           "url": "https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index"
         }
       ],
-      "ms": 6906,
+      "ms": 8133,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -219,7 +218,7 @@
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 2517,
+      "ms": 1507,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -227,9 +226,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1510,
+      "ms": 1899,
       "name": "finai.ir",
-      "observedAt": "2026-12-14",
+      "observedAt": "2026-12-15",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -238,12 +237,12 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 3279,
+      "ms": 3445,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 372336,
+        "bytes": 372352,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -256,7 +255,7 @@
     {
       "matched": 6,
       "mismatched": 0,
-      "ms": 7068,
+      "ms": 7502,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -264,7 +263,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-14T19:47:14.158Z",
+          "observedAt": "2026-12-15T23:33:22.596Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -273,7 +272,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-14T19:47:15.214Z",
+          "observedAt": "2026-12-15T23:33:23.490Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -282,7 +281,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-14T19:47:19.521Z",
+          "observedAt": "2026-12-15T23:33:28.002Z",
           "ok": true,
           "values": 6,
           "via": "direct"

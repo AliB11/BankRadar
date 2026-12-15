@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T19:47:21.427Z",
-  "lastRun": "2026-12-14T19:47:21.315Z",
+  "generatedAt": "2026-12-15T23:33:30.274Z",
+  "lastRun": "2026-12-15T23:33:30.177Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 166,
@@ -11,37 +11,37 @@
     "total": 788
   },
   "freshness": {
-    "d7": 431,
-    "d30": 51,
-    "d90": 132,
-    "older": 168,
+    "d7": 388,
+    "d30": 94,
+    "d90": 123,
+    "older": 177,
     "unknown": 6,
     "total": 788,
-    "medianDays": 7
+    "medianDays": 8
   },
   "categoryFreshness": {
     "deposits": {
       "total": 66,
       "fresh": 0,
       "recent": 8,
-      "aging": 9,
-      "stale": 44,
+      "aging": 7,
+      "stale": 46,
       "unknown": 5
     },
     "credit": {
       "total": 166,
-      "fresh": 85,
-      "recent": 16,
-      "aging": 29,
-      "stale": 35,
+      "fresh": 92,
+      "recent": 9,
+      "aging": 28,
+      "stale": 36,
       "unknown": 1
     },
     "loans": {
       "total": 433,
-      "fresh": 252,
-      "recent": 27,
-      "aging": 80,
-      "stale": 74,
+      "fresh": 202,
+      "recent": 77,
+      "aging": 74,
+      "stale": 80,
       "unknown": 0
     },
     "loyalty": {
@@ -220,17 +220,17 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 149
+      "parsed": 147
     },
     {
       "name": "bank-sites",
       "status": "down",
       "ok": true,
-      "reached": 5,
+      "reached": 4,
       "targets": 24,
       "trustworthy": 0,
       "viaFallback": 0,
-      "empty": 5
+      "empty": 4
     },
     {
       "name": "macro-indicators",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-14",
+      "observedAt": "2026-12-15",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-14T19:47:21.226Z",
+    "generatedAt": "2026-12-15T23:33:30.098Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
