@@ -1,45 +1,46 @@
 {
-  "autoDiscovered": 701,
+  "autoDiscovered": 702,
   "counts": {
     "credit": 166,
     "deposits": 66,
     "funds": 109,
-    "loans": 433,
+    "loans": 434,
     "loyalty": 14,
-    "total": 788
+    "total": 789
   },
   "freshness": {
-    "d30": 94,
-    "d7": 388,
+    "d30": 79,
+    "d7": 404,
     "d90": 123,
-    "medianDays": 8,
+    "medianDays": 7,
     "older": 177,
-    "total": 788,
+    "total": 789,
     "unknown": 6
   },
-  "lastRun": "2026-12-15T23:33:30.177Z",
-  "lastRunDurationMs": 177223,
+  "lastRun": "2026-12-16T14:41:54.071Z",
+  "lastRunDurationMs": 170273,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-15T23:30:32.954Z",
+  "productsGeneratedAt": "2026-12-16T14:39:03.798Z",
   "sources": [
     {
       "attempted": 150,
-      "discovered": 633,
+      "discovered": 634,
       "failures": 1,
       "fresh": 120,
-      "ms": 39326,
+      "ms": 27328,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 147,
+      "parsed": 149,
       "rotated": 30
     },
     {
       "detail": [
         {
-          "error": "همهٔ مسیرهای «https://www.cbi.ir/PolicyRates/policyrates_fa.aspx» بسته بود — direct: شبکه در دسترس نبود — https://www.cbi.ir/PolicyRates/policyrates_fa.aspx | w",
+          "empty": true,
           "id": "cbi-policy-rates",
           "ok": false,
-          "url": "https://www.cbi.ir/PolicyRates/policyrates_fa.aspx"
+          "url": "https://www.cbi.ir/PolicyRates/policyrates_fa.aspx",
+          "via": "direct"
         },
         {
           "error": "همهٔ مسیرهای «https://bmi.ir/fa/deposit» بسته بود — direct: شبکه در دسترس نبود — https://bmi.ir/fa/deposit | mirror: شبکه در دسترس نبود — https://bank-melli.ir/",
@@ -184,12 +185,12 @@
           "url": "https://tobank.ir/"
         }
       ],
-      "empty": 4,
-      "ms": 115159,
+      "empty": 5,
+      "ms": 117795,
       "name": "bank-sites",
       "ok": true,
       "reachable": 0,
-      "reached": 4,
+      "reached": 5,
       "targets": 24,
       "viaFallback": 0
     },
@@ -202,7 +203,7 @@
           "url": "https://www.amar.org.ir/english/Statistics-by-Topic/Consumer-Price-Index"
         }
       ],
-      "ms": 8133,
+      "ms": 10685,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -218,7 +219,7 @@
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 1507,
+      "ms": 2213,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -226,9 +227,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1899,
+      "ms": 1849,
       "name": "finai.ir",
-      "observedAt": "2026-12-15",
+      "observedAt": "2026-12-16",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -237,12 +238,12 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 3445,
+      "ms": 3599,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 372352,
+        "bytes": 372353,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -255,7 +256,7 @@
     {
       "matched": 6,
       "mismatched": 0,
-      "ms": 7502,
+      "ms": 6402,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -263,7 +264,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-15T23:33:22.596Z",
+          "observedAt": "2026-12-16T14:41:47.602Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -272,7 +273,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-15T23:33:23.490Z",
+          "observedAt": "2026-12-16T14:41:48.446Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -281,7 +282,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-15T23:33:28.002Z",
+          "observedAt": "2026-12-16T14:41:52.092Z",
           "ok": true,
           "values": 6,
           "via": "direct"
