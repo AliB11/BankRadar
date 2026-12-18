@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:14:17.266Z",
-  "lastRun": "2026-12-17T10:14:17.146Z",
+  "generatedAt": "2026-12-18T09:55:37.338Z",
+  "lastRun": "2026-12-18T09:55:37.252Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 166,
@@ -11,8 +11,8 @@
     "total": 789
   },
   "freshness": {
-    "d7": 412,
-    "d30": 71,
+    "d7": 419,
+    "d30": 64,
     "d90": 123,
     "older": 177,
     "unknown": 6,
@@ -30,16 +30,16 @@
     },
     "credit": {
       "total": 166,
-      "fresh": 96,
-      "recent": 5,
+      "fresh": 97,
+      "recent": 4,
       "aging": 28,
       "stale": 36,
       "unknown": 1
     },
     "loans": {
       "total": 434,
-      "fresh": 222,
-      "recent": 58,
+      "fresh": 228,
+      "recent": 52,
       "aging": 74,
       "stale": 80,
       "unknown": 0
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositShort3m",
@@ -180,7 +180,7 @@
       "value": 33.91,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "loanRateCeiling",
@@ -212,7 +212,7 @@
       "value": 32,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     }
   ],
   "sources": [
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 148
+      "parsed": 135
     },
     {
       "name": "bank-sites",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-17",
+      "observedAt": "2026-12-18",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-17T10:14:17.016Z",
+    "generatedAt": "2026-12-18T09:55:37.191Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
