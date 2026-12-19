@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-19T09:30:58.369Z",
-  "lastRun": "2026-12-19T09:30:58.237Z",
-  "lastRunMode": "full",
+  "generatedAt": "2026-12-19T09:55:24.068Z",
+  "lastRun": "2026-12-19T09:54:35.890Z",
+  "lastRunMode": "weekly-sync",
   "counts": {
     "credit": 166,
     "deposits": 66,
     "funds": 109,
-    "loans": 434,
+    "loans": 446,
     "loyalty": 14,
-    "total": 789
+    "total": 801
   },
   "freshness": {
-    "d7": 437,
-    "d30": 46,
+    "d7": 479,
+    "d30": 16,
     "d90": 119,
     "older": 181,
     "unknown": 6,
-    "total": 789,
-    "medianDays": 7
+    "total": 801,
+    "medianDays": 6
   },
   "categoryFreshness": {
     "deposits": {
@@ -37,9 +37,9 @@
       "unknown": 1
     },
     "loans": {
-      "total": 434,
-      "fresh": 245,
-      "recent": 35,
+      "total": 446,
+      "fresh": 287,
+      "recent": 5,
       "aging": 70,
       "stale": 84,
       "unknown": 0
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 148
+      "parsed": 191
     },
     {
       "name": "bank-sites",
@@ -229,14 +229,12 @@
       "reached": 5,
       "targets": 24,
       "trustworthy": 0,
-      "viaFallback": 0,
       "empty": 5
     },
     {
       "name": "macro-indicators",
       "status": "ok",
-      "ok": true,
-      "sourcesOk": 3
+      "ok": true
     },
     {
       "name": "dgshahr.com",
@@ -281,9 +279,9 @@
   },
   "linkHealth": {
     "total": 28,
-    "ok": 18,
-    "dead": 10,
-    "healthPercent": 64
+    "ok": 17,
+    "dead": 11,
+    "healthPercent": 61
   },
   "verdict": {
     "dataFresh": true,

@@ -1,16 +1,16 @@
 {
-  "autoDiscovered": 702,
+  "autoDiscovered": 714,
   "counts": {
     "credit": 166,
     "deposits": 66,
     "funds": 109,
-    "loans": 434,
+    "loans": 446,
     "loyalty": 14,
-    "total": 789
+    "total": 801
   },
   "disclaimer": "هر رکورد دارای منبع و تاریخ کنترل است. نرخ‌های سود تابع مصوبات شورای پول و اعتبار و بخشنامه‌های بانک مرکزی است و بانک‌ها می‌توانند شرایط را تغییر دهند. پیش از اقدام، شرایط را از منبع رسمی بانک تأیید کنید.",
-  "generatedAt": "2026-12-19T09:28:08.651Z",
-  "generator": "tools/collect.mjs",
+  "generatedAt": "2026-12-19T09:51:10.069Z",
+  "generator": "tools/sync-weekly.mjs",
   "products": [
     {
       "amountLabel": "مبلغ دلخواه؛ بدون آستانه اعلامی",
@@ -1686,7 +1686,7 @@
       },
       "friction": 85,
       "id": "rade-704361",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1704,7 +1704,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-11",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — سپرده وینگر بانک اقتصاد نوین",
         "url": "https://www.rade.ir/bank-account-checking-account/704361-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d9%88%db%8c%d9%86%da%af%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%86%d9%88%db%8c%d9%86/"
@@ -1745,7 +1745,7 @@
       },
       "friction": 85,
       "id": "rade-705203",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1764,7 +1764,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-11",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — سپرده رفاه فردا بانک رفاه کارگران",
         "url": "https://www.rade.ir/bank-account-special-deposit/705203-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%b1%d9%81%d8%a7%d9%87-%d9%81%d8%b1%d8%af%d8%a7-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -1805,7 +1805,7 @@
       },
       "friction": 85,
       "id": "rade-705678",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1824,7 +1824,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-11",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — سپرده بلندمدت دومینو بانک خاورمیانه",
         "url": "https://www.rade.ir/bank-account-time-deposit/705678-%d8%b3%d9%be%d8%b1%d8%af%d9%87-%d8%a8%d9%84%d9%86%d8%af%d9%85%d8%af%d8%aa-%d8%af%d9%88%d9%85%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%ae%d8%a7%d9%88%d8%b1%d9%85%db%8c%d8%a7%d9%86%d9%87/"
@@ -1865,7 +1865,7 @@
       },
       "friction": 85,
       "id": "rade-707739",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1884,7 +1884,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-11",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح سرمایه‌گذاری رستا ویپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/bank-account-special-deposit/707739-%d8%b7%d8%b1%d8%ad-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%b1%d8%b3%d8%aa%d8%a7-%d9%88%db%8c%d9%be%d8%a7%d8%af/"
@@ -1925,7 +1925,7 @@
       },
       "friction": 85,
       "id": "rade-707740",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-11-01",
       "lastVerified": "2026-10-16",
       "maxAmount": null,
@@ -1944,7 +1944,7 @@
       "regulatory": false,
       "requirements": [],
       "source": {
-        "checked": "2026-12-11",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح سرمایه‌گذاری بیست+ ویپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/bank-account-special-deposit/707740-%d8%b7%d8%b1%d8%ad-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a8%db%8c%d8%b3%d8%aa-%d9%88%db%8c%d9%be%d8%a7%d8%af/"
@@ -4016,7 +4016,7 @@
       },
       "friction": 72,
       "id": "rade-704666",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 10000000,
       "minAmount": 1000000,
@@ -4033,7 +4033,7 @@
         "قسط تقریبی: ۲,۶۲۰,۹۲۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام زیپاد بانک پاسارگاد",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/704666-%d9%88%d8%a7%d9%85-%d8%b2%db%8c%d9%be%d8%a7%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7%d8%b1%da%af%d8%a7%d8%af/"
@@ -4293,7 +4293,7 @@
       },
       "friction": 72,
       "id": "rade-704681",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -4310,7 +4310,7 @@
         "قسط تقریبی: ۵,۰۹۵,۸۳۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام کارگزاری‌های بانک گردشگری",
         "url": "https://www.rade.ir/loan-instant-loan/704681-%d9%88%d8%a7%d9%85-%da%a9%d8%a7%d8%b1%da%af%d8%b2%d8%a7%d8%b1%db%8c%d9%87%d8%a7%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -4348,7 +4348,7 @@
       },
       "friction": 72,
       "id": "rade-704683",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -4364,7 +4364,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام پی‌نو بانک تجارت",
         "url": "https://www.rade.ir/loan-instant-loan/704683-%d9%88%d8%a7%d9%85-%d9%be%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -4402,7 +4402,7 @@
       },
       "friction": 72,
       "id": "rade-704687",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": 1000000,
@@ -4419,7 +4419,7 @@
         "قسط تقریبی: ۵۰,۰۸۳,۳۳۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وامینو اعتباری بانکینو بانک خاورمیانه",
         "url": "https://www.rade.ir/loan-instant-loan/704687-%d9%88%d8%a7%d9%85%db%8c%d9%86%d9%88-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d9%86%da%a9%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%ae%d8%a7%d9%88%d8%b1%d9%85%db%8c%d8%a7%d9%86/"
@@ -4623,7 +4623,7 @@
       },
       "friction": 50,
       "id": "rade-704698",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": null,
@@ -4640,7 +4640,7 @@
         "قسط تقریبی: ۱۲,۸۲۰,۵۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام فوری جنگ تحمیلی بانک ایران زمین",
         "url": "https://www.rade.ir/loan-instant-loan/704698-%d9%88%d8%a7%d9%85-%d9%81%d9%88%d8%b1%db%8c-%d8%ac%d9%86%da%af-%d8%aa%d8%ad%d9%85%db%8c%d9%84%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b2%d9%85%db%8c%d9%86/"
@@ -4844,7 +4844,7 @@
       },
       "friction": 50,
       "id": "rade-704704",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": 10000000,
@@ -4861,7 +4861,7 @@
         "قسط تقریبی: ۸,۴۵۷,۱۴۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح فرصت بانک ایران و ونزوئلا",
         "url": "https://www.rade.ir/loan-instant-loan/704704-%d8%b7%d8%b1%d8%ad-%d9%81%d8%b1%d8%b5%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%88%d9%86%d8%b2%d9%88%d8%a6%d9%84%d8%a7/"
@@ -4899,7 +4899,7 @@
       },
       "friction": 72,
       "id": "rade-704711",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -4916,7 +4916,7 @@
         "قسط تقریبی: ۶۹,۲۳۸,۳۹۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام سرمایه‌یار بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-instant-loan/704711-%d9%88%d8%a7%d9%85-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%db%8c%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -5504,7 +5504,7 @@
       },
       "friction": 72,
       "id": "rade-704752",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -5521,7 +5521,7 @@
         "قسط تقریبی: ۲۵,۶۹۲,۸۲۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام نفتا بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-instant-loan/704752-%d9%88%d8%a7%d9%85-%d9%86%d9%81%d8%aa%d8%a7-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -6110,7 +6110,7 @@
       },
       "friction": 50,
       "id": "rade-704805",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -6127,7 +6127,7 @@
         "قسط تقریبی: ۱۱,۶۱۲,۹۱۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح صبا بانک کارآفرین",
         "url": "https://www.rade.ir/loan-instant-loan/704805-%d8%b7%d8%b1%d8%ad-%d8%b5%d8%a8%d8%a7-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86/"
@@ -6275,7 +6275,7 @@
       },
       "friction": 72,
       "id": "rade-704827",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 180000000,
       "minAmount": null,
@@ -6292,7 +6292,7 @@
         "قسط تقریبی: ۳,۳۱۴,۹۷۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح فوری بانک تجارت",
         "url": "https://www.rade.ir/loan-instant-loan/704827-%d8%b7%d8%b1%d8%ad-%d9%81%d9%88%d8%b1%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -7210,7 +7210,7 @@
       },
       "friction": 72,
       "id": "rade-704885",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -7227,7 +7227,7 @@
         "قسط تقریبی: ۲۷,۵۰۳,۹۹۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح دو سر سود بانک گردشگری",
         "url": "https://www.rade.ir/loan-instant-loan/704885-%d8%b7%d8%b1%d8%ad-%d8%af%d9%88-%d8%b3%d8%b1-%d8%b3%d9%88%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -7265,7 +7265,7 @@
       },
       "friction": 50,
       "id": "rade-704886",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -7282,7 +7282,7 @@
         "قسط تقریبی: ۷,۷۴۱,۹۹۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام با جواز کسب بانک سینا",
         "url": "https://www.rade.ir/loan-instant-loan/704886-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%ac%d9%88%d8%a7%d8%b2-%da%a9%d8%b3%d8%a8-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
@@ -7320,7 +7320,7 @@
       },
       "friction": 72,
       "id": "rade-704890",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -7337,7 +7337,7 @@
         "قسط تقریبی: ۸,۸۱۲,۵۰۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح همراه بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-instant-loan/704890-%d8%b7%d8%b1%d8%ad-%d9%87%d9%85%d8%b1%d8%a7%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%b9%d8%a7%d9%88%d9%86/"
@@ -9574,7 +9574,7 @@
       },
       "friction": 72,
       "id": "rade-705218",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-07-02",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -9592,7 +9592,7 @@
         "قسط تقریبی: ۱۵,۴۸۳,۸۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام طرح جاری اعتبار",
         "url": "https://www.rade.ir/loan-goods-loan/705218-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%ac%d8%a7%d8%b1%db%8c-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c/"
@@ -9910,7 +9910,7 @@
       },
       "friction": 50,
       "id": "rade-705857",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-09-15",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -9928,7 +9928,7 @@
         "قسط تقریبی: ۷,۷۴۱,۹۴۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — تسهیلات کارت اعتباری توبانک بانک گردشگری",
         "url": "https://www.rade.ir/loan-goods-loan/705857-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%aa%d9%88%d8%a8%d8%a7%d9%86%da%a9-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4/"
@@ -10134,7 +10134,7 @@
       },
       "friction": 72,
       "id": "rade-706689",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 100000000,
@@ -10152,7 +10152,7 @@
         "قسط تقریبی: ۹,۴۰۷,۶۳۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-13",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — تسهیلات اعتباری ایرانسل (بانک ملت)",
         "url": "https://www.rade.ir/loan-goods-loan/706689-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%d8%b3%d9%84-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%d8%aa/"
@@ -10190,7 +10190,7 @@
       },
       "friction": 72,
       "id": "rade-706711",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 20000000,
@@ -10208,7 +10208,7 @@
         "قسط تقریبی: ۵,۰۴۱,۷۳۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-13",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح رفاه کار بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-goods-loan/706711-%d8%b7%d8%b1%d8%ad-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -10246,7 +10246,7 @@
       },
       "friction": 72,
       "id": "rade-706733",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-05-03",
       "lastVerified": "2026-10-16",
       "maxAmount": 50000000,
@@ -10264,7 +10264,7 @@
         "قسط تقریبی: ۴,۷۰۳,۸۱۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-13",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام طرح فرهنگ‌کارت بانک ملت",
         "url": "https://www.rade.ir/loan-goods-loan/706733-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d9%81%d8%b1%d9%87%d9%86%da%af%da%a9%d8%a7%d8%b1%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%d8%aa/"
@@ -10475,7 +10475,7 @@
       },
       "friction": 72,
       "id": "rade-707237",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -10493,7 +10493,7 @@
         "قسط تقریبی: ۴۳,۰۳۳,۲۱۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام خرید موتورسیکلت بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-goods-loan/707237-%d9%88%d8%a7%d9%85-%d8%ae%d8%b1%db%8c%d8%af-%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -10531,7 +10531,7 @@
       },
       "friction": 50,
       "id": "rade-707412",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 400000000,
@@ -10549,7 +10549,7 @@
         "قسط تقریبی: ۱۵,۴۸۳,۸۸۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح تسهیلاتی سرو بانک کارآفرین",
         "url": "https://www.rade.ir/loan-instant-loan/707412-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%b3%d8%b1%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86/"
@@ -10587,7 +10587,7 @@
       },
       "friction": 72,
       "id": "rade-707590",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -10605,7 +10605,7 @@
         "قسط تقریبی: ۱۰,۴۷۴,۶۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام رفاه پی بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-goods-loan/707590-%d9%88%d8%a7%d9%85-%d8%b1%d9%81%d8%a7%d9%87%d9%be%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -10643,7 +10643,7 @@
       },
       "friction": 50,
       "id": "rade-707693",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -10661,7 +10661,7 @@
         "قسط تقریبی: ۱۵,۷۱۱,۹۹۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — کارت اعتباری لِن‌کارت بانک ایران و ونزوئلا",
         "url": "https://www.rade.ir/loan-goods-loan/707693-%da%a9%d8%a7%d8%b1%d8%aa-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d9%84%d9%90%d9%86%da%a9%d8%a7%d8%b1%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%88-%d9%88%d9%86/"
@@ -10699,7 +10699,7 @@
       },
       "friction": 72,
       "id": "rade-707696",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-08-31",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -10717,7 +10717,7 @@
         "قسط تقریبی: ۱۸,۵۲۶,۹۰۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام به‌جا (بدون ضامن) بلوبانک",
         "url": "https://www.rade.ir/loan-no-guarantor-loans/707696-%d9%88%d8%a7%d9%85-%d8%a8%d9%87%d8%ac%d8%a7-%d8%a8%d8%af%d9%88%d9%86-%d8%b6%d8%a7%d9%85%d9%86-%d8%a8%d9%84%d9%88%d8%a8%d8%a7%d9%86%da%a9/"
@@ -14141,7 +14141,7 @@
       },
       "friction": 50,
       "id": "rade-704676",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-07-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 15000000000,
@@ -14159,7 +14159,7 @@
         "قسط تقریبی: ۴۸۰,۷۷۲,۰۷۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام پزشک‌یار بانک دی",
         "url": "https://www.rade.ir/loan-cash-loan/704676-%d9%88%d8%a7%d9%85-%d9%be%d8%b2%d8%b4%da%a9%db%8c%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c/"
@@ -14459,6 +14459,61 @@
       ],
       "termLabel": "۹ ماه",
       "termMonths": 9
+    },
+    {
+      "amountLabel": "۲۵۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک مسکن",
+      "bankId": "maskan",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی, اعتبارسنجی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام تعمیر و بازسازی مناطق جنگ‌زده بانک مسکن",
+      "digital": 60,
+      "extra": {
+        "installment": 7047618,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 172857066,
+        "totalWithInterest": 422857066
+      },
+      "friction": 50,
+      "id": "rade-704692",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 250000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیر و بازسازی مناطق جنگ‌زده بانک مسکن",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی, اعتبارسنجی",
+        "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام",
+        "قسط تقریبی: ۷,۰۴۷,۶۱۸ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیر و بازسازی مناطق جنگ‌زده بانک مسکن",
+        "url": "https://www.rade.ir/loan-home-repair-loans/704692-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1-%d9%88-%d8%a8%d8%a7%d8%b2%d8%b3%d8%a7%d8%b2%db%8c-%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%ac%d9%86%da%af%d8%b2%d8%af%d9%87-%d8%a8%d8%a7%d9%86/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "مسکن"
+      ],
+      "termLabel": "۶۰ ماه",
+      "termMonths": 60
     },
     {
       "amountLabel": "۳۰۰ میلیون تومان",
@@ -15266,7 +15321,7 @@
       },
       "friction": 72,
       "id": "rade-704721",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -15282,7 +15337,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام شایان بانک سینا",
         "url": "https://www.rade.ir/loan-cash-loan/704721-%d9%88%d8%a7%d9%85-%d8%b4%d8%a7%db%8c%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
@@ -15320,7 +15375,7 @@
       },
       "friction": 50,
       "id": "rade-704723",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -15337,7 +15392,7 @@
         "قسط تقریبی: ۲۵,۵۴۴,۹۷۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام مهرگان بانک سینا",
         "url": "https://www.rade.ir/loan-cash-loan/704723-%d9%88%d8%a7%d9%85-%d9%85%d9%87%d8%b1%da%af%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
@@ -15375,7 +15430,7 @@
       },
       "friction": 50,
       "id": "rade-704726",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -15392,7 +15447,7 @@
         "قسط تقریبی: ۱۴,۰۹۵,۲۳۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام توان بانک مسکن",
         "url": "https://www.rade.ir/loan-cash-loan/704726-%d9%88%d8%a7%d9%85-%d8%aa%d9%88%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -15486,7 +15541,7 @@
       },
       "friction": 72,
       "id": "rade-704737",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -15503,7 +15558,7 @@
         "قسط تقریبی: ۵,۲۳۷,۳۳۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام بهان بانک ملت",
         "url": "https://www.rade.ir/loan-cash-loan/704737-%d9%88%d8%a7%d9%85-%d8%a8%d9%87%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%d8%aa/"
@@ -15541,7 +15596,7 @@
       },
       "friction": 72,
       "id": "rade-704738",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 1500000000,
       "minAmount": null,
@@ -15557,7 +15612,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام تامینو بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-cash-loan/704738-%d9%88%d8%a7%d9%85-%d8%aa%d8%a7%d9%85%db%8c%d9%86%d9%88-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -15872,7 +15927,7 @@
       },
       "friction": 72,
       "id": "rade-704749",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 750000000,
       "minAmount": null,
@@ -15889,7 +15944,7 @@
         "قسط تقریبی: ۴,۵۴۴,۸۵۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام مسکن ایثارگران بانک مسکن",
         "url": "https://www.rade.ir/loan-mortgage/704749-%d9%88%d8%a7%d9%85-%d9%85%d8%b3%da%a9%d9%86-%d8%a7%db%8c%d8%ab%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -16367,7 +16422,7 @@
       },
       "friction": 50,
       "id": "rade-704764",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": null,
@@ -16384,7 +16439,7 @@
         "قسط تقریبی: ۳,۷۷۶,۸۸۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام مسکن روستایی بانک مسکن",
         "url": "https://www.rade.ir/loan-mortgage/704764-%d9%88%d8%a7%d9%85-%d9%85%d8%b3%da%a9%d9%86-%d8%b1%d9%88%d8%b3%d8%aa%d8%a7%db%8c%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -16472,7 +16527,7 @@
       "digital": 60,
       "friction": 50,
       "id": "rade-704772",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 400000000,
       "minAmount": null,
@@ -18018,7 +18073,7 @@
       },
       "friction": 50,
       "id": "rade-704814",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 500000000,
       "minAmount": null,
@@ -18035,7 +18090,7 @@
         "قسط تقریبی: ۱۹,۳۵۴,۸۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح مروارید بانک ملی",
         "url": "https://www.rade.ir/loan-cash-loan/704814-%d8%b7%d8%b1%d8%ad-%d9%85%d8%b1%d9%88%d8%a7%d8%b1%db%8c%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -18073,7 +18128,7 @@
       },
       "friction": 72,
       "id": "rade-704816",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": null,
       "minAmount": null,
@@ -18089,7 +18144,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — تسهیلات مبتنی بر مراوده بانک پاسارگاد",
         "url": "https://www.rade.ir/loan-cash-loan/704816-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d9%85%d8%a8%d8%aa%d9%86%db%8c-%d8%a8%d8%b1-%d9%85%d8%b1%d8%a7%d9%88%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7%d8%b1%da%af%d8%a7%d8%af/"
@@ -18182,7 +18237,7 @@
       },
       "friction": 50,
       "id": "rade-704818",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -18199,7 +18254,7 @@
         "قسط تقریبی: ۴۷۰,۳۸۱,۶۰۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح تسهیلاتی تصنیف بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704818-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa%db%8c-%d8%aa%d8%b5%d9%86%db%8c%d9%81-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -18237,7 +18292,7 @@
       },
       "friction": 50,
       "id": "rade-704819",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -18254,7 +18309,7 @@
         "قسط تقریبی: ۱۱,۶۱۲,۹۱۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام ویژه گندم‌کاران بانک کشاورزی",
         "url": "https://www.rade.ir/loan-cash-loan/704819-%d9%88%d8%a7%d9%85-%d9%88%db%8c%da%98%d9%87-%da%af%d9%86%d8%af%d9%85%da%a9%d8%a7%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
@@ -18348,7 +18403,7 @@
       },
       "friction": 50,
       "id": "rade-704822",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -18365,7 +18420,7 @@
         "قسط تقریبی: ۱۰,۸۴۵,۷۱۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح ارغوان بانک سینا",
         "url": "https://www.rade.ir/loan-cash-loan/704822-%d8%b7%d8%b1%d8%ad-%d8%a7%d8%b1%d8%ba%d9%88%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
@@ -18403,7 +18458,7 @@
       },
       "friction": 50,
       "id": "rade-704823",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": 20000000,
@@ -18420,7 +18475,7 @@
         "قسط تقریبی: ۷,۷۸۲,۱۶۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح توسعه تابش بانک مسکن",
         "url": "https://www.rade.ir/loan-cash-loan/704823-%d8%b7%d8%b1%d8%ad-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%a7%d8%a8%d8%b4-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -18513,7 +18568,7 @@
       },
       "friction": 50,
       "id": "rade-704826",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -18530,7 +18585,7 @@
         "قسط تقریبی: ۶,۰۸۴,۳۸۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح قلک بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704826-%d8%b7%d8%b1%d8%ad-%d9%82%d9%84%da%a9-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -18568,7 +18623,7 @@
       },
       "friction": 50,
       "id": "rade-704828",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -18585,7 +18640,7 @@
         "قسط تقریبی: ۱۷,۹۵۷,۴۲۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح تسهیل بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704828-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%b3%d9%87%db%8c%d9%84-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -18623,7 +18678,7 @@
       },
       "friction": 50,
       "id": "rade-704829",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -18640,7 +18695,7 @@
         "قسط تقریبی: ۹۶,۰۲۵,۷۷۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح حامی بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704829-%d8%b7%d8%b1%d8%ad-%d8%ad%d8%a7%d9%85%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -19118,7 +19173,7 @@
       },
       "friction": 50,
       "id": "rade-704839",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -19135,7 +19190,7 @@
         "قسط تقریبی: ۸,۴۵۷,۱۴۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام با معدل حساب موسسه اعتباری ملل",
         "url": "https://www.rade.ir/loan-cash-loan/704839-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d9%85%d8%b9%d8%af%d9%84-%d8%ad%d8%b3%d8%a7%d8%a8-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d9%85%d9%84%d9%84/"
@@ -19173,7 +19228,7 @@
       },
       "friction": 50,
       "id": "rade-704840",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 2000000000,
       "minAmount": null,
@@ -19190,7 +19245,7 @@
         "قسط تقریبی: ۵۶,۴۱۶,۱۹۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — تسهیلات با دستگاه کارت خوان بانک ملی",
         "url": "https://www.rade.ir/loan-cash-loan/704840-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%d8%aa-%d8%ae%d9%88%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d9%84%db%8c/"
@@ -19228,7 +19283,7 @@
       },
       "friction": 50,
       "id": "rade-704841",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -19245,7 +19300,7 @@
         "قسط تقریبی: ۴,۲۴۹,۴۰۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح نرگس بانک سینا",
         "url": "https://www.rade.ir/loan-cash-loan/704841-%d8%b7%d8%b1%d8%ad-%d9%86%d8%b1%da%af%d8%b3-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
@@ -19448,7 +19503,7 @@
       },
       "friction": 50,
       "id": "rade-704846",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 160000000,
       "minAmount": null,
@@ -19465,7 +19520,7 @@
         "قسط تقریبی: ۳,۵۵۹,۱۱۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح تابش بانک مسکن",
         "url": "https://www.rade.ir/loan-cash-loan/704846-%d8%b7%d8%b1%d8%ad-%d8%aa%d8%a7%d8%a8%d8%b4-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -19503,7 +19558,7 @@
       },
       "friction": 50,
       "id": "rade-704863",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": null,
@@ -19520,7 +19575,7 @@
         "قسط تقریبی: ۵,۴۵۴,۵۴۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح پارسا بانک گردشگری",
         "url": "https://www.rade.ir/loan-cash-loan/704863-%d8%b7%d8%b1%d8%ad-%d9%be%d8%a7%d8%b1%d8%b3%d8%a7-%d8%a8%d8%a7%d9%86%da%a9-%da%af%d8%b1%d8%af%d8%b4%da%af%d8%b1%db%8c/"
@@ -19558,7 +19613,7 @@
       },
       "friction": 72,
       "id": "rade-704864",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": 20000000,
@@ -19575,7 +19630,7 @@
         "قسط تقریبی: ۱۹۳,۵۴۸,۶۰۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح کارآسان بانک سپه",
         "url": "https://www.rade.ir/loan-cash-loan/704864-%d8%b7%d8%b1%d8%ad-%da%a9%d8%a7%d8%b1%d8%a2%d8%b3%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87/"
@@ -19613,7 +19668,7 @@
       },
       "friction": 50,
       "id": "rade-704867",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 1000000000,
       "minAmount": null,
@@ -19630,7 +19685,7 @@
         "قسط تقریبی: ۳۸,۷۰۹,۷۲۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح صبای سپهر بانک صادرات",
         "url": "https://www.rade.ir/loan-cash-loan/704867-%d8%b7%d8%b1%d8%ad-%d8%b5%d8%a8%d8%a7%db%8c-%d8%b3%d9%be%d9%87%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa/"
@@ -19668,7 +19723,7 @@
       },
       "friction": 72,
       "id": "rade-704868",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 5000000000,
       "minAmount": null,
@@ -19685,7 +19740,7 @@
         "قسط تقریبی: ۱۹۳,۵۴۸,۶۰۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح ارزش سلامت بانک کارآفرین",
         "url": "https://www.rade.ir/loan-cash-loan/704868-%d8%b7%d8%b1%d8%ad-%d8%a7%d8%b1%d8%b2%d8%b4-%d8%b3%d9%84%d8%a7%d9%85%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86/"
@@ -19778,7 +19833,7 @@
       },
       "friction": 50,
       "id": "rade-704870",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 2000000000,
       "minAmount": null,
@@ -19795,7 +19850,7 @@
         "قسط تقریبی: ۷۷,۴۱۹,۴۴۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — تسهیلات با دستگاه کارتخوان بانک شهر",
         "url": "https://www.rade.ir/loan-cash-loan/704870-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%d8%aa%d8%ae%d9%88%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1/"
@@ -19833,7 +19888,7 @@
       },
       "friction": 50,
       "id": "rade-704871",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 300000000,
       "minAmount": 50000000,
@@ -19850,7 +19905,7 @@
         "قسط تقریبی: ۱۱,۶۱۲,۹۱۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — تسهیلات پویا شهر بانک شهر",
         "url": "https://www.rade.ir/loan-cash-loan/704871-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d9%be%d9%88%db%8c%d8%a7-%d8%b4%d9%87%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1/"
@@ -19888,7 +19943,7 @@
       },
       "friction": 50,
       "id": "rade-704872",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -19905,7 +19960,7 @@
         "قسط تقریبی: ۵,۰۷۸,۶۸۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح اعتباری ویژه بانک سینا",
         "url": "https://www.rade.ir/loan-cash-loan/704872-%d8%b7%d8%b1%d8%ad-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d9%88%db%8c%da%98%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
@@ -19993,7 +20048,7 @@
       "digital": 60,
       "friction": 50,
       "id": "rade-704874",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 50000000,
       "minAmount": null,
@@ -20048,7 +20103,7 @@
       },
       "friction": 50,
       "id": "rade-704875",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": null,
@@ -20065,7 +20120,7 @@
         "قسط تقریبی: ۶,۱۷۵,۴۱۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح پویا برتر بانک تجارت",
         "url": "https://www.rade.ir/loan-cash-loan/704875-%d8%b7%d8%b1%d8%ad-%d9%be%d9%88%db%8c%d8%a7-%d8%a8%d8%b1%d8%aa%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -20159,7 +20214,7 @@
       },
       "friction": 50,
       "id": "rade-704877",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 200000000,
       "minAmount": 8000000,
@@ -20176,7 +20231,7 @@
         "قسط تقریبی: ۶,۸۳۵,۵۲۶ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح میثاق 2 بانک صادرات ایران",
         "url": "https://www.rade.ir/loan-cash-loan/704877-%d8%b7%d8%b1%d8%ad-%d9%85%db%8c%d8%ab%d8%a7%d9%82-2-%d8%a8%d8%a7%d9%86%da%a9-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -20412,6 +20467,61 @@
       ],
       "termLabel": "۶ ماه",
       "termMonths": 6
+    },
+    {
+      "amountLabel": "۴۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک سپه",
+      "bankId": "sepah",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام جعاله بانک سپه",
+      "digital": 60,
+      "extra": {
+        "installment": 1282059,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 21538825,
+        "totalWithInterest": 61638825
+      },
+      "friction": 50,
+      "id": "rade-704887",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 40000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام جعاله بانک سپه",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی",
+        "هزینه جانبی: ۱۰۰ هزار تومان شامل: تشکیل پرونده و اعتبارسنجی",
+        "قسط تقریبی: ۱,۲۸۲,۰۵۹ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام جعاله بانک سپه",
+        "url": "https://www.rade.ir/loan-home-repair-loans/704887-%d9%88%d8%a7%d9%85-%d8%ac%d8%b9%d8%a7%d9%84%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "سپه"
+      ],
+      "termLabel": "۴۸ ماه",
+      "termMonths": 48
     },
     {
       "amountLabel": "۱ میلیارد تومان",
@@ -20743,6 +20853,61 @@
       ],
       "termLabel": "۳۶ ماه",
       "termMonths": 36
+    },
+    {
+      "amountLabel": "۲۰۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک رفاه کارگران",
+      "bankId": "refah",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن (جعاله) بانک رفاه کارگران",
+      "digital": 60,
+      "extra": {
+        "installment": 6410294,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 107694127,
+        "totalWithInterest": 6410294
+      },
+      "friction": 50,
+      "id": "rade-704901",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 200000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن (جعاله) بانک رفاه کارگران",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی",
+        "هزینه جانبی: ۱۰۰ هزار تومان شامل: تشکیل پرونده و اعتبار سنجی",
+        "قسط تقریبی: ۶,۴۱۰,۲۹۴ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن (جعاله) بانک رفاه کارگران",
+        "url": "https://www.rade.ir/loan-home-repair-loans/704901-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%ac%d8%b9%d8%a7%d9%84%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "رفاه کارگران"
+      ],
+      "termLabel": "۴۸ ماه",
+      "termMonths": 48
     },
     {
       "amountLabel": "۵۰ میلیون تومان",
@@ -22669,6 +22834,61 @@
       "termMonths": 84
     },
     {
+      "amountLabel": "۵۵۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک مسکن",
+      "bankId": "maskan",
+      "benefit": 50,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "سند ملکی",
+      "collateralKind": "mixed",
+      "confidence": "medium",
+      "desc": "وام بافت فرسوده بانک مسکن",
+      "digital": 60,
+      "extra": {
+        "installment": 13258284,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 245497012,
+        "totalWithInterest": 798252012
+      },
+      "friction": 72,
+      "id": "rade-704952",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 550000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام بافت فرسوده بانک مسکن",
+      "rate": 0,
+      "rateKind": "profit",
+      "rateKnown": false,
+      "rateLabel": "نامشخص",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: سند ملکی",
+        "هزینه جانبی: حداقل هزینه برای دریافت این وام ۱ میلیون شامل: تشکیل پرونده و حق کارشناسی ملک است. \r\n این هزینه بنابر سقف وام دریافتی متغیر است.",
+        "قسط تقریبی: ۱۳,۲۵۸,۲۸۴ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام بافت فرسوده بانک مسکن",
+        "url": "https://www.rade.ir/loan-home-repair-loans/704952-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7%d9%81%d8%aa-%d9%81%d8%b1%d8%b3%d9%88%d8%af%d9%87-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "مسکن"
+      ],
+      "termLabel": "۶۰ ماه",
+      "termMonths": 60
+    },
+    {
       "amountLabel": "۷۰۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -23955,7 +24175,7 @@
       },
       "friction": 72,
       "id": "rade-704985",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 100000000,
       "minAmount": null,
@@ -23972,7 +24192,7 @@
         "قسط تقریبی: ۲,۵۳۹,۳۴۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-11",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح 82 بانک مسکن",
         "url": "https://www.rade.ir/loan-mortgage/704985-%d8%b7%d8%b1%d8%ad-82-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
@@ -25528,6 +25748,61 @@
       "termMonths": 24
     },
     {
+      "amountLabel": "۲۰۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک اقتصاد نوین",
+      "bankId": "eghtesad-novin",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک اقتصاد نوین",
+      "digital": 60,
+      "extra": {
+        "installment": 7741944,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 78709995,
+        "totalWithInterest": 278769995
+      },
+      "friction": 50,
+      "id": "rade-705034",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 200000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک اقتصاد نوین",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی",
+        "هزینه جانبی: —",
+        "قسط تقریبی: ۷,۷۴۱,۹۴۴ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک اقتصاد نوین",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705034-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%86%d9%88%db%8c%d9%86/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "اقتصاد نوین"
+      ],
+      "termLabel": "۳۶ ماه",
+      "termMonths": 36
+    },
+    {
       "amountLabel": "۱۵۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -25798,6 +26073,61 @@
       "tags": [
         "وام نقدی",
         "گردشگری"
+      ],
+      "termLabel": "۳۶ ماه",
+      "termMonths": 36
+    },
+    {
+      "amountLabel": "۲۰۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک کارآفرین",
+      "bankId": "karafarin",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک کارآفرین",
+      "digital": 60,
+      "extra": {
+        "installment": 7741944,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 78709995,
+        "totalWithInterest": 279564995
+      },
+      "friction": 50,
+      "id": "rade-705041",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 200000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک کارآفرین",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی",
+        "هزینه جانبی: —",
+        "قسط تقریبی: ۷,۷۴۱,۹۴۴ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک کارآفرین",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705041-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "کارآفرین"
       ],
       "termLabel": "۳۶ ماه",
       "termMonths": 36
@@ -26295,6 +26625,61 @@
       ],
       "termLabel": "۳۶ ماه",
       "termMonths": 36
+    },
+    {
+      "amountLabel": "۱۶۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک مسکن",
+      "bankId": "maskan",
+      "benefit": 57,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "سند ملکی",
+      "collateralKind": "mixed",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک مسکن",
+      "digital": 60,
+      "extra": {
+        "installment": 4464631,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 107887873,
+        "totalWithInterest": 268737873
+      },
+      "friction": 72,
+      "id": "rade-705055",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 160000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک مسکن",
+      "rate": 22,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۲٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: سند ملکی",
+        "هزینه جانبی: ۸۶۰ هزار تومان شامل تشکیل پرونده، اعتبارسنجی، باطل کردن تمبر و حق کارشناسی",
+        "قسط تقریبی: ۴,۴۶۴,۶۳۱ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک مسکن",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705055-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b3%da%a9%d9%86/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "مسکن"
+      ],
+      "termLabel": "۶۰ ماه",
+      "termMonths": 60
     },
     {
       "amountLabel": "۵۰ میلیون تومان",
@@ -27885,6 +28270,61 @@
       "termMonths": 36
     },
     {
+      "amountLabel": "۴۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک سپه",
+      "bankId": "sepah",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک سپه",
+      "digital": 60,
+      "extra": {
+        "installment": 1282059,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 21538825,
+        "totalWithInterest": 61638825
+      },
+      "friction": 50,
+      "id": "rade-705109",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 40000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک سپه",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی",
+        "هزینه جانبی: ۱۰۰ هزار تومان شامل: تشکیل پرونده و اعتبارسنجی",
+        "قسط تقریبی: ۱,۲۸۲,۰۵۹ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک سپه",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705109-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d9%be%d9%87/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "سپه"
+      ],
+      "termLabel": "۴۸ ماه",
+      "termMonths": 48
+    },
+    {
       "amountLabel": "۱۵ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -28157,6 +28597,115 @@
       "termMonths": 60
     },
     {
+      "amountLabel": "۲۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک پاسارگاد",
+      "bankId": "pasargad",
+      "benefit": 65,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک پاسارگاد",
+      "digital": 60,
+      "extra": {
+        "installment": null,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": null,
+        "totalWithInterest": null
+      },
+      "friction": 50,
+      "id": "rade-705116",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 20000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک پاسارگاد",
+      "rate": 18,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۱۸٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی",
+        "هزینه جانبی: —"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک پاسارگاد",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705116-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b3%d8%a7%d8%b1%da%af%d8%a7%d8%af/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "پاسارگاد"
+      ],
+      "termLabel": "۳۶ ماه",
+      "termMonths": 36
+    },
+    {
+      "amountLabel": "۴۰۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک دی",
+      "bankId": "day",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "سند ملکی",
+      "collateralKind": "mixed",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک دی",
+      "digital": 60,
+      "extra": {
+        "installment": 12820589,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 215388254,
+        "totalWithInterest": 615448254
+      },
+      "friction": 72,
+      "id": "rade-705117",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 400000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک دی",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: سند ملکی",
+        "هزینه جانبی: —",
+        "قسط تقریبی: ۱۲,۸۲۰,۵۸۹ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک دی",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705117-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "دی"
+      ],
+      "termLabel": "۴۸ ماه",
+      "termMonths": 48
+    },
+    {
       "amountLabel": "متغیر",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -28264,6 +28813,61 @@
       ],
       "termLabel": "۳۶ ماه",
       "termMonths": 36
+    },
+    {
+      "amountLabel": "۱۵۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک شهر",
+      "bankId": "shahr",
+      "benefit": 65,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "ضامن رسمی",
+      "collateralKind": "guarantor",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک شهر",
+      "digital": 60,
+      "extra": {
+        "installment": 4406250,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 61499997,
+        "totalWithInterest": 206791000
+      },
+      "friction": 50,
+      "id": "rade-705126",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 150000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک شهر",
+      "rate": 18,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۱۸٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: ضامن رسمی",
+        "هزینه جانبی: —",
+        "قسط تقریبی: ۴,۴۰۶,۲۵۰ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک شهر",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705126-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "شهر"
+      ],
+      "termLabel": "۴۸ ماه",
+      "termMonths": 48
     },
     {
       "amountLabel": "۱ میلیارد تومان",
@@ -28430,6 +29034,61 @@
       "termMonths": 60
     },
     {
+      "amountLabel": "۳۰۰ میلیون تومان",
+      "audience": "متقاضیان تسهیلات بانکی",
+      "autoDiscovered": true,
+      "bank": "بانک سینا",
+      "bankId": "sina",
+      "benefit": 55,
+      "category": "loans",
+      "ceilingContingent": false,
+      "collateral": "سند ملکی",
+      "collateralKind": "mixed",
+      "confidence": "medium",
+      "desc": "وام تعمیرات مسکن بانک سینا",
+      "digital": 60,
+      "extra": {
+        "installment": 8457141,
+        "loanType": "وام تعمیرات مسکن",
+        "totalInterest": 207428480,
+        "totalWithInterest": 507483480
+      },
+      "friction": 72,
+      "id": "rade-705130",
+      "lastSeen": "2026-12-19",
+      "lastUpdated": null,
+      "maxAmount": 300000000,
+      "minAmount": null,
+      "multiPlan": false,
+      "product": "وام تعمیرات مسکن بانک سینا",
+      "rate": 23,
+      "rateKind": "profit",
+      "rateKnown": true,
+      "rateLabel": "سود ۲۳٪",
+      "regulatory": false,
+      "requirements": [
+        "ضمانت: سند ملکی",
+        "هزینه جانبی: ۱ میلیون و ۲۰۰ هزار تومان شامل: تشکیل پرونده و کارشناسی ملک",
+        "قسط تقریبی: ۸,۴۵۷,۱۴۱ تومان"
+      ],
+      "source": {
+        "checked": "2026-12-19",
+        "kind": "aggregator",
+        "title": "رده — وام تعمیرات مسکن بانک سینا",
+        "url": "https://www.rade.ir/loan-home-repair-loans/705130-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7/"
+      },
+      "sourceKind": "aggregator",
+      "speed": 60,
+      "stale": false,
+      "subcategory": "housing",
+      "tags": [
+        "تعمیر مسکن",
+        "سینا"
+      ],
+      "termLabel": "۶۰ ماه",
+      "termMonths": 60
+    },
+    {
       "amountLabel": "۱۰ میلیون تومان",
       "audience": "متقاضیان تسهیلات بانکی",
       "autoDiscovered": true,
@@ -28451,7 +29110,7 @@
       },
       "friction": 50,
       "id": "rade-705136",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "lastUpdated": null,
       "maxAmount": 10000000,
       "minAmount": null,
@@ -28467,7 +29126,7 @@
         "هزینه جانبی: —"
       ],
       "source": {
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام تعمیرات مسکن بانک تجارت",
         "url": "https://www.rade.ir/loan-home-repair-loans/705136-%d9%88%d8%a7%d9%85-%d8%aa%d8%b9%d9%85%db%8c%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa/"
@@ -30747,7 +31406,7 @@
       },
       "friction": 50,
       "id": "rade-705229",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2025-11-12",
       "maxAmount": 350000000,
       "minAmount": null,
@@ -30764,7 +31423,7 @@
         "قسط تقریبی: ۳,۱۸۱,۸۱۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام ازدواج بانک سرمایه",
         "url": "https://www.rade.ir/loan-marriage-loan/705229-%d9%88%d8%a7%d9%85-%d8%a7%d8%b2%d8%af%d9%88%d8%a7%d8%ac-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87/"
@@ -30802,7 +31461,7 @@
       },
       "friction": 50,
       "id": "rade-705230",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2025-11-12",
       "maxAmount": 350000000,
       "minAmount": null,
@@ -30819,7 +31478,7 @@
         "قسط تقریبی: ۳,۱۸۱,۸۱۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام ازدواج بانک خاورمیانه",
         "url": "https://www.rade.ir/loan-marriage-loan/705230-%d9%88%d8%a7%d9%85-%d8%a7%d8%b2%d8%af%d9%88%d8%a7%d8%ac-%d8%a8%d8%a7%d9%86%da%a9-%d8%ae%d8%a7%d9%88%d8%b1%d9%85%db%8c%d8%a7%d9%86%d9%87/"
@@ -32193,7 +32852,7 @@
       },
       "friction": 50,
       "id": "rade-705746",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -32211,7 +32870,7 @@
         "قسط تقریبی: ۵,۴۵۴,۵۴۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام همای ملل موسسه اعتباری ملل",
         "url": "https://www.rade.ir/loan-interest-free-loan/705746-%d9%88%d8%a7%d9%85-%d9%87%d9%85%d8%a7%db%8c-%d9%85%d9%84%d9%84-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d9%85%d9%84%d9%84/"
@@ -32305,7 +32964,7 @@
       },
       "friction": 50,
       "id": "rade-705753",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-05-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -32323,7 +32982,7 @@
         "قسط تقریبی: ۹,۰۹۰,۹۰۹ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام یاری‌رسان ملل موسسه اعتباری ملل",
         "url": "https://www.rade.ir/loan-interest-free-loan/705753-%d9%88%d8%a7%d9%85-%db%8c%d8%a7%d8%b1%db%8c%d8%b1%d8%b3%d8%a7%d9%86-%d9%85%d9%84%d9%84-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d8%a7%d8%b9%d8%aa%d8%a8%d8%a7%d8%b1%db%8c-%d9%85%d9%84%d9%84/"
@@ -32417,7 +33076,7 @@
       },
       "friction": 50,
       "id": "rade-705775",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-07-21",
       "lastVerified": "2026-10-16",
       "maxAmount": 2000000000,
@@ -32435,7 +33094,7 @@
         "قسط تقریبی: ۶۴,۱۰۲,۹۴۳ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام الماس ویژه اشخاص حقوقی و صاحبان کسب و کار موسسه اعتباری ملل",
         "url": "https://www.rade.ir/loan-cash-loan/705775-%d9%88%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d8%b3-%d9%88%db%8c%da%98%d9%87-%d8%b5%d8%a7%d8%ad%d8%a8%d8%a7%d9%86-%da%a9%d8%b3%d8%a8-%d9%88-%da%a9%d8%a7%d8%b1-%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d8%a7%d8%b9/"
@@ -32640,7 +33299,7 @@
       },
       "friction": 50,
       "id": "rade-706040",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-07-11",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -32658,7 +33317,7 @@
         "قسط تقریبی: ۵,۴۵۴,۵۴۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح نسیم بانک توسعه تعاون",
         "url": "https://www.rade.ir/loan-interest-free-loan/706040-%d8%b7%d8%b1%d8%ad-%d9%86%d8%b3%db%8c%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%aa%d8%b9%d8%a7%d9%88%d9%86/"
@@ -32696,7 +33355,7 @@
       },
       "friction": 72,
       "id": "rade-706193",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-06-02",
       "lastVerified": "2026-10-16",
       "maxAmount": 100000000,
@@ -32714,7 +33373,7 @@
         "قسط تقریبی: ۸,۵۱۴,۹۹۰ تومان"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح افق 2 بانک رفاه کارگران",
         "url": "https://www.rade.ir/loan-interest-free-loan/706193-%d8%b7%d8%b1%d8%ad-%d8%a7%d9%81%d9%82-2-%d8%a8%d8%a7%d9%86%da%a9-%d8%b1%d9%81%d8%a7%d9%87-%da%a9%d8%a7%d8%b1%da%af%d8%b1%d8%a7%d9%86/"
@@ -32921,7 +33580,7 @@
       },
       "friction": 72,
       "id": "rade-706570",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 700000000,
@@ -32938,7 +33597,7 @@
         "هزینه جانبی: هزینه‌های متداول بانکی شامل هزینه‌های افتتاح حساب، اعتبارسنجی و دریافت وام"
       ],
       "source": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام قرض‌الحسنه ودیعه مسکن جنگ رمضان بانک مسکن",
         "url": "https://www.rade.ir/loan-interest-free-loan/706570-%d9%88%d8%a7%d9%85-%d9%82%d8%b1%d8%b6%d8%a7%d9%84%d8%ad%d8%b3%d9%86%d9%87-%d9%88%d8%af%db%8c%d8%b9%d9%87-%d9%85%d8%b3%da%a9%d9%86-%d8%ac%d9%86%da%af-%d8%b1%d9%85%d8%b6%d8%a7%d9%86-%d8%a8/"
@@ -33144,7 +33803,7 @@
       },
       "friction": 50,
       "id": "rade-706753",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -33162,7 +33821,7 @@
         "قسط تقریبی: ۲,۲۷۲,۷۲۷ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — تسهیلات مسکن محرومین",
         "url": "https://www.rade.ir/loan-interest-free-loan/706753-%d8%aa%d8%b3%d9%87%db%8c%d9%84%d8%a7%d8%aa-%d9%85%d8%b3%da%a9%d9%86-%d9%85%d8%ad%d8%b1%d9%88%d9%85%db%8c%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c/"
@@ -33536,7 +34195,7 @@
       },
       "friction": 72,
       "id": "rade-706902",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 200000000,
@@ -33554,7 +34213,7 @@
         "قسط تقریبی: ۱۰,۴۷۴,۶۶۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — طرح نقدینه وام با توثیق سهام",
         "url": "https://www.rade.ir/loan-cash-loan/706902-%d9%88%d8%a7%d9%85-%d8%a8%d8%a7-%d8%aa%d9%88%d8%ab%db%8c%d9%82-%d8%b3%d9%87%d8%a7%d9%85-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c/"
@@ -33650,7 +34309,7 @@
       "feeModel": "unknown",
       "friction": 50,
       "id": "rade-706957",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "maxAmount": 400000000,
       "minAmount": 210000000,
@@ -33667,7 +34326,7 @@
         "قسط تقریبی: ۳,۶۳۶,۳۶۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام مسکن خانواده‌های دارای فرزند یا بدون فرزند",
         "url": "https://www.rade.ir/loan-mortgage/706957-%d9%88%d8%a7%d9%85-%d9%85%d8%b3%da%a9%d9%86-%d8%ae%d8%a7%d9%86%d9%88%d8%a7%d8%af%d9%87%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d8%b1%d8%a7%db%8c-%d9%81%d8%b1%d8%b2%d9%86%d8%af-%db%8c%d8%a7-%d8%a8/"
@@ -33982,7 +34641,7 @@
       },
       "friction": 50,
       "id": "rade-707016",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 500000000,
@@ -34000,7 +34659,7 @@
         "قسط تقریبی: ۱۳۱,۰۴۶,۴۳۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام طرح سرمایه پایدار بانک سرمایه",
         "url": "https://www.rade.ir/loan-cash-loan/707016-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87-%d9%be%d8%a7%db%8c%d8%af%d8%a7%d8%b1-%d8%a8%d8%a7%d9%86%da%a9-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87/"
@@ -34038,7 +34697,7 @@
       },
       "friction": 72,
       "id": "rade-707100",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 750000000,
@@ -34056,7 +34715,7 @@
         "قسط تقریبی: ۱۷,۰۴۵,۴۵۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام رحمت 4 پست بانک ایران",
         "url": "https://www.rade.ir/loan-interest-free-loan/707100-%d9%88%d8%a7%d9%85-%d8%b1%d8%ad%d9%85%d8%aa-4-%d9%be%d8%b3%d8%aa-%d8%a8%d8%a7%d9%86%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
@@ -34094,7 +34753,7 @@
       },
       "friction": 50,
       "id": "rade-707125",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-08-04",
       "lastVerified": "2026-10-16",
       "maxAmount": 300000000,
@@ -34112,7 +34771,7 @@
         "قسط تقریبی: ۹,۶۱۵,۴۴۱ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام طرح توران بانک شهر",
         "url": "https://www.rade.ir/loan-cash-loan/707125-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%aa%d9%88%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d8%b4%d9%87%d8%b1/"
@@ -34150,7 +34809,7 @@
       },
       "friction": 50,
       "id": "rade-707167",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 1000000000,
@@ -34168,7 +34827,7 @@
         "قسط تقریبی: ۳۲,۰۵۱,۴۷۲ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام طرح شاهد بانک دی",
         "url": "https://www.rade.ir/loan-cash-loan/707167-%d9%88%d8%a7%d9%85-%d8%b7%d8%b1%d8%ad-%d8%b4%d8%a7%d9%87%d8%af-%d8%a8%d8%a7%d9%86%da%a9-%d8%af%db%8c/"
@@ -34208,7 +34867,7 @@
       "feeModel": "unknown",
       "friction": 50,
       "id": "rade-707234",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "maxAmount": 200000000,
       "minAmount": 25000000,
@@ -34225,7 +34884,7 @@
         "قسط تقریبی: ۴,۵۴۵,۴۵۵ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام شهریه دانشجویی دانشگاه آزاد اسلامی",
         "url": "https://www.rade.ir/loan-student-loan/707234-%d9%88%d8%a7%d9%85-%d8%b4%d9%87%d8%b1%db%8c%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%a2%d8%b2%d8%a7%d8%af-%d8%a7%d8%b3%d9%84%d8%a7%d9%85/"
@@ -34263,7 +34922,7 @@
       },
       "friction": 72,
       "id": "rade-707260",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-09-21",
       "lastVerified": "2026-10-16",
       "maxAmount": 40000000000,
@@ -34281,7 +34940,7 @@
         "قسط تقریبی: ۹۳۰,۷۳۰,۰۳۴ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام احداث نیروگاه‌های خورشیدی پست بانک ایران",
         "url": "https://www.rade.ir/loan-cash-loan/707260-%d9%88%d8%a7%d9%85-%d8%a7%d8%ad%d8%af%d8%a7%d8%ab-%d9%86%db%8c%d8%b1%d9%88%da%af%d8%a7%d9%87%d9%87%d8%a7%db%8c-%d8%ae%d9%88%d8%b1%d8%b4%db%8c%d8%af%db%8c-%d9%be%d8%b3%d8%aa-%d8%a8%d8%a7%d9%86/"
@@ -34319,7 +34978,7 @@
       },
       "friction": 50,
       "id": "rade-707290",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "lastUpdated": "2026-10-20",
       "lastVerified": "2026-10-16",
       "maxAmount": 50000000000,
@@ -34337,7 +34996,7 @@
         "قسط تقریبی: ۱,۹۳۵,۴۸۶,۰۷۸ تومان"
       ],
       "source": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-19",
         "kind": "aggregator",
         "title": "رده — وام شرکت‌های دانش‌بنیان بانک پارسیان",
         "url": "https://www.rade.ir/loan-cash-loan/707290-%d9%88%d8%a7%d9%85-%d8%b4%d8%b1%da%a9%d8%aa%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%a8%d9%86%db%8c%d8%a7%d9%86-%d8%a8%d8%a7%d9%86%da%a9-%d9%be%d8%a7%d8%b1%d8%b3%db%8c%d8%a7/"

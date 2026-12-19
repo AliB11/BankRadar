@@ -1,5 +1,102 @@
 {
-  "added": [],
+  "added": [
+    {
+      "bank": "بانک مسکن",
+      "category": "loans",
+      "id": "rade-704692",
+      "maxAmount": 250000000,
+      "product": "وام تعمیر و بازسازی مناطق جنگ‌زده بانک مسکن",
+      "rate": 23
+    },
+    {
+      "bank": "بانک سپه",
+      "category": "loans",
+      "id": "rade-704887",
+      "maxAmount": 40000000,
+      "product": "وام جعاله بانک سپه",
+      "rate": 23
+    },
+    {
+      "bank": "بانک رفاه کارگران",
+      "category": "loans",
+      "id": "rade-704901",
+      "maxAmount": 200000000,
+      "product": "وام تعمیرات مسکن (جعاله) بانک رفاه کارگران",
+      "rate": 23
+    },
+    {
+      "bank": "بانک مسکن",
+      "category": "loans",
+      "id": "rade-704952",
+      "maxAmount": 550000000,
+      "product": "وام بافت فرسوده بانک مسکن",
+      "rate": 0
+    },
+    {
+      "bank": "بانک اقتصاد نوین",
+      "category": "loans",
+      "id": "rade-705034",
+      "maxAmount": 200000000,
+      "product": "وام تعمیرات مسکن بانک اقتصاد نوین",
+      "rate": 23
+    },
+    {
+      "bank": "بانک کارآفرین",
+      "category": "loans",
+      "id": "rade-705041",
+      "maxAmount": 200000000,
+      "product": "وام تعمیرات مسکن بانک کارآفرین",
+      "rate": 23
+    },
+    {
+      "bank": "بانک مسکن",
+      "category": "loans",
+      "id": "rade-705055",
+      "maxAmount": 160000000,
+      "product": "وام تعمیرات مسکن بانک مسکن",
+      "rate": 22
+    },
+    {
+      "bank": "بانک سپه",
+      "category": "loans",
+      "id": "rade-705109",
+      "maxAmount": 40000000,
+      "product": "وام تعمیرات مسکن بانک سپه",
+      "rate": 23
+    },
+    {
+      "bank": "بانک پاسارگاد",
+      "category": "loans",
+      "id": "rade-705116",
+      "maxAmount": 20000000,
+      "product": "وام تعمیرات مسکن بانک پاسارگاد",
+      "rate": 18
+    },
+    {
+      "bank": "بانک دی",
+      "category": "loans",
+      "id": "rade-705117",
+      "maxAmount": 400000000,
+      "product": "وام تعمیرات مسکن بانک دی",
+      "rate": 23
+    },
+    {
+      "bank": "بانک شهر",
+      "category": "loans",
+      "id": "rade-705126",
+      "maxAmount": 150000000,
+      "product": "وام تعمیرات مسکن بانک شهر",
+      "rate": 18
+    },
+    {
+      "bank": "بانک سینا",
+      "category": "loans",
+      "id": "rade-705130",
+      "maxAmount": 300000000,
+      "product": "وام تعمیرات مسکن بانک سینا",
+      "rate": 23
+    }
+  ],
   "amountChanged": [],
   "confidenceChanged": [],
   "rateChanged": [],
@@ -7,7 +104,7 @@
   "revived": [],
   "staleNow": [],
   "summary": {
-    "added": 0,
+    "added": 12,
     "amountChanged": 0,
     "confidenceChanged": 0,
     "rateChanged": 0,
@@ -15,7 +112,7 @@
     "revived": 0,
     "staleNow": 0,
     "termChanged": 0,
-    "totalChanges": 0
+    "totalChanges": 12
   },
   "termChanged": []
 }
