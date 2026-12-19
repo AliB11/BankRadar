@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T09:55:37.338Z",
-  "lastRun": "2026-12-18T09:55:37.252Z",
+  "generatedAt": "2026-12-19T09:30:58.369Z",
+  "lastRun": "2026-12-19T09:30:58.237Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 166,
@@ -11,13 +11,13 @@
     "total": 789
   },
   "freshness": {
-    "d7": 419,
-    "d30": 64,
-    "d90": 123,
-    "older": 177,
+    "d7": 437,
+    "d30": 46,
+    "d90": 119,
+    "older": 181,
     "unknown": 6,
     "total": 789,
-    "medianDays": 6
+    "medianDays": 7
   },
   "categoryFreshness": {
     "deposits": {
@@ -30,18 +30,18 @@
     },
     "credit": {
       "total": 166,
-      "fresh": 97,
-      "recent": 4,
+      "fresh": 98,
+      "recent": 3,
       "aging": 28,
       "stale": 36,
       "unknown": 1
     },
     "loans": {
       "total": 434,
-      "fresh": 228,
-      "recent": 52,
-      "aging": 74,
-      "stale": 80,
+      "fresh": 245,
+      "recent": 35,
+      "aging": 70,
+      "stale": 84,
       "unknown": 0
     },
     "loyalty": {
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositShort3m",
@@ -177,10 +177,10 @@
     {
       "key": "interbankRate",
       "label": "نرخ سود بازار بین‌بانکی",
-      "value": 33.91,
+      "value": 33.74,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "loanRateCeiling",
@@ -212,7 +212,7 @@
       "value": 32,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     }
   ],
   "sources": [
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 135
+      "parsed": 148
     },
     {
       "name": "bank-sites",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-18",
+      "observedAt": "2026-12-19",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-18T09:55:37.191Z",
+    "generatedAt": "2026-12-19T09:30:58.146Z",
     "summary": {
       "matched": 6,
       "mismatched": 0,
