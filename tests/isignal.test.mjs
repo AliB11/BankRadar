@@ -46,8 +46,16 @@ const schema = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/schema.json'), '
 const TODAY = '2026-09-28';
 const ID_RE = /^[a-z0-9][a-z0-9-]*$/;
 
-/** رکوردهای دست‌نویس پیش از درون‌ریزی (شبیه‌سازی پایگاه قبل از افزودن صندوق‌های آی‌سیگنال) */
-const curatedBase = products.filter((p) => p.category !== 'funds' || p.autoDiscovered !== true);
+/**
+ * رکوردهای دست‌نویس پیش از درون‌ریزی (شبیه‌سازی پایگاه قبل از افزودن صندوق‌های آی‌سیگنال).
+ * صندوق‌های خارج از پوشش آی‌سیگنال (مثل صندوق ارزی با زیردستهٔ fx-fund) بخشی از این
+ * پایه نیستند؛ آی‌سیگنال فقط صندوق‌های ریالی درآمد ثابت (ETF و صدور/ابطالی) را می‌پوشاند.
+ */
+const ISIGNAL_FUND_SUBCATS = ['etf', 'issuance-redemption'];
+const isIsignalManagedFund = (p) => ISIGNAL_FUND_SUBCATS.includes(p.subcategory);
+const curatedBase = products.filter(
+  (p) => p.category !== 'funds' || (p.autoDiscovered !== true && isIsignalManagedFund(p)),
+);
 
 function findProductSchema(node) {
   if (!node || typeof node !== 'object') return null;
@@ -442,7 +450,9 @@ test('اجرای دوباره روی همان برش، تغییری ایجاد �
 test('داده‌های فعلی products.json برای هر صندوق فرادادهٔ آی‌سیگنال سازگار دارد', () => {
   // پس از زنده‌شدن منبع، تعداد و نرخ‌ها از برش ثابت جلو می‌زنند؛ آزمون
   // به‌جای برابری با برش، سازگاری درونی رکوردها را می‌سنجد.
-  const funds = products.filter((p) => p.category === 'funds');
+  // دامنه فقط صندوق‌های تحت پوشش آی‌سیگنال است؛ صندوق‌های غیرریالی (fx-fund)
+  // اصلاً در آی‌سیگنال نیستند و نباید فرادادهٔ آن را داشته باشند.
+  const funds = products.filter((p) => p.category === 'funds' && isIsignalManagedFund(p));
   assert.ok(funds.length >= 73, `تعداد صندوق‌ها ${funds.length}`);
   for (const p of funds) {
     const isignal = p.extra?.isignalId ? p.extra : p.extra?.isignal;
