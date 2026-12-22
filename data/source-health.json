@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-21T11:00:19.933Z",
-  "lastRun": "2026-12-21T11:00:19.830Z",
+  "generatedAt": "2026-12-22T10:35:04.244Z",
+  "lastRun": "2026-12-22T10:35:04.140Z",
   "lastRunMode": "full",
   "counts": {
-    "credit": 170,
+    "credit": 171,
     "deposits": 66,
     "funds": 110,
     "loans": 448,
     "loyalty": 14,
-    "total": 808
+    "total": 809
   },
   "freshness": {
-    "d7": 440,
-    "d30": 62,
-    "d90": 111,
+    "d7": 442,
+    "d30": 60,
+    "d90": 112,
     "older": 189,
     "unknown": 6,
-    "total": 808,
-    "medianDays": 5
+    "total": 809,
+    "medianDays": 6
   },
   "categoryFreshness": {
     "deposits": {
@@ -29,17 +29,17 @@
       "unknown": 5
     },
     "credit": {
-      "total": 170,
-      "fresh": 100,
-      "recent": 5,
-      "aging": 25,
+      "total": 171,
+      "fresh": 101,
+      "recent": 4,
+      "aging": 26,
       "stale": 39,
       "unknown": 1
     },
     "loans": {
       "total": 448,
-      "fresh": 245,
-      "recent": 49,
+      "fresh": 246,
+      "recent": 48,
       "aging": 65,
       "stale": 89,
       "unknown": 0
@@ -220,15 +220,15 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 135
+      "parsed": 149
     },
     {
       "name": "bank-sites",
-      "status": "degraded",
+      "status": "down",
       "ok": true,
-      "reached": 5,
+      "reached": 4,
       "targets": 24,
-      "trustworthy": 1,
+      "trustworthy": 0,
       "viaFallback": 0,
       "empty": 4
     },
@@ -249,14 +249,14 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-21",
+      "observedAt": "2026-12-22",
       "parsed": 0
     },
     {
       "name": "isignal.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 103
+      "parsed": 102
     },
     {
       "name": "crosscheck",
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-21T11:00:19.739Z",
+    "generatedAt": "2026-12-22T10:35:04.066Z",
     "summary": {
       "matched": 7,
       "mismatched": 0,
