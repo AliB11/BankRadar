@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T10:36:10.751Z",
-  "lastRun": "2026-12-23T10:36:10.621Z",
+  "generatedAt": "2026-12-24T10:49:07.313Z",
+  "lastRun": "2026-12-24T10:49:07.213Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 172,
@@ -11,8 +11,8 @@
     "total": 810
   },
   "freshness": {
-    "d7": 453,
-    "d30": 49,
+    "d7": 424,
+    "d30": 78,
     "d90": 115,
     "older": 187,
     "unknown": 6,
@@ -38,8 +38,8 @@
     },
     "loans": {
       "total": 448,
-      "fresh": 253,
-      "recent": 41,
+      "fresh": 224,
+      "recent": 70,
       "aging": 65,
       "stale": 89,
       "unknown": 0
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 149
+      "parsed": 148
     },
     {
       "name": "bank-sites",
@@ -236,7 +236,7 @@
       "name": "macro-indicators",
       "status": "ok",
       "ok": true,
-      "sourcesOk": 3
+      "sourcesOk": 2
     },
     {
       "name": "dgshahr.com",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-23",
+      "observedAt": "2026-12-24",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-23T10:36:10.496Z",
+    "generatedAt": "2026-12-24T10:49:07.116Z",
     "summary": {
       "matched": 7,
       "mismatched": 0,
