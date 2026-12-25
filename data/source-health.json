@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T10:49:07.313Z",
-  "lastRun": "2026-12-24T10:49:07.213Z",
+  "generatedAt": "2026-12-25T10:54:41.735Z",
+  "lastRun": "2026-12-25T10:54:41.631Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 172,
@@ -11,13 +11,13 @@
     "total": 810
   },
   "freshness": {
-    "d7": 424,
-    "d30": 78,
-    "d90": 115,
-    "older": 187,
+    "d7": 398,
+    "d30": 104,
+    "d90": 114,
+    "older": 188,
     "unknown": 6,
     "total": 810,
-    "medianDays": 7
+    "medianDays": 8
   },
   "categoryFreshness": {
     "deposits": {
@@ -38,8 +38,8 @@
     },
     "loans": {
       "total": 448,
-      "fresh": 224,
-      "recent": 70,
+      "fresh": 198,
+      "recent": 96,
       "aging": 65,
       "stale": 89,
       "unknown": 0
@@ -48,8 +48,8 @@
       "total": 14,
       "fresh": 0,
       "recent": 0,
-      "aging": 4,
-      "stale": 10,
+      "aging": 3,
+      "stale": 11,
       "unknown": 0
     },
     "funds": {
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositShort3m",
@@ -180,7 +180,7 @@
       "value": 33.74,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "loanRateCeiling",
@@ -212,7 +212,7 @@
       "value": 32,
       "period": "آذر ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     }
   ],
   "sources": [
@@ -220,7 +220,7 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 148
+      "parsed": 145
     },
     {
       "name": "bank-sites",
@@ -236,7 +236,7 @@
       "name": "macro-indicators",
       "status": "ok",
       "ok": true,
-      "sourcesOk": 2
+      "sourcesOk": 3
     },
     {
       "name": "dgshahr.com",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-24",
+      "observedAt": "2026-12-25",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-24T10:49:07.116Z",
+    "generatedAt": "2026-12-25T10:54:41.554Z",
     "summary": {
       "matched": 7,
       "mismatched": 0,
