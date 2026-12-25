@@ -1131,8 +1131,26 @@
     "transparencyAvg": 65
   },
   {
+    "anomalies": {
+      "total": 56
+    },
+    "counts": {
+      "credit": 168,
+      "deposits": 66,
+      "funds": 110,
+      "loans": 448,
+      "loyalty": 14,
+      "total": 806
+    },
     "date": "2026-12-20",
     "generatedAt": "2026-12-20T19:52:21.565Z",
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.74,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
     "stats": {
       "autoProducts": 715,
       "curatedProducts": 91,
@@ -1142,6 +1160,20 @@
       "staleProducts": 37,
       "totalProducts": 806,
       "verifiedIn7Days": 454
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "generatedAt": "2026-12-25T19:43:48.183Z",
+    "stats": {
+      "autoProducts": 719,
+      "curatedProducts": 95,
+      "freshnessPercent": 50,
+      "healthScore": 74,
+      "snapshotProducts": 6,
+      "staleProducts": 37,
+      "totalProducts": 814,
+      "verifiedIn7Days": 410
     },
     "macro": {
       "depositCap1y": 20.5,
@@ -1151,12 +1183,12 @@
       "realDepositReturn": -31.8
     },
     "counts": {
-      "credit": 168,
-      "deposits": 66,
+      "credit": 174,
+      "deposits": 67,
       "funds": 110,
-      "loans": 448,
+      "loans": 449,
       "loyalty": 14,
-      "total": 806
+      "total": 814
     },
     "anomalies": {
       "total": 56
