@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-25T10:54:41.735Z",
-  "lastRun": "2026-12-25T10:54:41.631Z",
+  "generatedAt": "2026-12-26T10:26:21.485Z",
+  "lastRun": "2026-12-26T10:26:21.389Z",
   "lastRunMode": "full",
   "counts": {
-    "credit": 172,
-    "deposits": 66,
+    "credit": 174,
+    "deposits": 67,
     "funds": 110,
-    "loans": 448,
+    "loans": 450,
     "loyalty": 14,
-    "total": 810
+    "total": 815
   },
   "freshness": {
-    "d7": 398,
-    "d30": 104,
-    "d90": 114,
-    "older": 188,
+    "d7": 405,
+    "d30": 101,
+    "d90": 111,
+    "older": 192,
     "unknown": 6,
-    "total": 810,
-    "medianDays": 8
+    "total": 815,
+    "medianDays": 7
   },
   "categoryFreshness": {
     "deposits": {
-      "total": 66,
-      "fresh": 0,
+      "total": 67,
+      "fresh": 1,
       "recent": 3,
       "aging": 12,
       "stale": 46,
       "unknown": 5
     },
     "credit": {
-      "total": 172,
+      "total": 174,
       "fresh": 102,
-      "recent": 4,
+      "recent": 5,
       "aging": 26,
-      "stale": 39,
+      "stale": 40,
       "unknown": 1
     },
     "loans": {
-      "total": 448,
-      "fresh": 198,
-      "recent": 96,
-      "aging": 65,
-      "stale": 89,
+      "total": 450,
+      "fresh": 204,
+      "recent": 92,
+      "aging": 62,
+      "stale": 92,
       "unknown": 0
     },
     "loyalty": {
@@ -74,9 +74,9 @@
       "key": "corridorCeilingRate",
       "label": "نرخ اعتبارگیری قاعده‌مند (سقف کریدور)",
       "value": 34,
-      "period": "آذر ۱۴۰۵",
+      "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositCap1y",
@@ -106,9 +106,9 @@
       "key": "depositFacilityRate",
       "label": "نرخ سپرده‌گذاری قاعده‌مند",
       "value": 26,
-      "period": "آذر ۱۴۰۵",
+      "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "depositShort3m",
@@ -177,10 +177,10 @@
     {
       "key": "interbankRate",
       "label": "نرخ سود بازار بین‌بانکی",
-      "value": 33.74,
-      "period": "آذر ۱۴۰۵",
+      "value": 33.2,
+      "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     },
     {
       "key": "loanRateCeiling",
@@ -210,9 +210,9 @@
       "key": "repoFloorRate",
       "label": "حداقل نرخ توافق بازخرید",
       "value": 32,
-      "period": "آذر ۱۴۰۵",
+      "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "recent"
+      "class": "fresh"
     }
   ],
   "sources": [
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-25",
+      "observedAt": "2026-12-26",
       "parsed": 0
     },
     {
@@ -262,8 +262,8 @@
       "name": "crosscheck",
       "status": "ok",
       "ok": true,
-      "matched": 7,
-      "mismatched": 0
+      "matched": 6,
+      "mismatched": 1
     }
   ],
   "degradedSources": [
@@ -271,13 +271,23 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-25T10:54:41.554Z",
+    "generatedAt": "2026-12-26T10:26:21.301Z",
     "summary": {
-      "matched": 7,
-      "mismatched": 0,
+      "matched": 6,
+      "mismatched": 1,
       "unverified": 0
     },
-    "mismatches": []
+    "mismatches": [
+      {
+        "key": "interbankRate",
+        "label": "نرخ سود بازار بین‌بانکی",
+        "ours": 33.2,
+        "status": "mismatch",
+        "seen": [
+          "nabzgheymat: 33.74"
+        ]
+      }
+    ]
   },
   "linkHealth": {
     "total": 28,

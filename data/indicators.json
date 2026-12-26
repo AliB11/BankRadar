@@ -4,7 +4,7 @@
     "realDepositReturnAnnual": -31.8,
     "realDepositReturnCbi": -28.4
   },
-  "generatedAt": "2026-12-25T10:54:28.227Z",
+  "generatedAt": "2026-12-26T10:26:01.834Z",
   "generator": "ممیزی مستند ۲۰۲۶-۱۱-۰۲؛ خط لوله tools/collect.mjs",
   "indicators": {
     "certificateRate": {
@@ -20,11 +20,11 @@
       "value": 23
     },
     "corridorCeilingRate": {
-      "changedAt": "2026-12-19T09:30:42.968Z",
+      "changedAt": "2026-12-26T10:26:01.834Z",
       "label": "نرخ اعتبارگیری قاعده‌مند (سقف کریدور)",
-      "observedDate": "1405/09/26",
-      "officialDate": "2026-12-17",
-      "period": "آذر ۱۴۰۵",
+      "observedDate": "1405/10/03",
+      "officialDate": "2026-12-24",
+      "period": "دی ۱۴۰۵",
       "previousValue": 34,
       "source": {
         "kind": "regulator",
@@ -137,11 +137,11 @@
       "value": 22.5
     },
     "depositFacilityRate": {
-      "changedAt": "2026-12-19T09:30:42.968Z",
+      "changedAt": "2026-12-26T10:26:01.834Z",
       "label": "نرخ سپرده‌گذاری قاعده‌مند",
-      "observedDate": "1405/09/26",
-      "officialDate": "2026-12-17",
-      "period": "آذر ۱۴۰۵",
+      "observedDate": "1405/10/03",
+      "officialDate": "2026-12-24",
+      "period": "دی ۱۴۰۵",
       "previousValue": 26,
       "source": {
         "kind": "regulator",
@@ -317,19 +317,19 @@
       "value": 88.7
     },
     "interbankRate": {
-      "changedAt": "2026-12-19T09:30:42.968Z",
+      "changedAt": "2026-12-26T10:26:01.834Z",
       "label": "نرخ سود بازار بین‌بانکی",
-      "observedDate": "1405/09/26",
-      "officialDate": "2026-12-17",
-      "period": "آذر ۱۴۰۵",
-      "previousValue": 33.91,
+      "observedDate": "1405/10/03",
+      "officialDate": "2026-12-24",
+      "period": "دی ۱۴۰۵",
+      "previousValue": 33.74,
       "source": {
         "kind": "regulator",
         "title": "بانک مرکزی — نرخ سود سیاستی (جدول هفتگی رسمی)",
         "url": "https://www.cbi.ir/PolicyRates/policyrates_fa.aspx"
       },
       "unit": "%",
-      "value": 33.74
+      "value": 33.2
     },
     "loanRateCeiling": {
       "corroboration": [
@@ -390,11 +390,11 @@
       "value": 4
     },
     "repoFloorRate": {
-      "changedAt": "2026-12-19T09:30:42.968Z",
+      "changedAt": "2026-12-26T10:26:01.834Z",
       "label": "حداقل نرخ توافق بازخرید",
-      "observedDate": "1405/09/26",
-      "officialDate": "2026-12-17",
-      "period": "آذر ۱۴۰۵",
+      "observedDate": "1405/10/03",
+      "officialDate": "2026-12-24",
+      "period": "دی ۱۴۰۵",
       "previousValue": 32,
       "source": {
         "kind": "regulator",
