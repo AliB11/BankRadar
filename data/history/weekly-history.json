@@ -1163,24 +1163,8 @@
     }
   },
   {
-    "date": "2026-12-25",
-    "generatedAt": "2026-12-25T19:43:48.183Z",
-    "stats": {
-      "autoProducts": 719,
-      "curatedProducts": 95,
-      "freshnessPercent": 50,
-      "healthScore": 74,
-      "snapshotProducts": 6,
-      "staleProducts": 37,
-      "totalProducts": 814,
-      "verifiedIn7Days": 410
-    },
-    "macro": {
-      "depositCap1y": 20.5,
-      "inflationAnnual": 76.8,
-      "interbankRate": 33.74,
-      "loanRateCeiling": 23,
-      "realDepositReturn": -31.8
+    "anomalies": {
+      "total": 56
     },
     "counts": {
       "credit": 174,
@@ -1190,8 +1174,68 @@
       "loyalty": 14,
       "total": 814
     },
+    "date": "2026-12-25",
+    "generatedAt": "2026-12-25T19:43:48.183Z",
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.74,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
+    "stats": {
+      "autoProducts": 719,
+      "curatedProducts": 95,
+      "freshnessPercent": 50,
+      "healthScore": 74,
+      "snapshotProducts": 6,
+      "staleProducts": 37,
+      "totalProducts": 814,
+      "verifiedIn7Days": 410
+    }
+  },
+  {
     "anomalies": {
       "total": 56
-    }
+    },
+    "changelogSummary": {
+      "added": 0,
+      "amountChanged": 0,
+      "confidenceChanged": 0,
+      "rateChanged": 13,
+      "removed": 0,
+      "revived": 0,
+      "staleNow": 0,
+      "termChanged": 0,
+      "totalChanges": 13
+    },
+    "counts": {
+      "credit": 174,
+      "deposits": 67,
+      "funds": 110,
+      "loans": 450,
+      "loyalty": 14,
+      "total": 815
+    },
+    "date": "2026-12-26",
+    "generatedAt": "2026-12-26T10:50:39.262Z",
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.2,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
+    "stats": {
+      "autoProducts": 720,
+      "curatedProducts": 95,
+      "freshnessPercent": 58,
+      "healthScore": 77,
+      "snapshotProducts": 6,
+      "staleProducts": 38,
+      "totalProducts": 815,
+      "verifiedIn7Days": 469
+    },
+    "transparencyAvg": 65
   }
 ]
