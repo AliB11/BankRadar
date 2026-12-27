@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-26T10:51:21.908Z",
-  "lastRun": "2026-12-26T10:50:39.262Z",
-  "lastRunMode": "weekly-sync",
+  "generatedAt": "2026-12-27T10:36:42.789Z",
+  "lastRun": "2026-12-27T10:36:42.700Z",
+  "lastRunMode": "full",
   "counts": {
-    "credit": 174,
+    "credit": 178,
     "deposits": 67,
     "funds": 110,
     "loans": 450,
     "loyalty": 14,
-    "total": 815
+    "total": 819
   },
   "freshness": {
-    "d7": 452,
-    "d30": 54,
-    "d90": 111,
-    "older": 192,
+    "d7": 403,
+    "d30": 107,
+    "d90": 101,
+    "older": 202,
     "unknown": 6,
-    "total": 815,
-    "medianDays": 7
+    "total": 819,
+    "medianDays": 8
   },
   "categoryFreshness": {
     "deposits": {
@@ -29,19 +29,19 @@
       "unknown": 5
     },
     "credit": {
-      "total": 174,
-      "fresh": 102,
-      "recent": 5,
-      "aging": 26,
-      "stale": 40,
+      "total": 178,
+      "fresh": 93,
+      "recent": 18,
+      "aging": 24,
+      "stale": 42,
       "unknown": 1
     },
     "loans": {
       "total": 450,
-      "fresh": 251,
-      "recent": 45,
-      "aging": 62,
-      "stale": 92,
+      "fresh": 211,
+      "recent": 85,
+      "aging": 60,
+      "stale": 94,
       "unknown": 0
     },
     "loyalty": {
@@ -56,8 +56,8 @@
       "total": 110,
       "fresh": 98,
       "recent": 1,
-      "aging": 8,
-      "stale": 3,
+      "aging": 2,
+      "stale": 9,
       "unknown": 0
     }
   },
@@ -220,21 +220,23 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 195
+      "parsed": 147
     },
     {
       "name": "bank-sites",
-      "status": "down",
+      "status": "degraded",
       "ok": true,
-      "reached": 4,
+      "reached": 5,
       "targets": 24,
-      "trustworthy": 0,
+      "trustworthy": 1,
+      "viaFallback": 0,
       "empty": 4
     },
     {
       "name": "macro-indicators",
       "status": "ok",
-      "ok": true
+      "ok": true,
+      "sourcesOk": 3
     },
     {
       "name": "dgshahr.com",
@@ -247,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-26",
+      "observedAt": "2026-12-27",
       "parsed": 0
     },
     {
@@ -269,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-26T10:26:21.301Z",
+    "generatedAt": "2026-12-27T10:36:42.622Z",
     "summary": {
       "matched": 6,
       "mismatched": 1,
