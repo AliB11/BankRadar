@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-27T10:36:42.789Z",
-  "lastRun": "2026-12-27T10:36:42.700Z",
+  "generatedAt": "2026-12-28T12:02:03.191Z",
+  "lastRun": "2026-12-28T12:02:03.064Z",
   "lastRunMode": "full",
   "counts": {
-    "credit": 178,
+    "credit": 187,
     "deposits": 67,
     "funds": 110,
     "loans": 450,
     "loyalty": 14,
-    "total": 819
+    "total": 828
   },
   "freshness": {
-    "d7": 403,
-    "d30": 107,
+    "d7": 410,
+    "d30": 109,
     "d90": 101,
     "older": 202,
     "unknown": 6,
-    "total": 819,
+    "total": 828,
     "medianDays": 8
   },
   "categoryFreshness": {
@@ -29,17 +29,17 @@
       "unknown": 5
     },
     "credit": {
-      "total": 178,
-      "fresh": 93,
-      "recent": 18,
+      "total": 187,
+      "fresh": 80,
+      "recent": 40,
       "aging": 24,
       "stale": 42,
       "unknown": 1
     },
     "loans": {
       "total": 450,
-      "fresh": 211,
-      "recent": 85,
+      "fresh": 232,
+      "recent": 64,
       "aging": 60,
       "stale": 94,
       "unknown": 0
@@ -54,8 +54,8 @@
     },
     "funds": {
       "total": 110,
-      "fresh": 98,
-      "recent": 1,
+      "fresh": 97,
+      "recent": 2,
       "aging": 2,
       "stale": 9,
       "unknown": 0
@@ -236,7 +236,7 @@
       "name": "macro-indicators",
       "status": "ok",
       "ok": true,
-      "sourcesOk": 3
+      "sourcesOk": 2
     },
     {
       "name": "dgshahr.com",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-27",
+      "observedAt": "2026-12-28",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-27T10:36:42.622Z",
+    "generatedAt": "2026-12-28T12:02:02.940Z",
     "summary": {
       "matched": 6,
       "mismatched": 1,
