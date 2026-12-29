@@ -9,29 +9,29 @@
     "total": 828
   },
   "freshness": {
-    "d30": 109,
-    "d7": 410,
-    "d90": 101,
-    "medianDays": 8,
-    "older": 202,
+    "d30": 69,
+    "d7": 445,
+    "d90": 104,
+    "medianDays": 6,
+    "older": 204,
     "total": 828,
     "unknown": 6
   },
-  "lastRun": "2026-12-28T12:02:03.064Z",
-  "lastRunDurationMs": 226021,
+  "lastRun": "2026-12-29T11:26:26.268Z",
+  "lastRunDurationMs": 226797,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-28T11:58:17.043Z",
+  "productsGeneratedAt": "2026-12-29T11:22:39.471Z",
   "sources": [
     {
-      "attempted": 150,
+      "attempted": 144,
       "discovered": 637,
       "failures": 1,
       "fresh": 120,
-      "ms": 23848,
+      "ms": 21890,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 147,
-      "rotated": 30
+      "parsed": 141,
+      "rotated": 24
     },
     {
       "detail": [
@@ -119,13 +119,13 @@
           "url": "https://www.bank-maskan.ir/"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.karafarinbank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.karafarinbank.ir/ | wayback: snapshot یافت نشد",
+          "error": "همهٔ مسیرهای «https://www.karafarinbank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.karafarinbank.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 4",
           "id": "karafarin",
           "ok": false,
           "url": "https://www.karafarinbank.ir/"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.shahr-bank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.shahr-bank.ir/ | wayback: snapshot یافت نشد",
+          "error": "همهٔ مسیرهای «https://www.shahr-bank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.shahr-bank.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 429) — ",
           "id": "shahr",
           "ok": false,
           "url": "https://www.shahr-bank.ir/"
@@ -137,13 +137,13 @@
           "url": "https://www.sinabank.ir/"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.qmb.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.qmb.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 429) — http://web.arc",
+          "error": "همهٔ مسیرهای «https://www.qmb.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.qmb.ir/ | wayback: snapshot یافت نشد",
           "id": "mehr-iran",
           "ok": false,
           "url": "https://www.qmb.ir/"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.rqbank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.rqbank.ir/ | wayback: snapshot یافت نشد",
+          "error": "همهٔ مسیرهای «https://www.rqbank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.rqbank.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 429) — http://w",
           "id": "resalat",
           "ok": false,
           "url": "https://www.rqbank.ir/"
@@ -181,18 +181,19 @@
           "via": "direct"
         },
         {
-          "error": "همهٔ مسیرهای «https://tobank.ir/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://tobank.ir/ | wayback: snapshot یافت نشد",
+          "empty": true,
           "id": "tobank",
           "ok": false,
-          "url": "https://tobank.ir/"
+          "url": "https://tobank.ir/",
+          "via": "direct"
         }
       ],
-      "empty": 4,
-      "ms": 154298,
+      "empty": 5,
+      "ms": 149267,
       "name": "bank-sites",
       "ok": true,
       "reachable": 1,
-      "reached": 5,
+      "reached": 6,
       "targets": 24,
       "viaFallback": 0
     },
@@ -211,7 +212,7 @@
           "url": "https://www.rade.ir/"
         }
       ],
-      "ms": 24852,
+      "ms": 29269,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -227,7 +228,7 @@
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 7086,
+      "ms": 7308,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -235,9 +236,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 2190,
+      "ms": 1255,
       "name": "finai.ir",
-      "observedAt": "2026-12-28",
+      "observedAt": "2026-12-29",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -246,12 +247,12 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 4308,
+      "ms": 5413,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 548677,
+        "bytes": 548678,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -264,7 +265,7 @@
     {
       "matched": 6,
       "mismatched": 1,
-      "ms": 9270,
+      "ms": 12216,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -272,7 +273,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-28T12:01:53.670Z",
+          "observedAt": "2026-12-29T11:26:13.915Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -281,7 +282,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-28T12:01:55.440Z",
+          "observedAt": "2026-12-29T11:26:15.208Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -290,7 +291,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-28T12:02:00.933Z",
+          "observedAt": "2026-12-29T11:26:19.048Z",
           "ok": true,
           "values": 7,
           "via": "direct"
