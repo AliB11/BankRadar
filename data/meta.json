@@ -1,36 +1,36 @@
 {
-  "autoDiscovered": 745,
+  "autoDiscovered": 758,
   "counts": {
     "credit": 188,
     "deposits": 67,
     "funds": 110,
-    "loans": 461,
+    "loans": 474,
     "loyalty": 14,
-    "total": 840
+    "total": 853
   },
   "freshness": {
-    "d30": 57,
-    "d7": 469,
+    "d30": 53,
+    "d7": 485,
     "d90": 104,
     "medianDays": 5,
-    "older": 204,
-    "total": 840,
+    "older": 205,
+    "total": 853,
     "unknown": 6
   },
-  "lastRun": "2026-12-30T11:01:33.607Z",
-  "lastRunDurationMs": 181811,
+  "lastRun": "2026-12-31T11:22:02.733Z",
+  "lastRunDurationMs": 169027,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-30T10:58:31.796Z",
+  "productsGeneratedAt": "2026-12-31T11:19:13.706Z",
   "sources": [
     {
       "attempted": 150,
       "discovered": 637,
       "failures": 1,
       "fresh": 120,
-      "ms": 22495,
+      "ms": 24473,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 149,
+      "parsed": 146,
       "rotated": 30
     },
     {
@@ -82,7 +82,7 @@
           "url": "https://banksepah.ir/سپرده"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.enbank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.enbank.ir/ | wayback: snapshot یافت نشد",
+          "error": "همهٔ مسیرهای «https://www.enbank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.enbank.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 429) — http://w",
           "id": "eghtesad-novin",
           "ok": false,
           "url": "https://www.enbank.ir/"
@@ -189,7 +189,7 @@
         }
       ],
       "empty": 5,
-      "ms": 121015,
+      "ms": 115878,
       "name": "bank-sites",
       "ok": true,
       "reachable": 1,
@@ -212,7 +212,7 @@
           "url": "https://www.rade.ir/"
         }
       ],
-      "ms": 19386,
+      "ms": 12750,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -228,7 +228,7 @@
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 1931,
+      "ms": 2079,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -236,9 +236,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 2145,
+      "ms": 1638,
       "name": "finai.ir",
-      "observedAt": "2026-12-30",
+      "observedAt": "2026-12-31",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -247,12 +247,12 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 4416,
+      "ms": 4041,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 548544,
+        "bytes": 548567,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -265,7 +265,7 @@
     {
       "matched": 6,
       "mismatched": 1,
-      "ms": 10266,
+      "ms": 8030,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -273,7 +273,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-30T11:01:23.224Z",
+          "observedAt": "2026-12-31T11:21:54.602Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -282,7 +282,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-30T11:01:25.296Z",
+          "observedAt": "2026-12-31T11:21:57.296Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -291,7 +291,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-30T11:01:31.713Z",
+          "observedAt": "2026-12-31T11:22:00.661Z",
           "ok": true,
           "values": 7,
           "via": "direct"
