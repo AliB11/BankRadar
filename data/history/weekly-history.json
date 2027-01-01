@@ -1237,5 +1237,37 @@
       "verifiedIn7Days": 469
     },
     "transparencyAvg": 65
+  },
+  {
+    "date": "2027-01-01",
+    "generatedAt": "2027-01-01T19:06:48.695Z",
+    "stats": {
+      "autoProducts": 758,
+      "curatedProducts": 98,
+      "freshnessPercent": 57,
+      "healthScore": 77,
+      "snapshotProducts": 6,
+      "staleProducts": 38,
+      "totalProducts": 856,
+      "verifiedIn7Days": 491
+    },
+    "macro": {
+      "depositCap1y": 20.5,
+      "inflationAnnual": 76.8,
+      "interbankRate": 33.2,
+      "loanRateCeiling": 23,
+      "realDepositReturn": -31.8
+    },
+    "counts": {
+      "credit": 188,
+      "deposits": 67,
+      "funds": 111,
+      "loans": 475,
+      "loyalty": 15,
+      "total": 856
+    },
+    "anomalies": {
+      "total": 58
+    }
   }
 ]

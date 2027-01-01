@@ -1,165 +1,46 @@
 {
-  "added": [],
-  "amountChanged": [],
-  "confidenceChanged": [],
-  "rateChanged": [
+  "added": [
     {
-      "bank": "بانک دی / کارگزاری بانک دی",
-      "delta": -0.02,
-      "diff": -0.02,
-      "from": 31.15,
-      "id": "fund-arzesh-afrinan-day",
-      "newRate": 31.13,
-      "oldRate": 31.15,
-      "product": "صندوق سرمایه‌گذاری ارزش آفرینان دی (صدور و ابطالی)",
-      "to": 31.13
+      "id": "vency-loan",
+      "bank": "ونسی",
+      "product": "ونسی — وام آنلاین بدون ضامن با وثیقه (رمزارز، طلا، چک، صندوق، حقوق) و اعتبار خرید",
+      "category": "loans",
+      "rate": 23,
+      "maxAmount": 300000000
     },
     {
-      "bank": "سبدگردان هامرز",
-      "delta": -0.02,
-      "diff": -0.02,
-      "from": 25.31,
-      "id": "fund-asayesh-hummers",
-      "newRate": 25.29,
-      "oldRate": 25.31,
-      "product": "صندوق درآمد ثابت آسایش هامرز (صدور و ابطالی)",
-      "to": 25.29
+      "id": "vipad-weclub-cashback",
+      "bank": "ویپاد",
+      "product": "طرح‌های بازگشت وجه وی‌کلاب ویپاد (زرین، سیمین، برنزین)",
+      "category": "loyalty",
+      "rate": 0,
+      "maxAmount": null
     },
     {
-      "bank": "سبدگردان اعتبار",
-      "delta": -0.09,
-      "diff": -0.09,
-      "from": 28.47,
-      "id": "fund-etebar-afarin",
-      "newRate": 28.38,
-      "oldRate": 28.47,
-      "product": "صندوق سرمایه‌گذاری اعتبار آفرین ایرانیان (صدور و ابطالی)",
-      "to": 28.38
-    },
-    {
-      "bank": "بانک پارسیان / تأمین سرمایه لوتوس پارسیان",
-      "delta": -0.31,
-      "diff": -0.31,
-      "from": 38.24,
-      "id": "fund-etemad-parsian",
-      "newRate": 37.93,
-      "oldRate": 38.24,
-      "product": "صندوق درآمد ثابت اعتماد آفرین پارسیان (ETF - اعتماد)",
-      "to": 37.93
-    },
-    {
-      "bank": "بانک گردشگری / سبدگردان لقمان",
-      "delta": -0.03,
-      "diff": -0.03,
-      "from": 27.99,
-      "id": "fund-gardeshgari",
-      "newRate": 27.96,
-      "oldRate": 27.99,
-      "product": "صندوق سرمایه‌گذاری بانک گردشگری (صدور و ابطالی)",
-      "to": 27.96
-    },
-    {
-      "bank": "بانک کشاورزی / کارگزاری بانک کشاورزی",
-      "delta": 0.02,
-      "diff": 0.02,
-      "from": 28.43,
-      "id": "fund-keshavarzi-1",
-      "newRate": 28.45,
-      "oldRate": 28.43,
-      "product": "صندوق سرمایه‌گذاری یکم کارگزاری بانک کشاورزی (صدور و ابطالی)",
-      "to": 28.45
-    },
-    {
-      "bank": "بانک خاورمیانه / تأمین سرمایه طاووس خاورمیانه",
-      "delta": -0.01,
-      "diff": -0.01,
-      "from": 31.72,
-      "id": "fund-ofogh-middle-east",
-      "newRate": 31.71,
-      "oldRate": 31.72,
-      "product": "صندوق سرمایه‌گذاری مشترک افق کارگزاری بانک خاورمیانه (صدور و ابطالی)",
-      "to": 31.71
-    },
-    {
-      "bank": "سبدگردان کاریزما",
-      "delta": -0.03,
-      "diff": -0.03,
-      "from": 36.77,
-      "id": "fund-oragh-dolati-charisma",
-      "newRate": 36.74,
-      "oldRate": 36.77,
-      "product": "صندوق سرمایه‌گذاری مختص اوراق دولتی کاریزما (صدور و ابطالی)",
-      "to": 36.74
-    },
-    {
-      "bank": "بانک پارسیان / تأمین سرمایه لوتوس پارسیان",
-      "delta": -0.01,
-      "diff": -0.01,
-      "from": 30.06,
-      "id": "fund-piroozan-parsian",
-      "newRate": 30.05,
-      "oldRate": 30.06,
-      "product": "صندوق سرمایه‌گذاری مشترک پیروزان پارسیان (صدور و ابطالی)",
-      "to": 30.05
-    },
-    {
-      "bank": "سبدگردان سینا",
-      "delta": -0.03,
-      "diff": -0.03,
-      "from": 29.67,
-      "id": "fund-rooyesh-sina",
-      "newRate": 29.64,
-      "oldRate": 29.67,
-      "product": "صندوق سرمایه‌گذاری رویش ثروت سینا (صدور و ابطالی)",
-      "to": 29.64
-    },
-    {
-      "bank": "سبدگردان کارآمد",
-      "delta": -0.02,
-      "diff": -0.02,
-      "from": 34.1,
-      "id": "fund-saramad-bazar",
-      "newRate": 34.08,
-      "oldRate": 34.1,
-      "product": "صندوق سرمایه‌گذاری سرآمد بازار (صدور و ابطالی)",
-      "to": 34.08
-    },
-    {
-      "bank": "سبدگردان اقتصاد بیدار",
-      "delta": -2.02,
-      "diff": -2.02,
-      "from": 38.22,
-      "id": "fund-seporde-mandegar-bidar",
-      "newRate": 36.2,
-      "oldRate": 38.22,
-      "product": "صندوق درآمد ثابت سپرده ماندگار بیدار (صدور و ابطالی)",
-      "to": 36.2
-    },
-    {
-      "bank": "سبدگردان آگاه",
-      "delta": -0.09,
-      "diff": -0.09,
-      "from": 37.74,
-      "id": "fund-yaghoot-agah",
-      "newRate": 37.65,
-      "oldRate": 37.74,
-      "product": "صندوق درآمد ثابت یاقوت آگاه (ETF - یاقوت)",
-      "to": 37.65
+      "id": "fund-meli-kimia",
+      "bank": "بانک ملی ایران / تأمین سرمایه کیمیا",
+      "product": "صندوق سرمایه‌گذاری درآمد ثابت ارزی ملی کیمیا (دلاری — صدور و ابطال)",
+      "category": "funds",
+      "rate": 0,
+      "maxAmount": null
     }
   ],
   "removed": [],
+  "rateChanged": [],
+  "amountChanged": [],
+  "termChanged": [],
+  "confidenceChanged": [],
   "revived": [],
   "staleNow": [],
   "summary": {
-    "added": 0,
-    "amountChanged": 0,
-    "confidenceChanged": 0,
-    "rateChanged": 13,
+    "added": 3,
     "removed": 0,
+    "rateChanged": 0,
+    "amountChanged": 0,
+    "termChanged": 0,
+    "confidenceChanged": 0,
     "revived": 0,
     "staleNow": 0,
-    "termChanged": 0,
-    "totalChanges": 13
-  },
-  "termChanged": []
+    "totalChanges": 3
+  }
 }
