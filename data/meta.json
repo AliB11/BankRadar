@@ -9,28 +9,28 @@
     "total": 853
   },
   "freshness": {
-    "d30": 53,
-    "d7": 485,
-    "d90": 104,
-    "medianDays": 5,
-    "older": 205,
+    "d30": 60,
+    "d7": 478,
+    "d90": 103,
+    "medianDays": 6,
+    "older": 206,
     "total": 853,
     "unknown": 6
   },
-  "lastRun": "2026-12-31T11:22:02.733Z",
-  "lastRunDurationMs": 169027,
+  "lastRun": "2027-01-01T11:33:21.349Z",
+  "lastRunDurationMs": 174622,
   "lastRunMode": "full",
-  "productsGeneratedAt": "2026-12-31T11:19:13.706Z",
+  "productsGeneratedAt": "2027-01-01T11:30:26.727Z",
   "sources": [
     {
       "attempted": 150,
       "discovered": 637,
       "failures": 1,
       "fresh": 120,
-      "ms": 24473,
+      "ms": 24933,
       "name": "rade.ir",
       "ok": true,
-      "parsed": 146,
+      "parsed": 149,
       "rotated": 30
     },
     {
@@ -107,7 +107,7 @@
           "url": "https://www.sb24.ir/"
         },
         {
-          "error": "همهٔ مسیرهای «https://www.refah-bank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.refah-bank.ir/ | wayback: HTTP 429 Too Many Requests (HTTP 429) — ",
+          "error": "همهٔ مسیرهای «https://www.refah-bank.ir/» بسته بود — direct: شبکه در دسترس نبود — https://www.refah-bank.ir/ | wayback: snapshot یافت نشد",
           "id": "refah",
           "ok": false,
           "url": "https://www.refah-bank.ir/"
@@ -181,19 +181,18 @@
           "via": "direct"
         },
         {
-          "empty": true,
+          "error": "همهٔ مسیرهای «https://tobank.ir/» بسته بود — direct: HTTP 503 Service Temporarily Unavailable (HTTP 503) — https://tobank.ir/ | wayback: HTTP 429 Too Many Reque",
           "id": "tobank",
           "ok": false,
-          "url": "https://tobank.ir/",
-          "via": "direct"
+          "url": "https://tobank.ir/"
         }
       ],
-      "empty": 5,
-      "ms": 115878,
+      "empty": 4,
+      "ms": 123379,
       "name": "bank-sites",
       "ok": true,
       "reachable": 1,
-      "reached": 6,
+      "reached": 5,
       "targets": 24,
       "viaFallback": 0
     },
@@ -212,7 +211,7 @@
           "url": "https://www.rade.ir/"
         }
       ],
-      "ms": 12750,
+      "ms": 12873,
       "name": "macro-indicators",
       "ok": true,
       "policy": {
@@ -228,7 +227,7 @@
     },
     {
       "error": "همهٔ مسیرهای «https://dgshahr.com/blog/best-banks-for-deposit-rates/» بسته بود — direct: HTTP 403 Forbidden (HTTP 403) — https://dgshahr.com/blog/best-banks-for",
-      "ms": 2079,
+      "ms": 2760,
       "name": "dgshahr.com",
       "ok": false
     },
@@ -236,9 +235,9 @@
       "agreed": 9,
       "corroboration": 25,
       "degraded": false,
-      "ms": 1638,
+      "ms": 1338,
       "name": "finai.ir",
-      "observedAt": "2026-12-31",
+      "observedAt": "2027-01-01",
       "ok": true,
       "parsed": 0,
       "rows": 25,
@@ -247,12 +246,12 @@
     {
       "etf": 49,
       "issuance": 54,
-      "ms": 4041,
+      "ms": 3743,
       "name": "isignal.ir",
       "ok": true,
       "origin": "api:signalpardazgroup.com",
       "page": {
-        "bytes": 548567,
+        "bytes": 548213,
         "ok": true,
         "url": "https://isignal.ir/fund/"
       },
@@ -265,7 +264,7 @@
     {
       "matched": 6,
       "mismatched": 1,
-      "ms": 8030,
+      "ms": 5499,
       "name": "crosscheck",
       "ok": true,
       "sources": [
@@ -273,7 +272,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "finai",
-          "observedAt": "2026-12-31T11:21:54.602Z",
+          "observedAt": "2027-01-01T11:33:15.778Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -282,7 +281,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "khanesarmaye",
-          "observedAt": "2026-12-31T11:21:57.296Z",
+          "observedAt": "2027-01-01T11:33:16.489Z",
           "ok": true,
           "values": 6,
           "via": "direct"
@@ -291,7 +290,7 @@
           "ageDays": 0,
           "chain": "direct✓",
           "name": "nabzgheymat",
-          "observedAt": "2026-12-31T11:22:00.661Z",
+          "observedAt": "2027-01-01T11:33:19.522Z",
           "ok": true,
           "values": 7,
           "via": "direct"

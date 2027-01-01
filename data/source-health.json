@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T11:22:02.846Z",
-  "lastRun": "2026-12-31T11:22:02.733Z",
+  "generatedAt": "2027-01-01T11:33:21.435Z",
+  "lastRun": "2027-01-01T11:33:21.349Z",
   "lastRunMode": "full",
   "counts": {
     "credit": 188,
@@ -11,13 +11,13 @@
     "total": 853
   },
   "freshness": {
-    "d7": 485,
-    "d30": 53,
-    "d90": 104,
-    "older": 205,
+    "d7": 478,
+    "d30": 60,
+    "d90": 103,
+    "older": 206,
     "unknown": 6,
     "total": 853,
-    "medianDays": 5
+    "medianDays": 6
   },
   "categoryFreshness": {
     "deposits": {
@@ -30,16 +30,16 @@
     },
     "credit": {
       "total": 188,
-      "fresh": 112,
-      "recent": 9,
+      "fresh": 116,
+      "recent": 5,
       "aging": 23,
       "stale": 43,
       "unknown": 1
     },
     "loans": {
       "total": 474,
-      "fresh": 276,
-      "recent": 39,
+      "fresh": 265,
+      "recent": 50,
       "aging": 64,
       "stale": 95,
       "unknown": 0
@@ -48,8 +48,8 @@
       "total": 14,
       "fresh": 0,
       "recent": 0,
-      "aging": 2,
-      "stale": 12,
+      "aging": 1,
+      "stale": 13,
       "unknown": 0
     },
     "funds": {
@@ -76,7 +76,7 @@
       "value": 34,
       "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositCap1y",
@@ -108,7 +108,7 @@
       "value": 26,
       "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "depositShort3m",
@@ -180,7 +180,7 @@
       "value": 33.2,
       "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     },
     {
       "key": "loanRateCeiling",
@@ -212,7 +212,7 @@
       "value": 32,
       "period": "دی ۱۴۰۵",
       "sourceKind": "regulator",
-      "class": "fresh"
+      "class": "recent"
     }
   ],
   "sources": [
@@ -220,17 +220,17 @@
       "name": "rade.ir",
       "status": "ok",
       "ok": true,
-      "parsed": 146
+      "parsed": 149
     },
     {
       "name": "bank-sites",
       "status": "degraded",
       "ok": true,
-      "reached": 6,
+      "reached": 5,
       "targets": 24,
       "trustworthy": 1,
       "viaFallback": 0,
-      "empty": 5
+      "empty": 4
     },
     {
       "name": "macro-indicators",
@@ -249,7 +249,7 @@
       "status": "ok",
       "ok": true,
       "via": "direct",
-      "observedAt": "2026-12-31",
+      "observedAt": "2027-01-01",
       "parsed": 0
     },
     {
@@ -271,7 +271,7 @@
     "dgshahr.com"
   ],
   "crosscheck": {
-    "generatedAt": "2026-12-31T11:22:02.631Z",
+    "generatedAt": "2027-01-01T11:33:21.277Z",
     "summary": {
       "matched": 6,
       "mismatched": 1,
